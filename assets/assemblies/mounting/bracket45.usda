@@ -1,0 +1,51 @@
+#usda 1.0
+(
+    defaultPrim = "Assembly"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Assembly"
+{
+    def Xform "Mount" (
+        prepend references = @./angle_bracket_45_outward.usd@
+    )
+    {
+        bool physics:kinematicEnabled = 1
+    }
+
+    def Xform "Left" (
+        prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+        prepend references = @../../onrobot_2fg7/simready_usd/onrobot_2fg7.usda@
+        variants = {
+            string Physics = "physx"
+            string RobotSideQC = "normal"
+        }
+    )
+    {
+        custom bool physxArticulation:enabledSelfCollisions = 1
+        custom int physxArticulation:solverPositionIterationCount = 64
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 0.7071067811847431, 0.7071067811883518, 0), (0, -0.7071067811883518, 0.7071067811847431, 0), (0, -0.022452630321881165, 0.052648589321881524, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+
+        over "Physics"
+        {
+            over "root_joint" (
+                delete apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+            )
+            {
+                bool physics:jointEnabled = 0
+            }
+        }
+    }
+
+    def PhysicsFixedJoint "LeftJoint"
+    {
+        rel physics:body0 = </Assembly/Mount>
+        rel physics:body1 = </Assembly/Left/Geometry/base_link>
+        uniform bool physics:excludeFromArticulation = 1
+        point3f physics:localPos0 = (0, -0.02245263, 0.05264859)
+        quatf physics:localRot0 = (0.9238795, 0.38268343, 0, 0)
+    }
+}
+

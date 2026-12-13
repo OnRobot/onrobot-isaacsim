@@ -1,0 +1,189 @@
+#usda 1.0
+(
+    customLayerData = {
+        string assetStructureVersion = "3.0"
+    }
+    defaultPrim = "onrobot_rg2_ft"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "onrobot_rg2_ft" (
+    prepend apiSchemas = ["IsaacRobotAPI"]
+)
+{
+    prepend rel isaac:physics:robotJoints = [
+        </onrobot_rg2_ft/Physics/root_joint>,
+        </onrobot_rg2_ft/Physics/body_joint>,
+        </onrobot_rg2_ft/Physics/right_inner_proximal_finger_joint>,
+        </onrobot_rg2_ft/Physics/right_inner_finger_tip_joint>,
+        </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>,
+        </onrobot_rg2_ft/Physics/right_finger_tip_joint>,
+        </onrobot_rg2_ft/Physics/right_finger_cover_arm_joint>,
+        </onrobot_rg2_ft/Physics/right_finger_cover_joint>,
+        </onrobot_rg2_ft/Physics/left_inner_proximal_finger_joint>,
+        </onrobot_rg2_ft/Physics/left_inner_finger_tip_joint>,
+        </onrobot_rg2_ft/Physics/left_outer_proximal_finger_joint>,
+        </onrobot_rg2_ft/Physics/left_finger_tip_joint>,
+        </onrobot_rg2_ft/Physics/left_finger_cover_arm_joint>,
+        </onrobot_rg2_ft/Physics/left_finger_cover_joint>,
+    ]
+    rel isaac:physics:robotLinks = [
+        </onrobot_rg2_ft/Geometry/base_link>,
+        </onrobot_rg2_ft/Geometry/body_link>,
+        </onrobot_rg2_ft/Geometry/right_inner_proximal_finger_link>,
+        </onrobot_rg2_ft/Geometry/right_outer_proximal_finger_link>,
+        </onrobot_rg2_ft/Geometry/right_finger_tip_link>,
+        </onrobot_rg2_ft/Geometry/right_finger_cover_arm_link>,
+        </onrobot_rg2_ft/Geometry/right_finger_cover_link>,
+        </onrobot_rg2_ft/Geometry/left_inner_proximal_finger_link>,
+        </onrobot_rg2_ft/Geometry/left_outer_proximal_finger_link>,
+        </onrobot_rg2_ft/Geometry/left_finger_tip_link>,
+        </onrobot_rg2_ft/Geometry/left_finger_cover_arm_link>,
+        </onrobot_rg2_ft/Geometry/left_finger_cover_link>,
+    ]
+    token isaac:robotType = "End Effector"
+
+    over "Geometry"
+    {
+        over "base_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+            def Xform "grasp_site" (
+                prepend apiSchemas = ["IsaacSiteAPI"]
+            )
+            {
+                custom token simready:attactment:socketType = "Gripper"
+                string isaac:Description = "Reference center between the stock contact pads in the authored pose."
+                custom float gripper_maxOpening = 0.099600724
+                double3 xformOp:translate = (0, 0, 0.1821)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+
+                def BasisCurves "gripper_forward_axis"
+                {
+                    int[] curveVertexCounts = [2]
+                    float3[] extent = [(-0.000199999995, -0.000199999995, -0.0101999994), (0.000199999995, 0.000199999995, 0.000199999995)]
+                    point3f[] points = [(0, 0, -0.01), (0, 0, 0)]
+                    uniform token purpose = "guide"
+                    uniform token type = "linear"
+                    float[] widths = [0.0004] (interpolation = "constant")
+                }
+
+                def BasisCurves "gripper_grip_line"
+                {
+                    int[] curveVertexCounts = [2]
+                    float3[] extent = [(-0.000199999995, -0.0156999994, -0.000199999995), (0.000199999995, 0.0156999994, 0.000199999995)]
+                    point3f[] points = [(0, -0.0155, 0), (0, 0.0155, 0)]
+                    uniform token purpose = "guide"
+                    uniform token type = "linear"
+                    float[] widths = [0.0004] (interpolation = "constant")
+                }
+            }
+
+        }
+
+        over "body_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+            over "frames"
+            {
+                over "imu_link" (
+                    prepend apiSchemas = ["IsaacSiteAPI"]
+                )
+                {
+                }
+            }
+        }
+
+        over "right_inner_proximal_finger_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+        }
+
+        over "right_outer_proximal_finger_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+        }
+
+        over "right_finger_tip_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+            over "frames"
+            {
+                over "right_inner_finger_tip_link" (
+                    prepend apiSchemas = ["IsaacSiteAPI"]
+                )
+                {
+                }
+
+                over "right_finger_tip_center_link" (
+                    prepend apiSchemas = ["IsaacSiteAPI"]
+                )
+                {
+                }
+            }
+        }
+
+        over "right_finger_cover_arm_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+        }
+
+        over "right_finger_cover_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+        }
+
+        over "left_inner_proximal_finger_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+        }
+
+        over "left_outer_proximal_finger_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+        }
+
+        over "left_finger_tip_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+            over "frames"
+            {
+                over "left_inner_finger_tip_link" (
+                    prepend apiSchemas = ["IsaacSiteAPI"]
+                )
+                {
+                }
+
+                over "left_finger_tip_center_link" (
+                    prepend apiSchemas = ["IsaacSiteAPI"]
+                )
+                {
+                }
+            }
+        }
+
+        over "left_finger_cover_arm_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+        }
+
+        over "left_finger_cover_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+        }
+    }
+}

@@ -1,0 +1,31 @@
+{
+  "format_version": "1.0",
+  "profile": "Package-Candidate",
+  "profile_version": "1.0.0",
+  "timestamp": "2026-12-13T12:06:01",
+  "assets": [
+    {
+      "asset": "simready_usd/onrobot_rg2_ft.usda",
+      "features": [
+        {
+          "CAP031_SelfContainedPackage.0-1-0": {
+            "version": "0-1-0",
+            "passed": true,
+            "failing_requirements": [],
+            "dependencies": []
+          }
+        },
+        {
+          "CAP033_SimReadyPackage.0-1-0": {
+            "version": "0-1-0",
+            "passed": true,
+            "failing_requirements": [],
+            "dependencies": [
+              "CAP031_SelfContainedPackage.0-1-0"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

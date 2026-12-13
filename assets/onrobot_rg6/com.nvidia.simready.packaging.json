@@ -1,18 +1,18 @@
 {
   "format_version": "1.0",
-  "package_id": "simready.hf.onrobot.simready-grippers.onrobot_rg6.2026.10.12_01",
-  "license": "BSD-3-Clause",
+  "package_id": "simready.hf.onrobot.simready-grippers.onrobot_rg6.2026.12.12_01",
+  "license": "cc-by-4.0",
   "metadata": [
     {
       "name": "com.nvidia.simready.conformance.Package-Candidate@1.0.0.json",
       "hash": {
-        "sha256": "69bee487d49006551d51ef253102646388940baea1fd4a432450e8c8875cf82d"
+        "sha256": "5e19aec7c1c304bb06a88ae333464311a2563903d801ba1a90fd29f787a69047"
       }
     },
     {
       "name": "com.nvidia.simready.packaging.bom.json",
       "hash": {
-        "sha256": "de92e71eadba0b5b19a507e7a6f975aefaa8dec1ed4fd7ad636fe554a557f219"
+        "sha256": "d11f7146b2cce240c27ddbb3d73513fa513bcbdc64998143d47ac38e558147c1"
       }
     },
     {
@@ -23,9 +23,9 @@
     }
   ],
   "content_hash": {
-    "sha256": "e5e37a128be5eae258961f9590ae38f70be90653606729ca5ddc3d6c2925db8e"
+    "sha256": "b308c504fb78c297fca12319d37a20008615a982d3da08e13963156bf9f62d2f"
   },
   "package_hash": {
-    "sha256": "c6dcc699d439ca9047ef96ba94bc0e4cbcfe6975e598755262ad7c79d27d8f84"
+    "sha256": "887d91646b3eccf35e31b8c470a9f172e9f480e4214c2796bd17baf9774aed14"
   }
 }

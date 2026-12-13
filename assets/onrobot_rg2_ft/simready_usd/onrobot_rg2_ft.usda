@@ -1,0 +1,163 @@
+#usda 1.0
+(
+    customLayerData = {
+        dictionary SimReady_Metadata = {
+            dictionary Variants = {
+                dictionary Physics = {
+                    dictionary Newton = {
+                        string activateOption = "Enabled"
+                        string prim = "/onrobot_rg2_ft"
+                        string variantSetName = "Newton"
+                    }
+                }
+            }
+            float3 asset_extents = (0.15381148, 0.07487706, 0.19982253)
+            string asset_license = "CC-BY-4.0"
+            string asset_name = "onrobot_rg2_ft"
+            string asset_type = "gripper"
+            string author = "OnRobot A/S"
+            string category = "robot_gripper"
+            double mass = 0.9543507395428605
+            string qcode = "Q1340324"
+            int rigid_body_count = 12
+            string source_file = "assets/onrobot_rg2_ft/simready_usd/onrobot_rg2_ft.usda"
+            string usd_date_generated = "2026-12-01"
+        }
+        string assetStructureVersion = "3.0"
+        string asset_name = "onrobot_rg2_ft"
+        string asset_type = "gripper"
+        string source_file = "assets/onrobot_rg2_ft/simready_usd/onrobot_rg2_ft.usda"
+        string usd_date_generated = "2026-12-01"
+    }
+    defaultPrim = "onrobot_rg2_ft"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "onrobot_rg2_ft" (
+    prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:wikidata_qcode"]
+    assetInfo = {
+        string name = "onrobot_rg2_ft"
+    }
+    kind = "component"
+    prepend references = [
+        @./payloads/base.usda@,
+        @./payloads/sensors.usda@
+    ]
+    variants = {
+        string Newton = "Disabled"
+        string Physics = "physx"
+        string RobotSideQC = "normal"
+    }
+    prepend variantSets = ["RobotSideQC", "Newton", "Physics"]
+    append variantSets = "OnRobotPhysics"
+)
+{
+    token[] semantics:labels:class = ["robotic_gripper"]
+    token[] semantics:labels:wikidata_qcode = ["Q1340324"]
+    variantSet "Physics" = {
+        "mujoco" (
+            variants = {
+                string OnRobotPhysics = "mujoco"
+            }
+        ) {
+
+        }
+        "none" (
+            variants = {
+                string OnRobotPhysics = "none"
+            }
+        ) {
+
+        }
+        "physics" (
+            variants = {
+                string OnRobotPhysics = "physics"
+            }
+        ) {
+
+        }
+        "physx" (
+            variants = {
+                string OnRobotPhysics = "physx"
+            }
+        ) {
+
+        }
+    }
+    variantSet "RobotSideQC" = {
+        "normal" {
+            over "Geometry"
+            {
+                over "base_link"
+                {
+                    point3f physics:centerOfMass = (-0.0013422, -0.0005859, 0.017544)
+                    float3 physics:diagonalInertia = (0.000056591995, 0.000059015005, 0.000099729)
+                    float physics:mass = 0.263
+                    quatf physics:principalAxes = (-0.004698713, 0.7093512, 0.70483804, -0.0014757648)
+
+                    over "robot_side_qc" (
+                        active = true
+                    )
+                    {
+                    }
+                }
+            }
+
+        }
+        "tool_only" {
+            over "Geometry"
+            {
+                over "base_link"
+                {
+                    point3f physics:centerOfMass = (-0.001793692, -0.00078298623, 0.020418048)
+                    float3 physics:diagonalInertia = (0.000028750552, 0.00003130334, 0.000057851543)
+                    float physics:mass = 0.19680001
+                    quatf physics:principalAxes = (0.7018416, -0.0011248909, -0.016593404, 0.71213883)
+
+                    over "robot_side_qc" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+        }
+    }
+    variantSet "Newton" = {
+        "Disabled" {
+
+        }
+        "Enabled" (
+            payload = @./runnables/physics/newton.usda@
+            variants = {
+                string OnRobotPhysics = "none"
+            }
+        ) {
+
+        }
+    }
+    variantSet "OnRobotPhysics" = {
+        "mujoco" (
+            prepend payload = @./payloads/Physics/mujoco.usda@
+        ) {
+
+        }
+        "none" {
+
+        }
+        "physics" (
+            prepend payload = @./payloads/Physics/physics.usda@
+        ) {
+
+        }
+        "physx" (
+            prepend payload = @./payloads/Physics/physx.usda@
+        ) {
+
+        }
+    }
+}
+

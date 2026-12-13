@@ -1,0 +1,395 @@
+#usda 1.0
+(
+    customLayerData = {
+        string assetStructureVersion = "3.0"
+    }
+    defaultPrim = "onrobot_rg2_ft"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "onrobot_rg2_ft" (
+    customData = {
+        dictionary rg2ft = {
+            dictionary loopSolver = {
+                string initialization = "tools.rg2_ft.mujoco_setup:configure_loop_constraints"
+                string reason = "Newton 1.5 does not forward equality tuning for generated revolute loop constraints"
+                double[] solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                double[] solref = [0.004, 1]
+            }
+        }
+    }
+)
+{
+    over "Geometry"
+    {
+        over "base_link"
+        {
+            over "grasp_site" (
+                prepend apiSchemas = ["MjcSiteAPI"]
+            )
+            {
+            }
+
+            class "QuickChangerCollider" (
+                prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                int mjc:priority = 1
+                double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                double[] mjc:solref = [0.004, 1]
+                float newton:contactGap = 0.0005
+            }
+        }
+
+        over "body_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI"]
+                )
+                {
+                    int mjc:priority = 1
+                    double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                    double[] mjc:solref = [0.004, 1]
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "right_inner_proximal_finger_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI"]
+                )
+                {
+                    int mjc:priority = 1
+                    double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                    double[] mjc:solref = [0.004, 1]
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "right_outer_proximal_finger_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI"]
+                )
+                {
+                    int mjc:priority = 1
+                    double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                    double[] mjc:solref = [0.004, 1]
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "right_finger_tip_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI"]
+                )
+                {
+                    int mjc:priority = 1
+                    double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                    double[] mjc:solref = [0.004, 1]
+                    float newton:contactGap = 0.0005
+                }
+
+                over "collision_1" (
+                    prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI"]
+                )
+                {
+                    int mjc:priority = 1
+                    double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                    double[] mjc:solref = [0.004, 1]
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "right_finger_cover_arm_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI"]
+                )
+                {
+                    int mjc:priority = 1
+                    double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                    double[] mjc:solref = [0.004, 1]
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "right_finger_cover_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI"]
+                )
+                {
+                    int mjc:priority = 1
+                    double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                    double[] mjc:solref = [0.004, 1]
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "left_inner_proximal_finger_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI"]
+                )
+                {
+                    int mjc:priority = 1
+                    double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                    double[] mjc:solref = [0.004, 1]
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "left_outer_proximal_finger_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI"]
+                )
+                {
+                    int mjc:priority = 1
+                    double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                    double[] mjc:solref = [0.004, 1]
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "left_finger_tip_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI"]
+                )
+                {
+                    int mjc:priority = 1
+                    double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                    double[] mjc:solref = [0.004, 1]
+                    float newton:contactGap = 0.0005
+                }
+
+                over "collision_1" (
+                    prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI"]
+                )
+                {
+                    int mjc:priority = 1
+                    double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                    double[] mjc:solref = [0.004, 1]
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "left_finger_cover_arm_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI"]
+                )
+                {
+                    int mjc:priority = 1
+                    double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                    double[] mjc:solref = [0.004, 1]
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "left_finger_cover_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI", "MjcCollisionAPI"]
+                )
+                {
+                    int mjc:priority = 1
+                    double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+                    double[] mjc:solref = [0.004, 1]
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        over "right_finger_cover_arm_joint" (
+            prepend apiSchemas = ["NewtonMimicAPI", "MjcEqualityJointAPI", "NewtonJointAPI"]
+        )
+        {
+            double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+            double[] mjc:solref = [0.004, 1]
+            float newton:angular:position = -72.50686
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = -72.50686
+            float newton:mimicCoef1 = 1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+        }
+
+        over "right_finger_cover_joint" (
+            prepend apiSchemas = ["NewtonMimicAPI", "MjcEqualityJointAPI", "NewtonJointAPI"]
+        )
+        {
+            double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+            double[] mjc:solref = [0.004, 1]
+            float newton:angular:position = 72.50686
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = 72.50686
+            float newton:mimicCoef1 = -1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+        }
+
+        over "left_outer_proximal_finger_joint" (
+            prepend apiSchemas = ["NewtonMimicAPI", "MjcEqualityJointAPI", "NewtonJointAPI"]
+        )
+        {
+            double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+            double[] mjc:solref = [0.004, 1]
+            float newton:angular:position = 0
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = -1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+        }
+
+        over "left_finger_cover_arm_joint" (
+            prepend apiSchemas = ["NewtonMimicAPI", "MjcEqualityJointAPI", "NewtonJointAPI"]
+        )
+        {
+            double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+            double[] mjc:solref = [0.004, 1]
+            float newton:angular:position = -72.810524
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = -72.810524
+            float newton:mimicCoef1 = 1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+        }
+
+        over "left_finger_cover_joint" (
+            prepend apiSchemas = ["NewtonMimicAPI", "MjcEqualityJointAPI", "NewtonJointAPI"]
+        )
+        {
+            double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+            double[] mjc:solref = [0.004, 1]
+            float newton:angular:position = 72.810524
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = 72.810524
+            float newton:mimicCoef1 = -1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+        }
+
+        over "right_inner_proximal_finger_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:angular:position = 0
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = -180
+            float physics:upperLimit = 180
+        }
+
+        over "right_outer_proximal_finger_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:angular:position = 0
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:velocityLimit = 57.29578
+        }
+
+        over "right_finger_tip_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:angular:position = 0
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = -180
+            float physics:upperLimit = 180
+        }
+
+        over "left_inner_proximal_finger_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:angular:position = 0
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = -180
+            float physics:upperLimit = 180
+        }
+
+        over "left_finger_tip_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:angular:position = 0
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = -180
+            float physics:upperLimit = 180
+        }
+
+        over "right_inner_finger_tip_joint"
+        {
+            uniform token physics:axis = "Z"
+            uniform bool physics:excludeFromArticulation = 1
+            bool physics:jointEnabled = 1
+        }
+
+        over "left_inner_finger_tip_joint"
+        {
+            uniform token physics:axis = "Z"
+            uniform bool physics:excludeFromArticulation = 1
+            bool physics:jointEnabled = 1
+        }
+    }
+}

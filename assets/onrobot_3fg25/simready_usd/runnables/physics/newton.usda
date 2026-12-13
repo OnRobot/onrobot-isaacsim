@@ -1,0 +1,42 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_3fg25"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @../../payloads/Physics/physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "onrobot_3fg25"
+{
+    over "Geometry"
+    {
+        over "base_link"
+        {
+            bool newton:selfCollisionEnabled = 0
+        }
+    }
+
+    over "Physics"
+    {
+        over "root_joint"
+        {
+            rel physics:body0 = None
+        }
+
+        over "right_finger_base_joint"
+        {
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = 1
+        }
+
+        over "middle_finger_base_joint"
+        {
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = 1
+        }
+    }
+}
+

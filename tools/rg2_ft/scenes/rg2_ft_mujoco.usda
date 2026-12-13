@@ -1,0 +1,133 @@
+#usda 1.0
+(
+    customLayerData = {
+        string instructions = "See tools/rg2_ft/README.md. Select Newton, load the RG2-FT panel, click Apply while stopped, then Play. Apply configures native MuJoCo CPU. No startup task is attached."
+        string rg2ftBackend = "mujoco"
+    }
+    defaultPrim = "World"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "rg2_ft" (
+        prepend references = @../../../assets/onrobot_rg2_ft/simready_usd/onrobot_rg2_ft.usda@
+        variants = {
+            string Physics = "mujoco"
+        }
+    )
+    {
+        quatf xformOp:orient = (0, 1, 0, 0)
+        double3 xformOp:translate = (0, 0, 0.3)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Physics"
+        {
+            over "root_joint"
+            {
+                point3f physics:localPos0 = (0, 0, 0.3)
+                quatf physics:localRot0 = (0, 1, 0, 0)
+            }
+
+            over "right_outer_proximal_finger_joint"
+            {
+                float drive:angular:physics:damping = 0.34906584
+                float drive:angular:physics:stiffness = 0.34906584
+            }
+        }
+    }
+
+    def Material "ContactMaterial" (
+        prepend apiSchemas = ["PhysicsMaterialAPI"]
+    )
+    {
+        float physics:dynamicFriction = 0.5
+        float physics:restitution = 0
+        float physics:staticFriction = 0.6
+    }
+
+    def Cube "Cube_03" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI", "PhysicsRigidBodyAPI", "PhysicsMassAPI", "MjcCollisionAPI"]
+        customData = {
+            string sourceDimensions = "test.usd:/World/Cube_03"
+        }
+    )
+    {
+        rel material:binding:physics = </World/ContactMaterial>
+        double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+        double[] mjc:solref = [0.004, 1]
+        point3f physics:centerOfMass = (0, 0, 0)
+        float3 physics:diagonalInertia = (0.00053864304, 0.000558012, 0.00011822304)
+        float physics:mass = 0.468
+        quatf physics:principalAxes = (1, 0, 0, 0)
+        color3f[] primvars:displayColor = [(0.18, 0.3, 0.42)]
+        double size = 1
+        float3 xformOp:scale = (0.042, 0.0356, 0.112)
+        double3 xformOp:translate = (0, 0, 0.0565)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "Ground" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI", "MjcCollisionAPI"]
+    )
+    {
+        rel material:binding:physics = </World/ContactMaterial>
+        double[] mjc:solimp = [0.99, 0.999, 0.001, 0.5, 2]
+        double[] mjc:solref = [0.004, 1]
+        color3f[] primvars:displayColor = [(0.18, 0.19, 0.2)]
+        double size = 1
+        float3 xformOp:scale = (0.8, 0.8, 0.02)
+        double3 xformOp:translate = (0, 0, -0.01)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def "Lighting"
+    {
+        def DomeLight "Fill"
+        {
+            color3f inputs:color = (0.82, 0.89, 1)
+            float inputs:intensity = 250
+        }
+
+        def RectLight "Key"
+        {
+            color3f inputs:color = (1, 0.94, 0.85)
+            float inputs:height = 0.7
+            float inputs:intensity = 650
+            float inputs:width = 0.7
+            matrix4d xformOp:transform = ( (0.8, 0.6, 0, 0), (-0.44025640441090147, 0.5870085392145354, 0.679408031498305, -0), (0.4076448188989829, -0.543526425198644, 0.7337606740181694, 0), (0.29999999999999993, -0.4, 0.7, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+
+    def Camera "Camera"
+    {
+        float2 clippingRange = (0.01, 100)
+        float focalLength = 35
+        matrix4d xformOp:transform = ( (0.8399166684965641, 0.5427153857977798, 0, 0), (-0.13579559597712462, 0.2101598509169786, 0.9681902670321423, -0), (0.5254517542980045, -0.8131991435564357, 0.2502151210942879, 0), (0.42000000000000004, -0.6500000000000002, 0.36000000000000004, 1.0000000000000002) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+}
+
+def PhysicsScene "PhysicsScene" (
+    prepend apiSchemas = ["PhysxSceneAPI", "MjcSceneAPI"]
+)
+{
+    token mjc:option:cone = "elliptic"
+    double mjc:option:impratio = 10
+    token mjc:option:integrator = "implicitfast"
+    int mjc:option:iterations = 100
+    double mjc:option:timestep = 0.001
+    vector3f physics:gravityDirection = (0, 0, -1)
+    float physics:gravityMagnitude = 9.81
+    token physxScene:broadphaseType = "MBP"
+    bool physxScene:disableSleeping = 1
+    bool physxScene:enableGPUDynamics = 0
+    token physxScene:solverType = "TGS"
+    uint physxScene:timeStepsPerSecond = 1000
+}

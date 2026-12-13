@@ -559,7 +559,7 @@ def Scope "Materials"
 
     def Material "Mtl21"
     {
-        color3f inputs:diffuseColor = (0.019382447, 0.02217381, 0.024157517)
+        color3f inputs:diffuseColor = (0.20863687, 0.24228112, 0.2704978)
         float inputs:metallic = 0
         float inputs:opacity = 1
         float inputs:roughness = 0.5

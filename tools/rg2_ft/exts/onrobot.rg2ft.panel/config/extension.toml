@@ -1,0 +1,17 @@
+[package]
+version = "0.1.0"
+category = "Simulation"
+title = "RG2-FT Controller"
+description = "RG2-FT width/force control and live fingertip force, torque and proximity"
+keywords = ["Isaac Sim", "OnRobot", "RG2-FT", "sensor"]
+
+[dependencies]
+"omni.kit.actions.core" = {}
+"omni.kit.menu.utils" = {}
+"omni.usd" = {}
+"omni.ui" = {}
+"isaacsim.gui.components" = {}
+"isaacsim.core.simulation_manager" = {}
+
+[[python.module]]
+name = "rg2ft_panel"

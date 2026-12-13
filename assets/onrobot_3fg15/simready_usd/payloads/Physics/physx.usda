@@ -1,0 +1,247 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "onrobot_3fg15"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "onrobot_3fg15"
+{
+    over "Physics"
+    {
+        over "finger_angle" (
+            prepend apiSchemas = ["PhysxJointAPI"]
+        )
+        {
+            float physxJoint:maxJointVelocity = 80.21409
+        }
+
+        over "right_finger_base_joint" (
+            delete apiSchemas = ["NewtonMimicAPI"]
+            prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotZ"]
+        )
+        {
+            float physxJoint:maxJointVelocity = 80.21409
+            float physxMimicJoint:rotZ:dampingRatio = 1
+            float physxMimicJoint:rotZ:gearing = -1
+            float physxMimicJoint:rotZ:naturalFrequency = 5000
+            float physxMimicJoint:rotZ:offset = 0
+            rel physxMimicJoint:rotZ:referenceJoint = </onrobot_3fg15/Physics/finger_angle>
+        }
+
+        over "middle_finger_base_joint" (
+            delete apiSchemas = ["NewtonMimicAPI"]
+            prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotZ"]
+        )
+        {
+            float physxJoint:maxJointVelocity = 80.21409
+            float physxMimicJoint:rotZ:dampingRatio = 1
+            float physxMimicJoint:rotZ:gearing = -1
+            float physxMimicJoint:rotZ:naturalFrequency = 5000
+            float physxMimicJoint:rotZ:offset = 0
+            rel physxMimicJoint:rotZ:referenceJoint = </onrobot_3fg15/Physics/finger_angle>
+        }
+    }
+
+    over "Geometry"
+    {
+        over "base_link" (
+            prepend apiSchemas = ["PhysxArticulationAPI"]
+        )
+        {
+            bool physxArticulation:enabledSelfCollisions = 1
+            int physxArticulation:solverPositionIterationCount = 128
+            int physxArticulation:solverVelocityIterationCount = 4
+
+            over "left_finger_base_link"
+            {
+                over "left_fingertip_link"
+                {
+                    over "tn__13_silicone_fingertip_link_1_Xk5" (
+                        instanceable = false
+                    )
+                    {
+                        over "tn__13_silicone_fingertip_link_1_Xk5" (
+                            prepend apiSchemas = ["PhysicsFilteredPairsAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            rel physics:filteredPairs = [
+                                </onrobot_3fg15/Geometry/base_link/left_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                                </onrobot_3fg15/Geometry/base_link/right_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                                </onrobot_3fg15/Geometry/base_link/middle_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                                </onrobot_3fg15/Geometry/base_link/base_link_1/base_link_1>,
+                            ]
+                            float physxCollision:contactOffset = 0.0004
+                            float physxCollision:restOffset = 0.0002
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "finger_base_link_1" (
+                    instanceable = false
+                )
+                {
+                    over "finger_base_link_1" (
+                        prepend apiSchemas = ["PhysicsFilteredPairsAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        rel physics:filteredPairs = [
+                            </onrobot_3fg15/Geometry/base_link/left_finger_base_link/left_fingertip_link/tn__13_silicone_fingertip_link_1_Xk5/tn__13_silicone_fingertip_link_1_Xk5>,
+                            </onrobot_3fg15/Geometry/base_link/right_finger_base_link/right_fingertip_link/tn__13_silicone_fingertip_link_1_Xk5/tn__13_silicone_fingertip_link_1_Xk5>,
+                            </onrobot_3fg15/Geometry/base_link/right_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                            </onrobot_3fg15/Geometry/base_link/middle_finger_base_link/middle_fingertip_link/tn__13_silicone_fingertip_link_1_Xk5/tn__13_silicone_fingertip_link_1_Xk5>,
+                            </onrobot_3fg15/Geometry/base_link/middle_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                            </onrobot_3fg15/Geometry/base_link/base_link_1/base_link_1>,
+                        ]
+                        float physxCollision:contactOffset = 0.0004
+                        float physxCollision:restOffset = 0
+                    }
+                }
+            }
+
+            over "right_finger_base_link"
+            {
+                over "right_fingertip_link"
+                {
+                    over "tn__13_silicone_fingertip_link_1_Xk5" (
+                        instanceable = false
+                    )
+                    {
+                        over "tn__13_silicone_fingertip_link_1_Xk5" (
+                            prepend apiSchemas = ["PhysicsFilteredPairsAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            rel physics:filteredPairs = [
+                                </onrobot_3fg15/Geometry/base_link/left_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                                </onrobot_3fg15/Geometry/base_link/right_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                                </onrobot_3fg15/Geometry/base_link/middle_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                                </onrobot_3fg15/Geometry/base_link/base_link_1/base_link_1>,
+                            ]
+                            float physxCollision:contactOffset = 0.0004
+                            float physxCollision:restOffset = 0.0002
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "finger_base_link_1" (
+                    instanceable = false
+                )
+                {
+                    over "finger_base_link_1" (
+                        prepend apiSchemas = ["PhysicsFilteredPairsAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        rel physics:filteredPairs = [
+                            </onrobot_3fg15/Geometry/base_link/left_finger_base_link/left_fingertip_link/tn__13_silicone_fingertip_link_1_Xk5/tn__13_silicone_fingertip_link_1_Xk5>,
+                            </onrobot_3fg15/Geometry/base_link/left_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                            </onrobot_3fg15/Geometry/base_link/right_finger_base_link/right_fingertip_link/tn__13_silicone_fingertip_link_1_Xk5/tn__13_silicone_fingertip_link_1_Xk5>,
+                            </onrobot_3fg15/Geometry/base_link/middle_finger_base_link/middle_fingertip_link/tn__13_silicone_fingertip_link_1_Xk5/tn__13_silicone_fingertip_link_1_Xk5>,
+                            </onrobot_3fg15/Geometry/base_link/middle_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                            </onrobot_3fg15/Geometry/base_link/base_link_1/base_link_1>,
+                        ]
+                        float physxCollision:contactOffset = 0.0004
+                        float physxCollision:restOffset = 0
+                    }
+                }
+            }
+
+            over "middle_finger_base_link"
+            {
+                over "middle_fingertip_link"
+                {
+                    over "tn__13_silicone_fingertip_link_1_Xk5" (
+                        instanceable = false
+                    )
+                    {
+                        over "tn__13_silicone_fingertip_link_1_Xk5" (
+                            prepend apiSchemas = ["PhysicsFilteredPairsAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            rel physics:filteredPairs = [
+                                </onrobot_3fg15/Geometry/base_link/left_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                                </onrobot_3fg15/Geometry/base_link/right_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                                </onrobot_3fg15/Geometry/base_link/middle_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                                </onrobot_3fg15/Geometry/base_link/base_link_1/base_link_1>,
+                            ]
+                            float physxCollision:contactOffset = 0.0004
+                            float physxCollision:restOffset = 0.0002
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "finger_base_link_1" (
+                    instanceable = false
+                )
+                {
+                    over "finger_base_link_1" (
+                        prepend apiSchemas = ["PhysicsFilteredPairsAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        rel physics:filteredPairs = [
+                            </onrobot_3fg15/Geometry/base_link/left_finger_base_link/left_fingertip_link/tn__13_silicone_fingertip_link_1_Xk5/tn__13_silicone_fingertip_link_1_Xk5>,
+                            </onrobot_3fg15/Geometry/base_link/left_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                            </onrobot_3fg15/Geometry/base_link/right_finger_base_link/right_fingertip_link/tn__13_silicone_fingertip_link_1_Xk5/tn__13_silicone_fingertip_link_1_Xk5>,
+                            </onrobot_3fg15/Geometry/base_link/right_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                            </onrobot_3fg15/Geometry/base_link/middle_finger_base_link/middle_fingertip_link/tn__13_silicone_fingertip_link_1_Xk5/tn__13_silicone_fingertip_link_1_Xk5>,
+                            </onrobot_3fg15/Geometry/base_link/base_link_1/base_link_1>,
+                        ]
+                        float physxCollision:contactOffset = 0.0004
+                        float physxCollision:restOffset = 0
+                    }
+                }
+            }
+
+            over "base_link_1" (
+                instanceable = false
+            )
+            {
+                over "base_link_1" (
+                    prepend apiSchemas = ["PhysicsFilteredPairsAPI", "PhysxCollisionAPI"]
+                )
+                {
+                    rel physics:filteredPairs = [
+                        </onrobot_3fg15/Geometry/base_link/left_finger_base_link/left_fingertip_link/tn__13_silicone_fingertip_link_1_Xk5/tn__13_silicone_fingertip_link_1_Xk5>,
+                        </onrobot_3fg15/Geometry/base_link/left_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                        </onrobot_3fg15/Geometry/base_link/right_finger_base_link/right_fingertip_link/tn__13_silicone_fingertip_link_1_Xk5/tn__13_silicone_fingertip_link_1_Xk5>,
+                        </onrobot_3fg15/Geometry/base_link/right_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                        </onrobot_3fg15/Geometry/base_link/middle_finger_base_link/middle_fingertip_link/tn__13_silicone_fingertip_link_1_Xk5/tn__13_silicone_fingertip_link_1_Xk5>,
+                        </onrobot_3fg15/Geometry/base_link/middle_finger_base_link/finger_base_link_1/finger_base_link_1>,
+                    ]
+                    float physxCollision:contactOffset = 0.0004
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
+    }
+}
+

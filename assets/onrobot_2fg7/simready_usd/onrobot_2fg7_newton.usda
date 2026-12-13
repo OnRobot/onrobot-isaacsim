@@ -1,0 +1,18 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_2fg7"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+    doc = "Optional Newton/MuJoCo variant preset. The canonical asset is onrobot_2fg7.usda. This wrapper only references that asset and selects Physics=mujoco and Newton=Enabled; it does not select the application engine, configure the solver, or install controller/sensor code. See README.md for runtime requirements."
+)
+
+def Xform "onrobot_2fg7" (
+    prepend references = @./onrobot_2fg7.usda@
+    variants = {
+        string Newton = "Enabled"
+        string Physics = "mujoco"
+    }
+)
+{
+}

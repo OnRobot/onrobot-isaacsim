@@ -16,6 +16,13 @@ over "onrobot_2fg14"
 {
     over "Physics"
     {
+        over "fingertip_physics_material" (
+            prepend apiSchemas = ["PhysxMaterialAPI"]
+        )
+        {
+            token physxMaterial:frictionCombineMode = "average"
+        }
+
         over "finger_stroke" (
             prepend apiSchemas = ["PhysxJointAPI"]
         )
@@ -26,7 +33,7 @@ over "onrobot_2fg14"
         }
 
         over "left_finger_base_joint" (
-            delete apiSchemas = ["PhysicsDriveAPI:linear"]
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "NewtonMimicAPI"]
             prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotX"]
         )
         {

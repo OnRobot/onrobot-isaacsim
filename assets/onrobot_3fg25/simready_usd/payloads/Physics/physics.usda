@@ -1,0 +1,225 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "onrobot_3fg25"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+def "onrobot_3fg25"
+{
+    def "Physics"
+    {
+        def PhysicsRevoluteJoint "right_finger_base_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular"]
+            prepend apiSchemas = ["NewtonJointAPI", "NewtonMimicAPI", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            rel newton:mimicJoint = </onrobot_3fg25/Physics/finger_angle>
+            float newton:velocityLimit = 70.47381
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </onrobot_3fg25/Geometry/base_link>
+            custom rel physics:body1
+            append rel physics:body1 = </onrobot_3fg25/Geometry/base_link/right_finger_base_link>
+            point3f physics:localPos0 = (0.032043, -0.0185, 0.1148)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.0000016960347, 0.46173155, 0.8870197, 0.0000032582054)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 149.99998
+            custom float urdf:limit:effort = 16.47
+        }
+
+        def PhysicsRevoluteJoint "middle_finger_base_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular"]
+            prepend apiSchemas = ["NewtonJointAPI", "NewtonMimicAPI", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            rel newton:mimicJoint = </onrobot_3fg25/Physics/finger_angle>
+            float newton:velocityLimit = 70.47381
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </onrobot_3fg25/Geometry/base_link>
+            custom rel physics:body1
+            append rel physics:body1 = </onrobot_3fg25/Geometry/base_link/middle_finger_base_link>
+            point3f physics:localPos0 = (0, 0.037, 0.1148)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.000001973656, -0.5373117, 0.8433837, -0.0000030979215)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 149.99998
+            custom float urdf:limit:effort = 16.47
+        }
+
+        def PhysicsRevoluteJoint "finger_angle" (
+            prepend apiSchemas = ["NewtonJointAPI", "PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.08726646
+            float drive:angular:physics:maxForce = 16.47
+            float drive:angular:physics:stiffness = 1.7453293
+            uniform token drive:angular:physics:type = "force"
+            float newton:velocityLimit = 70.47381
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            append rel physics:body0 = </onrobot_3fg25/Geometry/base_link>
+            custom rel physics:body1
+            append rel physics:body1 = </onrobot_3fg25/Geometry/base_link/left_finger_base_link>
+            point3f physics:localPos0 = (-0.032043, -0.0185, 0.1148)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-0.000003669709, 0.99904823, 0.043619156, -1.602221e-7)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 149.99998
+            custom float urdf:limit:effort = 16.47
+        }
+
+        def PhysicsFixedJoint "root_joint"
+        {
+            custom rel physics:body0
+            append rel physics:body0 = </onrobot_3fg25>
+            custom rel physics:body1
+            append rel physics:body1 = </onrobot_3fg25/Geometry/base_link>
+            point3f physics:localPos0 = (0, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "left_fingertip_joint"
+        {
+            custom rel physics:body0
+            append rel physics:body0 = </onrobot_3fg25/Geometry/base_link/left_finger_base_link>
+            custom rel physics:body1
+            append rel physics:body1 = </onrobot_3fg25/Geometry/base_link/left_finger_base_link/left_fingertip_link>
+            point3f physics:localPos0 = (6.938894e-18, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "right_fingertip_joint"
+        {
+            custom rel physics:body0
+            append rel physics:body0 = </onrobot_3fg25/Geometry/base_link/right_finger_base_link>
+            custom rel physics:body1
+            append rel physics:body1 = </onrobot_3fg25/Geometry/base_link/right_finger_base_link/right_fingertip_link>
+            point3f physics:localPos0 = (6.938894e-18, 3.469447e-18, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "middle_fingertip_joint"
+        {
+            custom rel physics:body0
+            append rel physics:body0 = </onrobot_3fg25/Geometry/base_link/middle_finger_base_link>
+            custom rel physics:body1
+            append rel physics:body1 = </onrobot_3fg25/Geometry/base_link/middle_finger_base_link/middle_fingertip_link>
+            point3f physics:localPos0 = (0, 3.469447e-18, -1.3877788e-17)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def Material "FingertipContact" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.5
+            float physics:restitution = 0
+            float physics:staticFriction = 0.6
+        }
+    }
+
+    over "Geometry"
+    {
+        over "base_link" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsArticulationRootAPI", "NewtonArticulationRootAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+        )
+        {
+            double[] newton:inertia = [0.00082218, 0.00082782, 0.0012893, -3.3986e-7, 4.3329e-7, -2.8894e-7]
+            bool newton:selfCollisionEnabled = 0
+            point3f physics:centerOfMass = (-0.00030817, 0.00006561, 0.079077)
+            float3 physics:diagonalInertia = (0.0008221592, 0.0008278402, 0.0012893006)
+            float physics:mass = 0.90519
+            quatf physics:principalAxes = (0.99955106, 0.0003271584, 0.00045441967, 0.029955588)
+
+            over "left_finger_base_link" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+            )
+            {
+                double[] newton:inertia = [0.000040179, 0.000039216, 0.000075207, -1.8959e-12, 2.5759e-14, 4.0292e-9]
+                point3f physics:centerOfMass = (1.2871e-9, 0.0000044895, 0.005108)
+                float3 physics:diagonalInertia = (0.000039216, 0.000040179, 0.000075207)
+                float physics:mass = 0.20122
+                quatf physics:principalAxes = (0.000039580158, 0.7071075, 0.7071061, -0.000039580595)
+
+                over "left_fingertip_link" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI", "MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding:physics = </onrobot_3fg25/Physics/FingertipContact>
+                    double[] newton:inertia = [0.0000042087, 0.000013719, 0.000011342, -2.0056e-9, 0.0000043014, 6.994e-10]
+                    point3f physics:centerOfMass = (0.019608, -0.0000021641, -0.011747)
+                    float3 physics:diagonalInertia = (0.0000021875921, 0.000013363107, 0.000013719001)
+                    float physics:mass = 0.07505
+                    quatf physics:principalAxes = (-0.6899219, 0.69032013, -0.1539441, -0.15416574)
+                }
+            }
+
+            over "right_finger_base_link" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+            )
+            {
+                double[] newton:inertia = [0.000040179, 0.000039216, 0.000075207, -1.8959e-12, 2.5759e-14, 4.0292e-9]
+                point3f physics:centerOfMass = (1.2871e-9, 0.0000044895, 0.005108)
+                float3 physics:diagonalInertia = (0.000039216, 0.000040179, 0.000075207)
+                float physics:mass = 0.20122
+                quatf physics:principalAxes = (0.000039580158, 0.7071075, 0.7071061, -0.000039580595)
+
+                over "right_fingertip_link" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI", "MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding:physics = </onrobot_3fg25/Physics/FingertipContact>
+                    double[] newton:inertia = [0.0000042087, 0.000013719, 0.000011342, -2.0056e-9, 0.0000043014, 6.994e-10]
+                    point3f physics:centerOfMass = (0.019608, -0.0000021641, -0.011747)
+                    float3 physics:diagonalInertia = (0.0000021875921, 0.000013363107, 0.000013719001)
+                    float physics:mass = 0.07505
+                    quatf physics:principalAxes = (-0.6899219, 0.69032013, -0.1539441, -0.15416574)
+                }
+            }
+
+            over "middle_finger_base_link" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+            )
+            {
+                double[] newton:inertia = [0.000040179, 0.000039216, 0.000075207, -1.8959e-12, 2.5759e-14, 4.0292e-9]
+                point3f physics:centerOfMass = (1.2871e-9, 0.0000044895, 0.005108)
+                float3 physics:diagonalInertia = (0.000039216, 0.000040179, 0.000075207)
+                float physics:mass = 0.20122
+                quatf physics:principalAxes = (0.000039580158, 0.7071075, 0.7071061, -0.000039580595)
+
+                over "middle_fingertip_link" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI", "MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding:physics = </onrobot_3fg25/Physics/FingertipContact>
+                    double[] newton:inertia = [0.0000042087, 0.000013719, 0.000011342, -2.0056e-9, 0.0000043014, 6.994e-10]
+                    point3f physics:centerOfMass = (0.019608, -0.0000021641, -0.011747)
+                    float3 physics:diagonalInertia = (0.0000021875921, 0.000013363107, 0.000013719001)
+                    float physics:mass = 0.07505
+                    quatf physics:principalAxes = (-0.6899219, 0.69032013, -0.1539441, -0.15416574)
+                }
+            }
+        }
+    }
+}
+

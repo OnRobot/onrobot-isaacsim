@@ -1,0 +1,348 @@
+#usda 1.0
+(
+    customLayerData = {
+        string assetStructureVersion = "3.0"
+    }
+    defaultPrim = "onrobot_rg2_ft"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./robot.usda@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "onrobot_rg2_ft" (
+    assetInfo = {
+        string name = "OnRobot RG2-FT"
+    }
+    kind = "component"
+)
+{
+    def Scope "Geometry"
+    {
+        def Xform "base_link"
+        {
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:translate = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Xform "visuals" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/base_link/visuals>
+            )
+            {
+            }
+
+            def Xform "robot_side_qc"
+            {
+                def Xform "Visuals" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/receiver_visuals>
+                )
+                {
+                }
+
+                def Xform "Collisions" (
+                    prepend references = @./geometries.usd@</Geometries/receiver_collisions>
+                )
+                {
+                }
+            }
+
+            def Xform "tool_side_qc_parts" (
+                prepend references = @./instances.usda@</Instances/tool_side_qc_parts>
+            )
+            {
+            }
+
+            def Xform "BaseCollisions" (
+                prepend references = @./geometries.usd@</Geometries/retained_base_collisions>
+            )
+            {
+            }
+
+            def Xform "tool_side_qc_mount"
+            {
+                double3 xformOp:translate = (0, 0, 0.013640000000000001)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+
+        def Xform "body_link"
+        {
+            quatd xformOp:orient = (-0.7071054825112363, 0, 0.7071080798594735, 0)
+            double3 xformOp:translate = (0, 0, 0.04734)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Xform "visuals" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/body_link/visuals>
+            )
+            {
+            }
+
+            def Xform "collisions" (
+                prepend references = @./instances.usda@</Instances/body_link/collisions>
+            )
+            {
+            }
+
+            def Xform "frames"
+            {
+                def Xform "imu_link"
+                {
+                    quatd xformOp:orient = (0.5, -0.5, 0.5, 0.5)
+                    double3 xformOp:translate = (0.08525, 0.024, 0.00005)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+            }
+        }
+
+        def Xform "right_inner_proximal_finger_link"
+        {
+            quatd xformOp:orient = (0.12338877350679044, 0.12338922673989539, -0.6962566868403766, 0.6962592443386891)
+            double3 xformOp:translate = (-0.007550339771421122, 0, 0.13983997226667744)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Xform "visuals" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/right_inner_proximal_finger_link/visuals>
+            )
+            {
+            }
+
+            def Xform "collisions" (
+                prepend references = @./instances.usda@</Instances/right_inner_proximal_finger_link/collisions>
+            )
+            {
+            }
+        }
+
+        def Xform "right_finger_tip_link"
+        {
+            quatd xformOp:orient = (0.49999954501967064, 0.49999861837440457, -0.4999997050862509, 0.5000021315129275)
+            double3 xformOp:translate = (-0.06870103884749948, -1.4092618705857426e-8, 0.14223957968601722)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Xform "frames"
+            {
+                def Xform "right_inner_finger_tip_link"
+                {
+                    quatd xformOp:orient = (1, -2.0216925147260746e-17, 6.95704286612339e-17, -1.714162143915847e-17)
+                    double3 xformOp:translate = (0.016490374636540156, -0.00952839864452542, 5.549132222627856e-8)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Xform "right_finger_tip_center_link"
+                {
+                    quatd xformOp:orient = (0.7071067811865477, 0.7071067811865475, 1.1034455533203478e-22, 1.8417559200225372e-22)
+                    double3 xformOp:translate = (0.04000000000000001, -0.01050000000000001, -1.0587911840678754e-22)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+                    def Xform "right_ft_sensor_link"
+                    {
+                        quatd xformOp:orient = (0, 0.7071067811865476, 0.7071067811865476, 0)
+                        uniform token[] xformOpOrder = ["xformOp:orient"]
+                    }
+                }
+            }
+
+            def Xform "visuals" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/right_finger_tip_link/visuals>
+            )
+            {
+            }
+
+            def Xform "collisions" (
+                prepend references = @./instances.usda@</Instances/right_finger_tip_link/collisions>
+            )
+            {
+            }
+        }
+
+        def Xform "right_outer_proximal_finger_link"
+        {
+            quatd xformOp:orient = (0.14760806261457135, 0.1476086048102561, -0.6915273120048268, 0.6915298521311436)
+            double3 xformOp:translate = (-0.017050279163472827, 0, 0.12333993737134027)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Xform "visuals" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/right_outer_proximal_finger_link/visuals>
+            )
+            {
+            }
+
+            def Xform "collisions" (
+                prepend references = @./instances.usda@</Instances/right_outer_proximal_finger_link/collisions>
+            )
+            {
+            }
+        }
+
+        def Xform "right_finger_cover_arm_link"
+        {
+            quatd xformOp:orient = (0.49999954501967075, 0.4999986183744047, -0.4999997050862509, 0.5000021315129275)
+            double3 xformOp:translate = (-0.036176042949704265, 0.0002999912108693256, 0.12927336155854594)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Xform "visuals" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/right_finger_cover_arm_link/visuals>
+            )
+            {
+            }
+
+            def Xform "collisions" (
+                prepend references = @./instances.usda@</Instances/right_finger_cover_arm_link/collisions>
+            )
+            {
+            }
+        }
+
+        def Xform "right_finger_cover_link"
+        {
+            quatd xformOp:orient = (0.10752403136298734, 0.10752471899429171, -0.6988825067690921, 0.6988850114409378)
+            double3 xformOp:translate = (-0.031426073253704494, 0.0003000259976810793, 0.1375233790061562)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Xform "visuals" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/right_finger_cover_link/visuals>
+            )
+            {
+            }
+
+            def Xform "collisions" (
+                prepend references = @./instances.usda@</Instances/right_finger_cover_link/collisions>
+            )
+            {
+            }
+        }
+
+        def Xform "left_inner_proximal_finger_link"
+        {
+            quatd xformOp:orient = (-0.6965807755195754, 0.6965833342083343, 0.12154582088247731, 0.12154626734602686)
+            double3 xformOp:translate = (0.007449660228477685, 0, 0.13984002736475398)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Xform "visuals" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/left_inner_proximal_finger_link/visuals>
+            )
+            {
+            }
+
+            def Xform "collisions" (
+                prepend references = @./instances.usda@</Instances/left_inner_proximal_finger_link/collisions>
+            )
+            {
+            }
+        }
+
+        def Xform "left_finger_tip_link"
+        {
+            quatd xformOp:orient = (-0.49999787095461184, 0.5000002924394633, 0.5000013880412683, 0.5000004485579101)
+            double3 xformOp:translate = (0.0686997858895092, -1.409261869934013e-8, 0.14196607156311902)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Xform "frames"
+            {
+                def Xform "left_inner_finger_tip_link"
+                {
+                    quatd xformOp:orient = (1, 9.493200729619038e-18, -7.670785873233168e-18, -2.3488451094207058e-17)
+                    double3 xformOp:translate = (0.016490525283839513, -0.009528449259854917, -5.545267463379007e-8)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Xform "left_finger_tip_center_link"
+                {
+                    quatd xformOp:orient = (0.7071067811865477, 0.7071067811865474, 1.074328568227917e-22, -3.051363755819316e-22)
+                    double3 xformOp:translate = (0.04000000000000001, -0.010499999999999995, -5.293955920339377e-23)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+                    def Xform "left_ft_sensor_link"
+                    {
+                        quatd xformOp:orient = (0.7071067811865476, 0, 0, -0.7071067811865476)
+                        uniform token[] xformOpOrder = ["xformOp:orient"]
+                    }
+                }
+            }
+
+            def Xform "visuals" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/left_finger_tip_link/visuals>
+            )
+            {
+            }
+
+            def Xform "collisions" (
+                prepend references = @./instances.usda@</Instances/left_finger_tip_link/collisions>
+            )
+            {
+            }
+        }
+
+        def Xform "left_outer_proximal_finger_link"
+        {
+            quatd xformOp:orient = (-0.6919155093229421, 0.69191805087519, 0.14577754064265858, 0.14577807611444824)
+            double3 xformOp:translate = (0.0169497208362978, 0, 0.12334006226031377)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Xform "visuals" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/left_outer_proximal_finger_link/visuals>
+            )
+            {
+            }
+
+            def Xform "collisions" (
+                prepend references = @./instances.usda@</Instances/left_outer_proximal_finger_link/collisions>
+            )
+            {
+            }
+        }
+
+        def Xform "left_finger_cover_arm_link"
+        {
+            quatd xformOp:orient = (-0.4999978709546119, 0.5000002924394633, 0.5000013880412684, 0.5000004485579103)
+            double3 xformOp:translate = (0.03610662015817699, 0.000299991210869328, 0.12917217777386655)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Xform "visuals" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/left_finger_cover_arm_link/visuals>
+            )
+            {
+            }
+
+            def Xform "collisions" (
+                prepend references = @./instances.usda@</Instances/left_finger_cover_arm_link/collisions>
+            )
+            {
+            }
+        }
+
+        def Xform "left_finger_cover_link"
+        {
+            quatd xformOp:orient = (-0.6991646030107005, 0.6991671094934712, 0.10567418551987187, 0.10567486652059592)
+            double3 xformOp:translate = (0.031356583691919133, 0.0003000259783544915, 0.1374221567779618)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Xform "visuals" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/left_finger_cover_link/visuals>
+            )
+            {
+            }
+
+            def Xform "collisions" (
+                prepend references = @./instances.usda@</Instances/left_finger_cover_link/collisions>
+            )
+            {
+            }
+        }
+    }
+}

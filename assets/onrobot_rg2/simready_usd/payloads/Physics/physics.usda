@@ -36,17 +36,8 @@ over "onrobot_rg2" (
                 </onrobot_rg2/Geometry/right_inner_proximal_finger_link>,
                 </onrobot_rg2/Geometry/left_inner_proximal_finger_link>,
             ]
-            float physics:mass = 0.193452
+            float physics:mass = 0.263
             quatf physics:principalAxes = (0.0047023413, 0.7093511, 0.7048381, -0.0014770064)
-
-            over "base_link"
-            {
-                over "geo_10_1" (
-                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
-                )
-                {
-                }
-            }
         }
 
         over "body_link" (
@@ -104,7 +95,7 @@ over "onrobot_rg2" (
                 </onrobot_rg2/Geometry/right_inner_proximal_finger_link>,
                 </onrobot_rg2/Geometry/left_inner_proximal_finger_link>,
             ]
-            float physics:mass = 0.00094982545
+            float physics:mass = 0.04
             quatf physics:principalAxes = (1, 0, 0, 0)
 
             over "right_outer_proximal_finger_link"
@@ -172,7 +163,7 @@ over "onrobot_rg2" (
                 </onrobot_rg2/Geometry/right_inner_proximal_finger_link>,
                 </onrobot_rg2/Geometry/left_inner_proximal_finger_link>,
             ]
-            float physics:mass = 0.0023859623
+            float physics:mass = 0.0024
             quatf physics:principalAxes = (0.99903536, -6.0907075e-7, -7.8504364e-8, 0.04391347)
 
             over "right_finger_cover_link"
@@ -274,7 +265,7 @@ over "onrobot_rg2" (
                 </onrobot_rg2/Geometry/right_inner_proximal_finger_link>,
                 </onrobot_rg2/Geometry/left_inner_proximal_finger_link>,
             ]
-            float physics:mass = 0.00094982545
+            float physics:mass = 0.04
             quatf physics:principalAxes = (1, 0, 0, 0)
 
             over "left_outer_proximal_finger_link"
@@ -342,7 +333,7 @@ over "onrobot_rg2" (
                 </onrobot_rg2/Geometry/right_inner_proximal_finger_link>,
                 </onrobot_rg2/Geometry/left_inner_proximal_finger_link>,
             ]
-            float physics:mass = 0.0011929825
+            float physics:mass = 0.0024
             quatf physics:principalAxes = (0.999017, -0.004430942, 0.0043652654, 0.043890566)
 
             over "left_finger_cover_link"
@@ -444,7 +435,7 @@ over "onrobot_rg2" (
                 </onrobot_rg2/Geometry/left_finger_tip_link>,
                 </onrobot_rg2/Geometry/left_inner_proximal_finger_link>,
             ]
-            float physics:mass = 0.0110525135
+            float physics:mass = 0.016
             quatf physics:principalAxes = (0.706909, -0.7069087, 0.016729632, 0.016729655)
 
             over "right_inner_proximal_finger_link" (
@@ -475,7 +466,7 @@ over "onrobot_rg2" (
                 </onrobot_rg2/Geometry/left_finger_tip_link>,
                 </onrobot_rg2/Geometry/right_inner_proximal_finger_link>,
             ]
-            float physics:mass = 0.0110525135
+            float physics:mass = 0.016
             quatf physics:principalAxes = (0.706909, -0.7069087, 0.016729632, 0.016729655)
 
             over "left_inner_proximal_finger_link" (
@@ -489,13 +480,12 @@ over "onrobot_rg2" (
     over "Physics"
     {
         def Material "fingertip_physics_material" (
-            prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
         )
         {
             float physics:dynamicFriction = 0.5
             float physics:restitution = 0
             float physics:staticFriction = 0.6
-            token physxMaterial:frictionCombineMode = "average"
         }
 
         def PhysicsFixedJoint "root_joint"
@@ -744,4 +734,3 @@ over "onrobot_rg2" (
         }
     }
 }
-

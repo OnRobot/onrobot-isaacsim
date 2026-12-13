@@ -1,0 +1,547 @@
+#usda 1.0
+(
+    customLayerData = {
+        string configuration_catalog_sha256 = "dbc155232856df2c9eb76d9519b5b3e0082872d4c1853910b5301295de06cdd6"
+    }
+)
+
+over "onrobot_3fg25" (
+    variants = {
+        string FingerPosition = "2"
+        string Fingertips = "silicone"
+    }
+    prepend variantSets = ["FingerPosition", "Fingertips"]
+)
+{
+    variantSet "FingerPosition" = {
+        "1" (
+            prepend variantSets = "Fingertips"
+        ) {
+            custom int onrobot:fingerPosition = 1
+
+            variantSet "Fingertips" = {
+                "knurled" {
+                    over "Geometry"
+                    {
+                        over "base_link"
+                        {
+                            over "grasp_site"
+                            {
+                                custom float gripper_maxOpening = 0.11008749
+                            }
+                        }
+                    }
+                }
+                "silicone" {
+                    over "Geometry"
+                    {
+                        over "base_link"
+                        {
+                            over "grasp_site"
+                            {
+                                custom float gripper_maxOpening = 0.10658749
+                            }
+                        }
+                    }
+                }
+                "steel" {
+                    over "Geometry"
+                    {
+                        over "base_link"
+                        {
+                            over "grasp_site"
+                            {
+                                custom float gripper_maxOpening = 0.11008749
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "Geometry"
+            {
+                over "base_link"
+                {
+                    over "left_finger_base_link"
+                    {
+                        over "left_fingertip_link"
+                        {
+                            custom double3 xformOp:translate = (-0.012, 0, 0)
+                        }
+                    }
+
+                    over "right_finger_base_link"
+                    {
+                        over "right_fingertip_link"
+                        {
+                            custom double3 xformOp:translate = (-0.012, 0, 0)
+                        }
+                    }
+
+                    over "middle_finger_base_link"
+                    {
+                        over "middle_fingertip_link"
+                        {
+                            custom double3 xformOp:translate = (-0.012, 0, 0)
+                        }
+                    }
+                }
+            }
+
+            over "Physics"
+            {
+                over "finger_angle"
+                {
+                    float physics:lowerLimit = 0
+                }
+
+                over "left_fingertip_joint"
+                {
+                    point3f physics:localPos0 = (-0.012, 0, 0)
+                }
+
+                over "right_finger_base_joint"
+                {
+                    float physics:lowerLimit = 0
+                }
+
+                over "right_fingertip_joint"
+                {
+                    point3f physics:localPos0 = (-0.012, 0, 0)
+                }
+
+                over "middle_finger_base_joint"
+                {
+                    float physics:lowerLimit = 0
+                }
+
+                over "middle_fingertip_joint"
+                {
+                    point3f physics:localPos0 = (-0.012, 0, 0)
+                }
+            }
+
+        }
+        "2" (
+            prepend variantSets = "Fingertips"
+        ) {
+            custom int onrobot:fingerPosition = 2
+
+            variantSet "Fingertips" = {
+                "knurled" {
+                    over "Geometry"
+                    {
+                        over "base_link"
+                        {
+                            over "grasp_site"
+                            {
+                                custom float gripper_maxOpening = 0.1340599
+                            }
+                        }
+                    }
+                }
+                "silicone" {
+                    over "Geometry"
+                    {
+                        over "base_link"
+                        {
+                            over "grasp_site"
+                            {
+                                custom float gripper_maxOpening = 0.1305599
+                            }
+                        }
+                    }
+                }
+                "steel" {
+                    over "Geometry"
+                    {
+                        over "base_link"
+                        {
+                            over "grasp_site"
+                            {
+                                custom float gripper_maxOpening = 0.1340599
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "Geometry"
+            {
+                over "base_link"
+                {
+                    over "left_finger_base_link"
+                    {
+                        over "left_fingertip_link"
+                        {
+                            custom double3 xformOp:translate = (0, 0, 0)
+                        }
+                    }
+
+                    over "right_finger_base_link"
+                    {
+                        over "right_fingertip_link"
+                        {
+                            custom double3 xformOp:translate = (0, 0, 0)
+                        }
+                    }
+
+                    over "middle_finger_base_link"
+                    {
+                        over "middle_fingertip_link"
+                        {
+                            custom double3 xformOp:translate = (0, 0, 0)
+                        }
+                    }
+                }
+            }
+
+            over "Physics"
+            {
+                over "finger_angle"
+                {
+                    float physics:lowerLimit = 0
+                }
+
+                over "left_fingertip_joint"
+                {
+                    point3f physics:localPos0 = (0, 0, 0)
+                }
+
+                over "right_finger_base_joint"
+                {
+                    float physics:lowerLimit = 0
+                }
+
+                over "right_fingertip_joint"
+                {
+                    point3f physics:localPos0 = (0, 0, 0)
+                }
+
+                over "middle_finger_base_joint"
+                {
+                    float physics:lowerLimit = 0
+                }
+
+                over "middle_fingertip_joint"
+                {
+                    point3f physics:localPos0 = (0, 0, 0)
+                }
+            }
+
+        }
+        "3" (
+            prepend variantSets = "Fingertips"
+        ) {
+            custom int onrobot:fingerPosition = 3
+
+            variantSet "Fingertips" = {
+                "knurled" {
+                    over "Geometry"
+                    {
+                        over "base_link"
+                        {
+                            over "grasp_site"
+                            {
+                                custom float gripper_maxOpening = 0.15804005
+                            }
+                        }
+                    }
+                }
+                "silicone" {
+                    over "Geometry"
+                    {
+                        over "base_link"
+                        {
+                            over "grasp_site"
+                            {
+                                custom float gripper_maxOpening = 0.15454005
+                            }
+                        }
+                    }
+                }
+                "steel" {
+                    over "Geometry"
+                    {
+                        over "base_link"
+                        {
+                            over "grasp_site"
+                            {
+                                custom float gripper_maxOpening = 0.15804005
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "Geometry"
+            {
+                over "base_link"
+                {
+                    over "left_finger_base_link"
+                    {
+                        over "left_fingertip_link"
+                        {
+                            custom double3 xformOp:translate = (0.012, 0, 0)
+                        }
+                    }
+
+                    over "right_finger_base_link"
+                    {
+                        over "right_fingertip_link"
+                        {
+                            custom double3 xformOp:translate = (0.012, 0, 0)
+                        }
+                    }
+
+                    over "middle_finger_base_link"
+                    {
+                        over "middle_fingertip_link"
+                        {
+                            custom double3 xformOp:translate = (0.012, 0, 0)
+                        }
+                    }
+                }
+            }
+
+            over "Physics"
+            {
+                over "finger_angle"
+                {
+                    float physics:lowerLimit = 0
+                }
+
+                over "left_fingertip_joint"
+                {
+                    point3f physics:localPos0 = (0.012, 0, 0)
+                }
+
+                over "right_finger_base_joint"
+                {
+                    float physics:lowerLimit = 0
+                }
+
+                over "right_fingertip_joint"
+                {
+                    point3f physics:localPos0 = (0.012, 0, 0)
+                }
+
+                over "middle_finger_base_joint"
+                {
+                    float physics:lowerLimit = 0
+                }
+
+                over "middle_fingertip_joint"
+                {
+                    point3f physics:localPos0 = (0.012, 0, 0)
+                }
+            }
+
+        }
+    }
+    variantSet "Fingertips" = {
+        "knurled" {
+            custom double onrobot:fingertipDiameter = 0.013
+
+            def "Geometry"
+            {
+                def "base_link"
+                {
+                    def "left_finger_base_link"
+                    {
+                        def "left_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_Yd5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            def Xform "ConfiguredVisuals" (
+                                instanceable = true
+                                references = @./fingertips/steel.usd@</Fingertip/Visuals>
+                            )
+                            {
+                            }
+
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                instanceable = false
+                                references = @./fingertips/steel.usd@</Fingertip/Collision>
+                            )
+                            {
+                            }
+                        }
+                    }
+
+                    def "right_finger_base_link"
+                    {
+                        def "right_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_Yd5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            def Xform "ConfiguredVisuals" (
+                                instanceable = true
+                                references = @./fingertips/steel.usd@</Fingertip/Visuals>
+                            )
+                            {
+                            }
+
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                instanceable = false
+                                references = @./fingertips/steel.usd@</Fingertip/Collision>
+                            )
+                            {
+                            }
+                        }
+                    }
+
+                    def "middle_finger_base_link"
+                    {
+                        def "middle_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_Yd5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            def Xform "ConfiguredVisuals" (
+                                instanceable = true
+                                references = @./fingertips/steel.usd@</Fingertip/Visuals>
+                            )
+                            {
+                            }
+
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                instanceable = false
+                                references = @./fingertips/steel.usd@</Fingertip/Collision>
+                            )
+                            {
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "Physics"
+            {
+                over "FingertipContact" (
+                    prepend apiSchemas = ["PhysicsMaterialAPI"]
+                )
+                {
+                    float physics:dynamicFriction = 0.6
+                    float physics:staticFriction = 0.6
+                }
+            }
+
+        }
+        "silicone" {
+            custom double onrobot:fingertipDiameter = 0.0165
+
+        }
+        "steel" {
+            custom double onrobot:fingertipDiameter = 0.013
+
+            def "Geometry"
+            {
+                def "base_link"
+                {
+                    def "left_finger_base_link"
+                    {
+                        def "left_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_Yd5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            def Xform "ConfiguredVisuals" (
+                                instanceable = true
+                                references = @./fingertips/steel.usd@</Fingertip/Visuals>
+                            )
+                            {
+                            }
+
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                instanceable = false
+                                references = @./fingertips/steel.usd@</Fingertip/Collision>
+                            )
+                            {
+                            }
+                        }
+                    }
+
+                    def "right_finger_base_link"
+                    {
+                        def "right_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_Yd5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            def Xform "ConfiguredVisuals" (
+                                instanceable = true
+                                references = @./fingertips/steel.usd@</Fingertip/Visuals>
+                            )
+                            {
+                            }
+
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                instanceable = false
+                                references = @./fingertips/steel.usd@</Fingertip/Collision>
+                            )
+                            {
+                            }
+                        }
+                    }
+
+                    def "middle_finger_base_link"
+                    {
+                        def "middle_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_Yd5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            def Xform "ConfiguredVisuals" (
+                                instanceable = true
+                                references = @./fingertips/steel.usd@</Fingertip/Visuals>
+                            )
+                            {
+                            }
+
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                instanceable = false
+                                references = @./fingertips/steel.usd@</Fingertip/Collision>
+                            )
+                            {
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "Physics"
+            {
+                over "FingertipContact" (
+                    prepend apiSchemas = ["PhysicsMaterialAPI"]
+                )
+                {
+                    float physics:dynamicFriction = 0.15
+                    float physics:staticFriction = 0.15
+                }
+            }
+
+        }
+    }
+}
+

@@ -1,0 +1,170 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_2fg7"
+    metersPerUnit = 1
+    subLayers = [
+        @../onrobot_2fg7/simready_usd/onrobot_2fg7.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "onrobot_2fg7"
+{
+    float3[] extentsHint = None
+    custom string onrobot:assembly = "2fg7_aluminum_inward"
+    custom string onrobot:assemblyHash = "122561ec0ee060c58a4bd21ac0cf25a87ce995a3129ccc048f73e3afaf299356"
+    custom double2 onrobot:externalApertureRange = (0.001, 0.039)
+    custom string onrobot:performanceStatus = "not_established"
+
+    over "Physics"
+    {
+        def Material "aluminum_contact_material" (
+            prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.15
+            float physics:restitution = 0
+            float physics:staticFriction = 0.15
+            uniform token physxMaterial:frictionCombineMode = "average"
+        }
+
+        over "finger_stroke"
+        {
+            float drive:linear:physics:targetPosition = 0.019
+            float physics:lowerLimit = 0
+            float state:linear:physics:position = 0.019
+        }
+
+        over "right_fingertip_joint"
+        {
+            quatf physics:localRot0 = (0, 1, 0, 0)
+        }
+
+        over "left_finger_base_joint"
+        {
+            float physics:lowerLimit = 0
+            float state:linear:physics:position = 0.019
+        }
+
+        over "left_fingertip_joint"
+        {
+            quatf physics:localRot0 = (0, 1, 0, 0)
+        }
+    }
+
+    over "Materials"
+    {
+        def Material "AluminumTip"
+        {
+            token outputs:surface.connect = </onrobot_2fg7/Materials/AluminumTip/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.55, 0.57, 0.6)
+                float inputs:metallic = 0.6
+                float inputs:roughness = 0.4
+                token outputs:surface
+            }
+        }
+    }
+
+    over "Geometry"
+    {
+        over "base_link"
+        {
+            over "grasp_site" (
+                active = false
+            )
+            {
+            }
+        }
+        over "right_fingertip_link" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </onrobot_2fg7/Physics/aluminum_contact_material>
+            point3f physics:centerOfMass = (0.016127, -0.0000026011, 0.0052419)
+            float3 physics:diagonalInertia = (0.0000019904685, 0.0000050640733, 0.0000062866584)
+            float physics:mass = 0.028
+            quatf physics:principalAxes = (0.994683, -0.0023272866, 0.10295749, 0.00022851651)
+            quatf xformOp:orient = (-0.70710546, -0.0000025973434, 0.7071081, -0.000002597353)
+            double3 xformOp:translate = (0.0305, 0, 0.11299)
+
+            over "silicone_fingertip_link" (
+                active = false
+            )
+            {
+            }
+
+            over "Collisions" (
+                active = false
+            )
+            {
+            }
+
+            def Mesh "aluminum_tip" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexDecompositionCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+                prepend references = @./2fg7_aluminum_tip.usda@
+            )
+            {
+                rel material:binding = </onrobot_2fg7/Materials/AluminumTip>
+                uniform token physics:approximation = "convexDecomposition"
+                float physxCollision:contactOffset = 0.0001
+                float physxCollision:restOffset = 0
+                float physxConvexDecompositionCollision:errorPercentage = 0.1
+                bool physxConvexDecompositionCollision:shrinkWrap = 1
+                int physxConvexDecompositionCollision:voxelResolution = 1000000
+            }
+        }
+
+        over "right_finger_base_link"
+        {
+            double3 xformOp:translate = (0.0305, 0, 0.11299)
+        }
+
+        over "left_fingertip_link" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </onrobot_2fg7/Physics/aluminum_contact_material>
+            point3f physics:centerOfMass = (0.016127, -0.0000026011, 0.0052419)
+            float3 physics:diagonalInertia = (0.0000019904685, 0.0000050640733, 0.0000062866584)
+            float physics:mass = 0.028
+            quatf physics:principalAxes = (0.994683, -0.0023272866, 0.10295749, 0.00022851651)
+            quatf xformOp:orient = (0, -0.70710546, 0, -0.7071081)
+            double3 xformOp:translate = (-0.0305, 0, 0.11299)
+
+            over "silicone_fingertip_link" (
+                active = false
+            )
+            {
+            }
+
+            over "Collisions" (
+                active = false
+            )
+            {
+            }
+
+            def Mesh "aluminum_tip" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexDecompositionCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+                prepend references = @./2fg7_aluminum_tip.usda@
+            )
+            {
+                rel material:binding = </onrobot_2fg7/Materials/AluminumTip>
+                uniform token physics:approximation = "convexDecomposition"
+                float physxCollision:contactOffset = 0.0001
+                float physxCollision:restOffset = 0
+                float physxConvexDecompositionCollision:errorPercentage = 0.1
+                bool physxConvexDecompositionCollision:shrinkWrap = 1
+                int physxConvexDecompositionCollision:voxelResolution = 1000000
+            }
+        }
+
+        over "left_finger_base_link"
+        {
+            double3 xformOp:translate = (-0.0305, 0, 0.11299)
+        }
+    }
+}

@@ -1,0 +1,84 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_rg6"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @../../payloads/Physics/physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "onrobot_rg6" (
+    prepend apiSchemas = ["NewtonArticulationRootAPI"]
+)
+{
+    bool newton:selfCollisionEnabled = 0
+
+    over "Physics"
+    {
+        over "root_joint"
+        {
+            rel physics:body0 = None
+        }
+
+        over "finger_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.1248267808
+            float newton:damping = 0.3323029063
+            float newton:velocityLimit = 48.660423
+        }
+
+        over "left_finger_base_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:velocityLimit = 48.660423
+        }
+
+        over "left_finger_cover_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:velocityLimit = 48.660423
+        }
+
+        over "left_inner_proximal_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:velocityLimit = 48.660423
+        }
+
+        over "left_outer_proximal_finger_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:velocityLimit = 48.660423
+        }
+
+        over "right_finger_base_link" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:velocityLimit = 48.660423
+        }
+
+        over "right_finger_cover_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:velocityLimit = 48.660423
+        }
+
+        over "right_inner_proximal_finger_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:velocityLimit = 48.660423
+        }
+    }
+}
+

@@ -1,0 +1,32 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_vgp20"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./payloads/base.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "onrobot_vgp20" (
+    kind = "component"
+    variants = {
+        string Changer = "complete"
+        string Physics = "physx"
+    }
+    prepend variantSets = "Physics"
+)
+{
+    variantSet "Physics" = {
+        "none" {
+
+        }
+        "physx" (
+            prepend payload = @./payloads/Physics/physx.usda@</onrobot_vgp20>
+        ) {
+
+        }
+    }
+}
+

@@ -1,0 +1,982 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_vgp20"
+)
+
+def Xform "onrobot_vgp20" (
+    prepend variantSets = "Changer"
+)
+{
+    custom string onrobot:massBasis = "provisional_displayed_assembly"
+    custom token onrobot:supportStatus = "evaluation"
+
+    def "Geometry"
+    {
+        def Xform "vgp20_body"
+        {
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "vgp20_mount"
+            {
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_mount"
+            {
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, -0.036, 0.0766, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_suction"
+            {
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, -0.036, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_channel_a"
+            {
+                custom token onrobot:channel = "A"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0.076, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_channel_b"
+            {
+                custom token onrobot:channel = "B"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0.001333333333333333, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_channel_c"
+            {
+                custom token onrobot:channel = "C"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, -0.07333333333333333, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_channel_d"
+            {
+                custom token onrobot:channel = "D"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, -0.148, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_a1_mount"
+            {
+                custom token onrobot:channel = "A"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, 0.076, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_a1_contact"
+            {
+                custom token onrobot:channel = "A"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, 0.076, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_a2_mount"
+            {
+                custom token onrobot:channel = "A"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, 0.076, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_a2_contact"
+            {
+                custom token onrobot:channel = "A"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, 0.076, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_a3_mount"
+            {
+                custom token onrobot:channel = "A"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, 0.076, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_a3_contact"
+            {
+                custom token onrobot:channel = "A"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, 0.076, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_a4_mount"
+            {
+                custom token onrobot:channel = "A"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, 0.076, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_a4_contact"
+            {
+                custom token onrobot:channel = "A"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, 0.076, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_b1_mount"
+            {
+                custom token onrobot:channel = "B"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, 0.001333333333333333, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_b1_contact"
+            {
+                custom token onrobot:channel = "B"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, 0.001333333333333333, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_b2_mount"
+            {
+                custom token onrobot:channel = "B"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, 0.001333333333333333, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_b2_contact"
+            {
+                custom token onrobot:channel = "B"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, 0.001333333333333333, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_b3_mount"
+            {
+                custom token onrobot:channel = "B"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, 0.001333333333333333, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_b3_contact"
+            {
+                custom token onrobot:channel = "B"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, 0.001333333333333333, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_b4_mount"
+            {
+                custom token onrobot:channel = "B"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, 0.001333333333333333, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_b4_contact"
+            {
+                custom token onrobot:channel = "B"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, 0.001333333333333333, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_c1_mount"
+            {
+                custom token onrobot:channel = "C"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, -0.07333333333333333, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_c1_contact"
+            {
+                custom token onrobot:channel = "C"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, -0.07333333333333333, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_c2_mount"
+            {
+                custom token onrobot:channel = "C"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, -0.07333333333333333, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_c2_contact"
+            {
+                custom token onrobot:channel = "C"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, -0.07333333333333333, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_c3_mount"
+            {
+                custom token onrobot:channel = "C"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, -0.07333333333333333, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_c3_contact"
+            {
+                custom token onrobot:channel = "C"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, -0.07333333333333333, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_c4_mount"
+            {
+                custom token onrobot:channel = "C"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, -0.07333333333333333, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_c4_contact"
+            {
+                custom token onrobot:channel = "C"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, -0.07333333333333333, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_d1_mount"
+            {
+                custom token onrobot:channel = "D"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, -0.148, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_d1_contact"
+            {
+                custom token onrobot:channel = "D"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, -0.148, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_d2_mount"
+            {
+                custom token onrobot:channel = "D"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, -0.148, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_d2_contact"
+            {
+                custom token onrobot:channel = "D"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, -0.148, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_d3_mount"
+            {
+                custom token onrobot:channel = "D"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, -0.148, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_d3_contact"
+            {
+                custom token onrobot:channel = "D"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, -0.148, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_d4_mount"
+            {
+                custom token onrobot:channel = "D"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, -0.148, 0.0778, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "vgp20_cup_d4_contact"
+            {
+                custom token onrobot:channel = "D"
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, -0.148, 0.1056, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def "Parts"
+            {
+                def Xform "body"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/body.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/body.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "quick_changer"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/quick_changer.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/quick_changer.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "quick_changer_robot"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/quick_changer_robot.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/quick_changer_robot.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_a1_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, 0.076, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_a1"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, 0.076, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_a2_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, 0.076, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_a2"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, 0.076, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_a3_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, 0.076, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_a3"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, 0.076, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_a4_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, 0.076, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_a4"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, 0.076, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_b1_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, 0.001333333333333333, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_b1"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, 0.001333333333333333, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_b2_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, 0.001333333333333333, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_b2"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, 0.001333333333333333, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_b3_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, 0.001333333333333333, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_b3"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, 0.001333333333333333, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_b4_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, 0.001333333333333333, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_b4"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, 0.001333333333333333, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_c1_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, -0.07333333333333333, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_c1"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, -0.07333333333333333, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_c2_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, -0.07333333333333333, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_c2"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, -0.07333333333333333, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_c3_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, -0.07333333333333333, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_c3"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, -0.07333333333333333, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_c4_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, -0.07333333333333333, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_c4"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, -0.07333333333333333, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_d1_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, -0.148, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_d1"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.072, -0.148, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_d2_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, -0.148, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_d2"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.024, -0.148, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_d3_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, -0.148, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_d3"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.024, -0.148, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_d4_fitting"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, -0.148, 0.0778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/fitting.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/fitting.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "cup_d4"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0.072, -0.148, 0.0796, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/cup_40.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/cup_40.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+            }
+        }
+    }
+    variantSet "Changer" = {
+        "complete" {
+
+        }
+        "tool_only" {
+            over "Geometry"
+            {
+                over "vgp20_body"
+                {
+                    over "Parts"
+                    {
+                        over "quick_changer_robot" (
+                            active = false
+                        )
+                        {
+                        }
+                    }
+                }
+            }
+
+        }
+    }
+}
+

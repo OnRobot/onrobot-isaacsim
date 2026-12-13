@@ -1,0 +1,375 @@
+#usda 1.0
+(
+    customLayerData = {
+        string assetStructureVersion = "3.0"
+    }
+    defaultPrim = "onrobot_rg2_ft"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "onrobot_rg2_ft"
+{
+    over "Geometry"
+    {
+        over "base_link" (
+            delete apiSchemas = ["PhysicsArticulationRootAPI"]
+        )
+        {
+            class "QuickChangerCollider" (
+                prepend apiSchemas = ["PhysxCollisionAPI"]
+            )
+            {
+                float physxCollision:contactOffset = 0.0005
+                float physxCollision:restOffset = 0
+            }
+        }
+
+        over "body_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
+
+        over "right_inner_proximal_finger_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
+
+        over "right_outer_proximal_finger_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
+
+        over "right_finger_tip_link" (
+            prepend apiSchemas = ["PhysxContactReportAPI"]
+        )
+        {
+            float physxContactReport:threshold = 0
+
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "collision_1" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
+
+        over "right_finger_cover_arm_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
+
+        over "right_finger_cover_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
+
+        over "left_inner_proximal_finger_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
+
+        over "left_outer_proximal_finger_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
+
+        over "left_finger_tip_link" (
+            prepend apiSchemas = ["PhysxContactReportAPI"]
+        )
+        {
+            float physxContactReport:threshold = 0
+
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "collision_1" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
+
+        over "left_finger_cover_arm_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
+
+        over "left_finger_cover_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        over "root_joint" (
+            prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+            doc = "Fixed-base PhysX articulation: use the placed base pose, independent of the world joint's authored local frame."
+        )
+        {
+            bool physxArticulation:enabledSelfCollisions = 1
+            int physxArticulation:solverPositionIterationCount = 64
+            int physxArticulation:solverVelocityIterationCount = 4
+        }
+
+        over "right_inner_finger_tip_joint" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular"]
+        )
+        {
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "left_inner_finger_tip_joint" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular"]
+        )
+        {
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+        }
+
+        over "right_inner_proximal_finger_joint" (
+            prepend apiSchemas = ["PhysxMimicJointAPI:rotZ", "PhysxJointAPI"]
+        )
+        {
+            float physxJoint:armature = 0.00001
+            float physxJoint:maxJointVelocity = 57.29578
+            float physxMimicJoint:rotZ:dampingRatio = 1
+            float physxMimicJoint:rotZ:gearing = -1
+            float physxMimicJoint:rotZ:naturalFrequency = 0
+            float physxMimicJoint:rotZ:offset = -0
+            rel physxMimicJoint:rotZ:referenceJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            token physxMimicJoint:rotZ:referenceJointAxis = "rotZ"
+        }
+
+        over "right_finger_tip_joint" (
+            prepend apiSchemas = ["PhysxMimicJointAPI:rotZ", "PhysxJointAPI"]
+        )
+        {
+            float physxJoint:armature = 0.00001
+            float physxJoint:maxJointVelocity = 57.29578
+            float physxMimicJoint:rotZ:dampingRatio = 1
+            float physxMimicJoint:rotZ:gearing = 1
+            float physxMimicJoint:rotZ:naturalFrequency = 0
+            float physxMimicJoint:rotZ:offset = -0
+            rel physxMimicJoint:rotZ:referenceJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            token physxMimicJoint:rotZ:referenceJointAxis = "rotZ"
+        }
+
+        over "right_finger_cover_arm_joint" (
+            prepend apiSchemas = ["PhysxMimicJointAPI:rotZ", "PhysxJointAPI"]
+        )
+        {
+            float physxJoint:armature = 0.00001
+            float physxJoint:maxJointVelocity = 57.29578
+            float physxMimicJoint:rotZ:dampingRatio = 1
+            float physxMimicJoint:rotZ:gearing = -1
+            float physxMimicJoint:rotZ:naturalFrequency = 0
+            float physxMimicJoint:rotZ:offset = 72.50686
+            rel physxMimicJoint:rotZ:referenceJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            token physxMimicJoint:rotZ:referenceJointAxis = "rotZ"
+        }
+
+        over "right_finger_cover_joint" (
+            prepend apiSchemas = ["PhysxMimicJointAPI:rotZ", "PhysxJointAPI"]
+        )
+        {
+            float physxJoint:armature = 0.00001
+            float physxJoint:maxJointVelocity = 57.29578
+            float physxMimicJoint:rotZ:dampingRatio = 1
+            float physxMimicJoint:rotZ:gearing = 1
+            float physxMimicJoint:rotZ:naturalFrequency = 0
+            float physxMimicJoint:rotZ:offset = -72.50686
+            rel physxMimicJoint:rotZ:referenceJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            token physxMimicJoint:rotZ:referenceJointAxis = "rotZ"
+        }
+
+        over "left_inner_proximal_finger_joint" (
+            prepend apiSchemas = ["PhysxMimicJointAPI:rotZ", "PhysxJointAPI"]
+        )
+        {
+            float physxJoint:armature = 0.00001
+            float physxJoint:maxJointVelocity = 57.29578
+            float physxMimicJoint:rotZ:dampingRatio = 1
+            float physxMimicJoint:rotZ:gearing = 1
+            float physxMimicJoint:rotZ:naturalFrequency = 0
+            float physxMimicJoint:rotZ:offset = -0
+            rel physxMimicJoint:rotZ:referenceJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            token physxMimicJoint:rotZ:referenceJointAxis = "rotZ"
+        }
+
+        over "left_outer_proximal_finger_joint" (
+            prepend apiSchemas = ["PhysxMimicJointAPI:rotZ", "PhysxJointAPI"]
+        )
+        {
+            float physxJoint:armature = 0.00001
+            float physxJoint:maxJointVelocity = 57.29578
+            float physxMimicJoint:rotZ:dampingRatio = 1
+            float physxMimicJoint:rotZ:gearing = 1
+            float physxMimicJoint:rotZ:naturalFrequency = 0
+            float physxMimicJoint:rotZ:offset = -0
+            rel physxMimicJoint:rotZ:referenceJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            token physxMimicJoint:rotZ:referenceJointAxis = "rotZ"
+        }
+
+        over "left_finger_tip_joint" (
+            prepend apiSchemas = ["PhysxMimicJointAPI:rotZ", "PhysxJointAPI"]
+        )
+        {
+            float physxJoint:armature = 0.00001
+            float physxJoint:maxJointVelocity = 57.29578
+            float physxMimicJoint:rotZ:dampingRatio = 1
+            float physxMimicJoint:rotZ:gearing = 1
+            float physxMimicJoint:rotZ:naturalFrequency = 0
+            float physxMimicJoint:rotZ:offset = -0
+            rel physxMimicJoint:rotZ:referenceJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            token physxMimicJoint:rotZ:referenceJointAxis = "rotZ"
+        }
+
+        over "left_finger_cover_arm_joint" (
+            prepend apiSchemas = ["PhysxMimicJointAPI:rotZ", "PhysxJointAPI"]
+        )
+        {
+            float physxJoint:armature = 0.00001
+            float physxJoint:maxJointVelocity = 57.29578
+            float physxMimicJoint:rotZ:dampingRatio = 1
+            float physxMimicJoint:rotZ:gearing = -1
+            float physxMimicJoint:rotZ:naturalFrequency = 0
+            float physxMimicJoint:rotZ:offset = 72.810524
+            rel physxMimicJoint:rotZ:referenceJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            token physxMimicJoint:rotZ:referenceJointAxis = "rotZ"
+        }
+
+        over "left_finger_cover_joint" (
+            prepend apiSchemas = ["PhysxMimicJointAPI:rotZ", "PhysxJointAPI"]
+        )
+        {
+            float physxJoint:armature = 0.00001
+            float physxJoint:maxJointVelocity = 57.29578
+            float physxMimicJoint:rotZ:dampingRatio = 1
+            float physxMimicJoint:rotZ:gearing = 1
+            float physxMimicJoint:rotZ:naturalFrequency = 0
+            float physxMimicJoint:rotZ:offset = -72.810524
+            rel physxMimicJoint:rotZ:referenceJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            token physxMimicJoint:rotZ:referenceJointAxis = "rotZ"
+        }
+
+        over "right_outer_proximal_finger_joint" (
+            prepend apiSchemas = ["PhysxJointAPI", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float state:angular:physics:position = 0
+            float state:angular:physics:velocity = 0
+            float physxJoint:armature = 0.00001
+            float physxJoint:maxJointVelocity = 57.29578
+        }
+    }
+}

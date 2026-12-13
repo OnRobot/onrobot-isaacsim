@@ -1,0 +1,1232 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+def Scope "Instances"
+{
+    def Xform "geo_16" (
+        prepend references = @./geometries.usd@</Geometries/geo_16>
+    )
+    {
+        over "geo_16" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_16/VisualMaterials/Mtl1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl1" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl1>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_35" (
+        prepend references = @./geometries.usd@</Geometries/geo_35>
+    )
+    {
+        over "geo_35" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_35/VisualMaterials/Mtl1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl1" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl1>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_0" (
+        prepend references = @./geometries.usd@</Geometries/geo_0>
+    )
+    {
+        over "geo_0" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_0/VisualMaterials/Mtl1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl1" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl1>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_1" (
+        prepend references = @./geometries.usd@</Geometries/geo_1>
+    )
+    {
+        over "geo_1" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_1/VisualMaterials/Mtl2>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl2" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl1>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_2" (
+        prepend references = @./geometries.usd@</Geometries/geo_2>
+    )
+    {
+        over "geo_2" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_2/VisualMaterials/Mtl3>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl3" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl3>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_3" (
+        prepend references = @./geometries.usd@</Geometries/geo_3>
+    )
+    {
+        over "geo_3" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_3/VisualMaterials/Mtlb>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtlb" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtlb>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_4" (
+        prepend references = @./geometries.usd@</Geometries/geo_4>
+    )
+    {
+        over "geo_4" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_4/VisualMaterials/Mtla>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtla" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtla>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_5" (
+        prepend references = @./geometries.usd@</Geometries/geo_5>
+    )
+    {
+        over "geo_5" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_5/VisualMaterials/Mtl4>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl4" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl4>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_6" (
+        prepend references = @./geometries.usd@</Geometries/geo_6>
+    )
+    {
+        over "geo_6" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_6/VisualMaterials/Mtl8>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl8" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl8>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_7" (
+        prepend references = @./geometries.usd@</Geometries/geo_7>
+    )
+    {
+        over "geo_7" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_7/VisualMaterials/Mtl9>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl9" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl9>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_8" (
+        prepend references = @./geometries.usd@</Geometries/geo_8>
+    )
+    {
+        over "geo_8" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_8/VisualMaterials/Mtl6>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl6" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl6>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_9" (
+        prepend references = @./geometries.usd@</Geometries/geo_9>
+    )
+    {
+        over "geo_9" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_9/VisualMaterials/Mtl7>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl7" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl7>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_10" (
+        prepend references = @./geometries.usd@</Geometries/geo_10>
+    )
+    {
+        over "geo_10" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_10/VisualMaterials/Mtl5>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl5" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl5>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_11" (
+        prepend references = @./geometries.usd@</Geometries/geo_11>
+    )
+    {
+        over "geo_11" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_11/VisualMaterials/Mtl13>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl13" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl13>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_12" (
+        prepend references = @./geometries.usd@</Geometries/geo_12>
+    )
+    {
+        over "geo_12" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_12/VisualMaterials/texture>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "texture" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl7>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_13" (
+        prepend references = @./geometries.usd@</Geometries/geo_13>
+    )
+    {
+        over "geo_13" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_13/VisualMaterials/Mtl11>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl11" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl11>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_14" (
+        prepend references = @./geometries.usd@</Geometries/geo_14>
+    )
+    {
+        over "geo_14" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_14/VisualMaterials/Mtl12>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl12" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl12>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_15" (
+        prepend references = @./geometries.usd@</Geometries/geo_15>
+    )
+    {
+        over "geo_15" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_15/VisualMaterials/Mtl10>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl10" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl4>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_17" (
+        prepend references = @./geometries.usd@</Geometries/geo_17>
+    )
+    {
+        over "geo_17" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_17/VisualMaterials/Mtl14>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl14" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl12>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_18" (
+        prepend references = @./geometries.usd@</Geometries/geo_18>
+    )
+    {
+        over "geo_18" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_18/VisualMaterials/Mtl16>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl16" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl12>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_19" (
+        prepend references = @./geometries.usd@</Geometries/geo_19>
+    )
+    {
+        over "geo_19" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_19/VisualMaterials/Mtl17>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl17" (
+                instanceable = true
+                references = @./materials.usda@</Materials/Aluminum>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_34" (
+        prepend references = @./geometries.usd@</Geometries/geo_34>
+    )
+    {
+        over "geo_34" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_34/VisualMaterials/Mtl18>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl18" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl18>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_34_1" (
+        prepend references = @./geometries.usd@</Geometries/geo_34>
+    )
+    {
+        over "geo_34" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_34_1/VisualMaterials/Mtl9_1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl9_1" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl18>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_20" (
+        prepend references = @./geometries.usd@</Geometries/geo_20>
+    )
+    {
+        over "geo_20" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_20/VisualMaterials/Thread>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Thread" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Thread>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_21" (
+        prepend references = @./geometries.usd@</Geometries/geo_21>
+    )
+    {
+        over "geo_21" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_21/VisualMaterials/Mtl1a>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl1a" (
+                instanceable = true
+                references = @./materials.usda@</Materials/Aluminum>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_22" (
+        prepend references = @./geometries.usd@</Geometries/geo_22>
+    )
+    {
+        over "geo_22" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_22/VisualMaterials/Mtl1b>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl1b" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl7>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_23" (
+        prepend references = @./geometries.usd@</Geometries/geo_23>
+    )
+    {
+        over "geo_23" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_23/VisualMaterials/Mtl20>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl20" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl20>
+            )
+            {
+                color3f inputs:diffuseColor = (0.20863687, 0.24228112, 0.2704978)
+            }
+        }
+    }
+
+    def Xform "geo_24" (
+        prepend references = @./geometries.usd@</Geometries/geo_24>
+    )
+    {
+        over "geo_24" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_24/VisualMaterials/Mtl1b>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl1b" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl7>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_25" (
+        prepend references = @./geometries.usd@</Geometries/geo_25>
+    )
+    {
+        over "geo_25" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_25/VisualMaterials/Mtl20>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl20" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl20>
+            )
+            {
+                color3f inputs:diffuseColor = (0.20863687, 0.24228112, 0.2704978)
+            }
+        }
+    }
+
+    def Xform "geo_26" (
+        prepend references = @./geometries.usd@</Geometries/geo_26>
+    )
+    {
+        over "geo_26" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_26/VisualMaterials/Mtl1b>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl1b" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl7>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_27" (
+        prepend references = @./geometries.usd@</Geometries/geo_27>
+    )
+    {
+        over "geo_27" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_27/VisualMaterials/Mtl20>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl20" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl20>
+            )
+            {
+                color3f inputs:diffuseColor = (0.20863687, 0.24228112, 0.2704978)
+            }
+        }
+    }
+
+    def Xform "geo_28" (
+        prepend references = @./geometries.usd@</Geometries/geo_28>
+    )
+    {
+        over "geo_28" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_28/VisualMaterials/Mtl1b>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl1b" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl7>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_29" (
+        prepend references = @./geometries.usd@</Geometries/geo_29>
+    )
+    {
+        over "geo_29" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_29/VisualMaterials/Mtl20>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl20" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl20>
+            )
+            {
+                color3f inputs:diffuseColor = (0.20863687, 0.24228112, 0.2704978)
+            }
+        }
+    }
+
+    def Xform "geo_30" (
+        prepend references = @./geometries.usd@</Geometries/geo_30>
+    )
+    {
+        over "geo_30" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_30/VisualMaterials/Mtl1b>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl1b" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl7>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_31" (
+        prepend references = @./geometries.usd@</Geometries/geo_31>
+    )
+    {
+        over "geo_31" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_31/VisualMaterials/Mtl20>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl20" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl20>
+            )
+            {
+                color3f inputs:diffuseColor = (0.20863687, 0.24228112, 0.2704978)
+            }
+        }
+    }
+
+    def Xform "geo_32" (
+        prepend references = @./geometries.usd@</Geometries/geo_32>
+    )
+    {
+        over "geo_32" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_32/VisualMaterials/Mtl21>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl21" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl1>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_33" (
+        prepend references = @./geometries.usd@</Geometries/geo_33>
+    )
+    {
+        over "geo_33" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_33/VisualMaterials/Mtl21>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl21" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl1>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_0_1" (
+        prepend references = @./geometries.usd@</Geometries/geo_0_1>
+    )
+    {
+        over "geo_0_1" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_0_1/VisualMaterials/Mtl1_1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl1_1" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl1_1>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_1_1" (
+        prepend references = @./geometries.usd@</Geometries/geo_1_1>
+    )
+    {
+        over "geo_1_1" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_1_1/VisualMaterials/Mtl3_1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl3_1" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl7>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_2_1" (
+        prepend references = @./geometries.usd@</Geometries/geo_2_1>
+    )
+    {
+        over "geo_2_1" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_2_1/VisualMaterials/Mtl2_1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl2_1" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl1>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_3_1" (
+        prepend references = @./geometries.usd@</Geometries/geo_3_1>
+    )
+    {
+        over "geo_3_1" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_3_1/VisualMaterials/Mtl4_1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl4_1" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl4_1>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_4_1" (
+        prepend references = @./geometries.usd@</Geometries/geo_4_1>
+    )
+    {
+        over "geo_4_1" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_4_1/VisualMaterials/Mtl7_1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl7_1" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl4_1>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_5_1" (
+        prepend references = @./geometries.usd@</Geometries/geo_5_1>
+    )
+    {
+        over "geo_5_1" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_5_1/VisualMaterials/Mtl6_1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl6_1" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl1_1>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_6_1" (
+        prepend references = @./geometries.usd@</Geometries/geo_6_1>
+    )
+    {
+        over "geo_6_1" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_6_1/VisualMaterials/Mtl8_1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl8_1" (
+                instanceable = true
+                references = @./materials.usda@</Materials/Aluminum>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_6_2" (
+        prepend references = @./geometries.usd@</Geometries/geo_6_2>
+    )
+    {
+        over "geo_6_2" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_6_2/VisualMaterials/Mtl>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl4>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_0_2" (
+        prepend references = @./geometries.usd@</Geometries/geo_0_2>
+    )
+    {
+        over "geo_0_2" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_0_2/VisualMaterials/Mtl1_2>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl1_2" (
+                instanceable = true
+                references = @./materials.usda@</Materials/Aluminum>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_1_2" (
+        prepend references = @./geometries.usd@</Geometries/geo_1_2>
+    )
+    {
+        over "geo_1_2" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_1_2/VisualMaterials/Mtl2_2>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl2_2" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Thread>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_2_2" (
+        prepend references = @./geometries.usd@</Geometries/geo_2_2>
+    )
+    {
+        over "geo_2_2" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_2_2/VisualMaterials/Thread_1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Thread_1" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Thread>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_3_2" (
+        prepend references = @./geometries.usd@</Geometries/geo_3_2>
+    )
+    {
+        over "geo_3_2" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_3_2/VisualMaterials/texture_1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "texture_1" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl12>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_4_2" (
+        prepend references = @./geometries.usd@</Geometries/geo_4_2>
+    )
+    {
+        over "geo_4_2" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_4_2/VisualMaterials/texture_1>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "texture_1" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl12>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "geo_5_2" (
+        prepend references = @./geometries.usd@</Geometries/geo_5_2>
+    )
+    {
+        over "geo_5_2" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/geo_5_2/VisualMaterials/Mtl3_2>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "Mtl3_2" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/Mtl3_2>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "tn__165_silicone_fingertip_link_1_Wr5" (
+        prepend references = @./geometries.usd@</Geometries/tn__165_silicone_fingertip_link_1_Wr5>
+    )
+    {
+        over "tn__165_silicone_fingertip_link_1_Wr5" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+        )
+        {
+            token physics:approximation = "convexHull"
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "finger_base_link_1" (
+        prepend references = @./geometries.usd@</Geometries/finger_base_link_1>
+    )
+    {
+        over "finger_base_link_1" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+        )
+        {
+            token physics:approximation = "convexHull"
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "base_link_1" (
+        prepend references = @./geometries.usd@</Geometries/base_link_1>
+    )
+    {
+        over "base_link_1" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+        )
+        {
+            token physics:approximation = "convexHull"
+            token purpose = "guide"
+        }
+    }
+}
+

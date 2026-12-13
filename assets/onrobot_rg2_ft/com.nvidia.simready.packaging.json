@@ -1,0 +1,31 @@
+{
+  "format_version": "1.0",
+  "package_id": "simready.hf.onrobot.simready-grippers.onrobot_rg2_ft.2026.12.12_01",
+  "license": "cc-by-4.0",
+  "metadata": [
+    {
+      "name": "com.nvidia.simready.conformance.Package-Candidate@1.0.0.json",
+      "hash": {
+        "sha256": "4bcf6fc751934c7e63024cebd7c707f139f5dc35608ccc4ddcf764312e038c72"
+      }
+    },
+    {
+      "name": "com.nvidia.simready.packaging.bom.json",
+      "hash": {
+        "sha256": "fdb79bfad69dd2721423ee1b5c4b3c995a8913518b1205d2a4885e143be65300"
+      }
+    },
+    {
+      "name": "com.nvidia.simready.root_usds.json",
+      "hash": {
+        "sha256": "c918f559bc0c51364bd19d03446ccd3d5c8a00f2d1fa46154cd08c0a35fd31be"
+      }
+    }
+  ],
+  "content_hash": {
+    "sha256": "92e399694d30bf7b3802bf46afabf4e2bcff6a39dca73a7f7d40be84923a5c9f"
+  },
+  "package_hash": {
+    "sha256": "00758f1b6bc0cf2e61309a7475bd2e2669cccd5bd7af75efdfe75147bd74bb80"
+  }
+}
