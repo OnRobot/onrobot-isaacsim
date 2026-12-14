@@ -3,10 +3,10 @@
   "items": [
     {
       "relative_path": "simready_usd/.thumbs/256x256/onrobot_rg2_ft.usda.png",
-      "size": 74935,
+      "size": 79204,
       "hash": {
-        "sha256-flat-1mb": "5bc647826cca21ef719668a617311b60b529a7ae80b823f99a27eee4735d2ac8",
-        "sha256": "5dc938003a3125d902c2002f939b6224797f060f1212270c27c52999a2301708"
+        "sha256-flat-1mb": "4ae56e23b89caaca53c2db17ca14d0ac457d66569c24c952dcc818b162625bfc",
+        "sha256": "a0ff15e7d3327994182c9e4a506c1573df5d7f7cc952ea6c310d1fc4f0a36d8c"
       }
     },
     {
@@ -59,10 +59,10 @@
     },
     {
       "relative_path": "simready_usd/payloads/display_colors.usd",
-      "size": 2826,
+      "size": 2825,
       "hash": {
-        "sha256-flat-1mb": "ba1f16d7a349fa946ddd6e98b7b56aabd4403cc2d048a689869ae992d50722d9",
-        "sha256": "629097830d4384a5c93e9b5564aef9838b85d2bf4bf6a7e4da938450693113f3"
+        "sha256-flat-1mb": "335287c9973d7e63ba751f80213170294e24efa6ad35fb11ea0e15cddeb611ca",
+        "sha256": "cf92f09792cd06045b27c4c46a0526cd6f940a87d896b454fff4af8404059666"
       }
     },
     {
@@ -76,18 +76,18 @@
     },
     {
       "relative_path": "simready_usd/payloads/instances.usda",
-      "size": 37329,
+      "size": 37350,
       "hash": {
-        "sha256-flat-1mb": "5e7214361044b1b158cccd58e4e97734260f993a499d0f33c81d4faed0850271",
-        "sha256": "d5713d3fec7f27c089c7b19f42a9bed023d97fc8a7151efbabad4ba7d4ea0a58"
+        "sha256-flat-1mb": "a8aa38fdb0ae54931b43cce6902df878eb5f9e7f866346fe02b83dab8d18c848",
+        "sha256": "f1bffdd6ad31210d032c7df04a8d0227b08e163fdc868fcec072b35868180f2a"
       }
     },
     {
       "relative_path": "simready_usd/payloads/materials.usda",
-      "size": 8391,
+      "size": 8873,
       "hash": {
-        "sha256-flat-1mb": "cacd6dcc57a3bd30fa38c18c7e6fc0dbf3cc40553de6e71f57fcc0dc498cc818",
-        "sha256": "b304f2b313ee3fc8203e14aa274aab395d1dc85fd1363bf58364eb19493a1fd4"
+        "sha256-flat-1mb": "88fb4495d541d50aac5db1d960da1b58b23cf0c2a7a8127f97dc7b320811a784",
+        "sha256": "6c3c2c7fab477ede2f1d98ddaed92a378933e679865fdac482b2969289ddb3e0"
       }
     },
     {

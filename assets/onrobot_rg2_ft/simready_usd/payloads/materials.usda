@@ -18,7 +18,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.69411767, 0.69411767, 0.69411767)
+            color3f inputs:diffuseColor = (0.4452009, 0.4452009, 0.4452009)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -32,7 +32,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.28627452, 0.6156863, 0.85490197)
+            color3f inputs:diffuseColor = (0.066626176, 0.33716333, 0.70110214)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -53,6 +53,21 @@ def Scope "Materials"
         }
     }
 
+    def Material "aluminum"
+    {
+        token outputs:surface.connect = </Materials/aluminum/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.55, 0.57, 0.6)
+            float inputs:metallic = 0.6
+            float inputs:opacity = 1
+            float inputs:roughness = 0.4
+            token outputs:surface
+        }
+    }
+
     def Material "cad_003"
     {
         token outputs:surface.connect = </Materials/cad_003/PreviewSurface.outputs:surface>
@@ -60,7 +75,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.7529412, 0.7529412, 0.7529412)
+            color3f inputs:diffuseColor = (0.5271149, 0.5271149, 0.5271149)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -74,7 +89,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.2509804, 0.2509804, 0.2509804)
+            color3f inputs:diffuseColor = (0.0512693, 0.0512693, 0.0512693)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -88,7 +103,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.43529412, 0.76862746, 1)
+            color3f inputs:diffuseColor = (0.15896076, 0.5520107, 1)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -102,7 +117,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.5019608, 0.5019608, 0.5019608)
+            color3f inputs:diffuseColor = (0.21586071, 0.21586071, 0.21586071)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -116,7 +131,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.7921569, 0.81960785, 0.93333334)
+            color3f inputs:diffuseColor = (0.59061915, 0.63759714, 0.85499203)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -144,7 +159,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.95686275, 0.95686275, 0.95686275)
+            color3f inputs:diffuseColor = (0.90466117, 0.90466117, 0.90466117)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -158,7 +173,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.8980392, 0.91764706, 0.92941177)
+            color3f inputs:diffuseColor = (0.78353779, 0.82278575, 0.84687323)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -172,7 +187,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.49411765, 0.5294118, 0.5568628)
+            color3f inputs:diffuseColor = (0.20863687, 0.24228112, 0.27049779)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -186,7 +201,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.28235295, 0.6156863, 0.85490197)
+            color3f inputs:diffuseColor = (0.066626176, 0.33716333, 0.70110214)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -200,7 +215,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.6666667, 0.69411767, 0.76862746)
+            color3f inputs:diffuseColor = (0.40197778, 0.44520119, 0.5520114)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -214,7 +229,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.61960787, 0.40392157, 0.2)
+            color3f inputs:diffuseColor = (0.34191442, 0.13563333, 0.033104767)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -228,7 +243,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.6392157, 0.6666667, 0.6745098)
+            color3f inputs:diffuseColor = (0.3662526, 0.40197778, 0.41254261)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -242,7 +257,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.8666667, 0.9098039, 1)
+            color3f inputs:diffuseColor = (0.72305513, 0.80695226, 1)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -256,7 +271,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.9254902, 0.94509804, 0.9372549)
+            color3f inputs:diffuseColor = (0.83879901, 0.8796224, 0.86315721)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface
@@ -270,7 +285,7 @@ def Scope "Materials"
         def Shader "PreviewSurface"
         {
             uniform token info:id = "UsdPreviewSurface"
-            color3f inputs:diffuseColor = (0.29803923, 0.29803923, 0.29803923)
+            color3f inputs:diffuseColor = (0.072271851, 0.072271851, 0.072271851)
             float inputs:opacity = 1
             float inputs:roughness = 0.5
             token outputs:surface

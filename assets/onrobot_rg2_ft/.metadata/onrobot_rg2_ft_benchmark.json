@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "asset": "onrobot_rg2_ft",
-  "run_timestamp": "2026-12-13T12:05:58Z",
+  "run_timestamp": "2026-12-14T12:29:53Z",
   "passed": false,
   "results": [
     {
@@ -12,11 +12,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 20.284,
+      "duration": 17.397,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 4.236,
+          "value": 4.157,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -24,11 +24,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 235.34,
+          "value": 230.96,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 1.706,
+          "value": 1.589,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -64,15 +64,15 @@
           "unit": null
         },
         "culling_xz_max_diff": {
-          "value": 1.1e-05,
+          "value": 2.3e-05,
           "unit": null
         },
         "culling_xz_mean_diff": {
-          "value": 2e-06,
+          "value": 7e-06,
           "unit": null
         },
         "culling_xz_worst_angle": {
-          "value": 45.0,
+          "value": 315.0,
           "unit": null
         },
         "culling_xz_passed": {
@@ -80,73 +80,7 @@
           "unit": null
         }
       },
-      "kit_logs": [
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]: Traceback (most recent call last):"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/impl/texture.py\", line 429, in on_drawable_changed"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     self.__drawable_changed_fn(texture[\"rp_resource\"], presentation_key)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/widget.py\", line 516, in __set_image_data"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     vp_api._sync_viewport_api(camera, canvas_size, vp_api.time, view, projection, force_update=True)  # noqa PLW0212"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/api.py\", line 546, in _sync_viewport_api"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     self.__projection = self._conform_projection(policy, camera, image_aspect, canvas_aspect, projection)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/api.py\", line 476, in _conform_projection"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     gf_camera = camera.GetCamera(self.__time)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:                 ^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]: AttributeError: 'NoneType' object has no attribute 'GetCamera'"
-        }
-      ]
+      "kit_logs": []
     },
     {
       "test_name": "culling_xz",
@@ -156,11 +90,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 21.969,
+      "duration": 20.962,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 4.46,
+          "value": 4.06,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -168,11 +102,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 247.8,
+          "value": 225.54,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 1.688,
+          "value": 1.601,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -188,7 +122,7 @@
           "unit": null
         },
         "visibility_asset_pixels": {
-          "value": 165684,
+          "value": 165650,
           "unit": null
         },
         "culling_xz_qualified_pairs": {
@@ -216,7 +150,7 @@
           "unit": null
         },
         "culling_xz_worst_angle": {
-          "value": 45.0,
+          "value": 180.0,
           "unit": null
         },
         "culling_xz_passed": {
@@ -300,7 +234,7 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 35.472,
+      "duration": 31.283,
       "message": "",
       "metrics": {
         "display_color_render_context_previous": {
@@ -344,7 +278,7 @@
           "unit": null
         },
         "_timing_capture_frame_total_s": {
-          "value": 2.155,
+          "value": 1.979,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -352,11 +286,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 307.91,
+          "value": 282.66,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 0.638,
+          "value": 0.677,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -383,23 +317,23 @@
           "unit": null
         },
         "display_color_silhouette_pixels": {
-          "value": 163248,
+          "value": 163216,
           "unit": null
         },
         "display_color_whole_frame_delta_pixels": {
-          "value": 165613,
+          "value": 165653,
           "unit": null
         },
         "display_color_read_mean_rgb": {
           "value": [
-            0.8507,
-            0.8517,
-            0.852
+            0.8239,
+            0.8263,
+            0.8292
           ],
           "unit": null
         },
         "display_color_control_ratio": {
-          "value": 0.0,
+          "value": 1.2e-05,
           "unit": null
         },
         "display_color_response_ratio": {
@@ -407,7 +341,7 @@
           "unit": null
         },
         "display_color_opacity_ratio": {
-          "value": 0.942125,
+          "value": 0.999914,
           "unit": null
         }
       },
@@ -487,7 +421,7 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 33.958,
+      "duration": 33.371,
       "message": "",
       "metrics": {
         "display_color_render_context_previous": {
@@ -531,7 +465,7 @@
           "unit": null
         },
         "_timing_capture_frame_total_s": {
-          "value": 2.198,
+          "value": 2.041,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -539,11 +473,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 314.0,
+          "value": 291.59,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 0.678,
+          "value": 0.726,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -570,23 +504,23 @@
           "unit": null
         },
         "display_color_silhouette_pixels": {
-          "value": 163230,
+          "value": 163245,
           "unit": null
         },
         "display_color_whole_frame_delta_pixels": {
-          "value": 165632,
+          "value": 165615,
           "unit": null
         },
         "display_color_read_mean_rgb": {
           "value": [
-            0.8507,
-            0.8517,
-            0.852
+            0.8239,
+            0.8263,
+            0.8292
           ],
           "unit": null
         },
         "display_color_control_ratio": {
-          "value": 0.0,
+          "value": 2.5e-05,
           "unit": null
         },
         "display_color_response_ratio": {
@@ -594,7 +528,7 @@
           "unit": null
         },
         "display_color_opacity_ratio": {
-          "value": 0.94221,
+          "value": 0.999933,
           "unit": null
         }
       },
@@ -674,7 +608,7 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 43.133,
+      "duration": 40.967,
       "message": "",
       "metrics": {
         "dgv_joints_eligible": {
@@ -699,7 +633,7 @@
           "unit": null
         },
         "_timing_capture_frame_total_s": {
-          "value": 3.57,
+          "value": 3.33,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -707,11 +641,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 274.61,
+          "value": 256.15,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 0.871,
+          "value": 0.986,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -870,7 +804,7 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 52.237,
+      "duration": 48.777,
       "message": "",
       "metrics": {
         "eff_joints_with_candidates": {
@@ -895,7 +829,7 @@
           "unit": null
         },
         "_timing_capture_frame_total_s": {
-          "value": 6.426,
+          "value": 6.384,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -903,11 +837,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 267.74,
+          "value": 265.99,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 1.41,
+          "value": 1.288,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -1008,73 +942,7 @@
           "unit": null
         }
       },
-      "kit_logs": [
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]: Traceback (most recent call last):"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/impl/texture.py\", line 429, in on_drawable_changed"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     self.__drawable_changed_fn(texture[\"rp_resource\"], presentation_key)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/widget.py\", line 516, in __set_image_data"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     vp_api._sync_viewport_api(camera, canvas_size, vp_api.time, view, projection, force_update=True)  # noqa PLW0212"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/api.py\", line 546, in _sync_viewport_api"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     self.__projection = self._conform_projection(policy, camera, image_aspect, canvas_aspect, projection)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/api.py\", line 476, in _conform_projection"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     gf_camera = camera.GetCamera(self.__time)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:                 ^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]: AttributeError: 'NoneType' object has no attribute 'GetCamera'"
-        }
-      ]
+      "kit_logs": []
     },
     {
       "test_name": "full_range_sweep_newton",
@@ -1084,7 +952,7 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 171.011,
+      "duration": 164.35,
       "message": "",
       "metrics": {
         "frs_completed_nominal_simulation_seconds": {
@@ -1100,42 +968,42 @@
             "active_joint": null,
             "active_segment": "encoding",
             "stop_reason": "procedure_completed",
-            "elapsed_wall_seconds": 170.91512920700188,
-            "setup_elapsed_wall_seconds": 6.886951170003158,
+            "elapsed_wall_seconds": 164.23309174299357,
+            "setup_elapsed_wall_seconds": 8.256474830996012,
             "configured_wall_budget_seconds": 3360.0,
-            "remaining_wall_budget_seconds": 3189.084870792998,
-            "observed_service_seconds_per_nominal_tick": 0.0972883618250289,
+            "remaining_wall_budget_seconds": 3195.7669082570064,
+            "observed_service_seconds_per_nominal_tick": 0.09251282141874113,
             "estimated_remaining_wall_seconds": 0.0,
             "estimated_budget_insufficient": false,
             "estimate_basis": "initial required post-settle joint/limit snapshots and speed hints; actual missed endpoints or bounded Newton convergence can change tick totals; phase wall/tick includes all service overhead",
             "cost_basis": "elapsed monotonic wall time around existing calls, including waits/rendering; not native solver CPU time; attempted calls counted",
             "costs": {
               "stepping": {
-                "wall_seconds": 91.03825594985392,
+                "wall_seconds": 86.31024660891853,
                 "attempts": 1686
               },
               "captures": {
-                "wall_seconds": 14.602647531028197,
+                "wall_seconds": 14.227507716001128,
                 "attempts": 45
               },
               "bounds": {
-                "wall_seconds": 4.211619504014379,
+                "wall_seconds": 4.010100579078426,
                 "attempts": 69
               },
               "camera": {
-                "wall_seconds": 43.93123378491873,
+                "wall_seconds": 41.5521848929784,
                 "attempts": 1330
               },
               "optional_motion": {
-                "wall_seconds": 2.348159871980897,
+                "wall_seconds": 2.246707217709627,
                 "attempts": 1492
               },
               "commands": {
-                "wall_seconds": 4.726423974148929,
+                "wall_seconds": 4.538810710306279,
                 "attempts": 1446
               },
               "encoding": {
-                "wall_seconds": 2.5416403010021895,
+                "wall_seconds": 2.52570486201148,
                 "attempts": 1
               }
             }
@@ -1210,7 +1078,7 @@
           "unit": null
         },
         "_timing_capture_frame_total_s": {
-          "value": 14.592,
+          "value": 14.217,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -1218,11 +1086,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 324.26,
+          "value": 315.94,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 2.539,
+          "value": 2.524,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -1318,7 +1186,7 @@
       "execution_status": "skipped",
       "failure_category": null,
       "passed": false,
-      "duration": 0.378,
+      "duration": 0.341,
       "message": "Asset is world-anchored (FixedJoint to world) -- test not applicable. World-anchored assets cannot fall or slide.",
       "metrics": {
         "ground_drop_skipped": {
@@ -1336,7 +1204,7 @@
       "execution_status": "skipped",
       "failure_category": null,
       "passed": false,
-      "duration": 0.363,
+      "duration": 0.419,
       "message": "Asset is world-anchored (FixedJoint to world) -- test not applicable. World-anchored assets cannot fall or slide.",
       "metrics": {
         "ground_drop_skipped": {
@@ -1354,7 +1222,7 @@
       "execution_status": "skipped",
       "failure_category": null,
       "passed": false,
-      "duration": 0.429,
+      "duration": 0.335,
       "message": "Asset is world-anchored (FixedJoint to world) -- test not applicable. World-anchored assets cannot fall or slide.",
       "metrics": {
         "ground_stability_skipped": {
@@ -1372,7 +1240,7 @@
       "execution_status": "skipped",
       "failure_category": null,
       "passed": false,
-      "duration": 0.422,
+      "duration": 0.348,
       "message": "Asset is world-anchored (FixedJoint to world) -- test not applicable. World-anchored assets cannot fall or slide.",
       "metrics": {
         "ground_stability_skipped": {
@@ -1390,7 +1258,7 @@
       "execution_status": "skipped",
       "failure_category": null,
       "passed": false,
-      "duration": 6.942,
+      "duration": 6.408,
       "message": "IK Target Reach is not applicable to standalone grippers: their articulation DOFs open and close the fingers but do not provide an arm-like Cartesian workspace for inverse kinematics.",
       "metrics": {},
       "kit_logs": []
@@ -1403,13 +1271,13 @@
       "execution_status": "skipped",
       "failure_category": null,
       "passed": false,
-      "duration": 6.934,
+      "duration": 8.342,
       "message": "JIK is not applicable to standalone grippers: their articulation DOFs open and close the fingers but do not provide an arm-like Cartesian workspace for inverse kinematics.",
       "metrics": {
         "jik_search_timing": {
           "value": {
             "wall_allowance_seconds": 1800.0,
-            "wall_elapsed_seconds": 0.004605276000802405,
+            "wall_elapsed_seconds": 0.0047718729911139235,
             "whole_test_ceiling_seconds": 2400,
             "search_ticks_requested": 0,
             "search_ticks_completed": 0,
@@ -1433,11 +1301,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 157.419,
+      "duration": 149.301,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 19.517,
+          "value": 20.65,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -1445,11 +1313,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 433.72,
+          "value": 458.89,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 2.604,
+          "value": 2.697,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -3511,11 +3379,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 114.178,
+      "duration": 112.426,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 16.719,
+          "value": 17.876,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -3523,11 +3391,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 371.53,
+          "value": 397.24,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 2.688,
+          "value": 2.783,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -4861,11 +4729,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 24.66,
+      "duration": 23.613,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 9.056,
+          "value": 8.634,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -4873,11 +4741,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 283.0,
+          "value": 269.82,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 1.6,
+          "value": 1.604,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -4893,7 +4761,7 @@
           "unit": null
         },
         "visibility_asset_pixels": {
-          "value": 163563,
+          "value": 163597,
           "unit": null
         },
         "light_response_variation_ratio": {
@@ -4925,11 +4793,11 @@
           "unit": null
         },
         "light_response_max_pair_change": {
-          "value": 0.09354,
+          "value": 0.094336,
           "unit": null
         },
         "light_response_min_pair_change": {
-          "value": 0.00949,
+          "value": 0.009359,
           "unit": null
         }
       },
@@ -4943,11 +4811,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 24.89,
+      "duration": 23.937,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 9.325,
+          "value": 8.244,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -4955,11 +4823,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 291.41,
+          "value": 257.63,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 1.698,
+          "value": 1.638,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -4975,7 +4843,7 @@
           "unit": null
         },
         "visibility_asset_pixels": {
-          "value": 163518,
+          "value": 163561,
           "unit": null
         },
         "light_response_variation_ratio": {
@@ -5007,11 +4875,11 @@
           "unit": null
         },
         "light_response_max_pair_change": {
-          "value": 0.093816,
+          "value": 0.094875,
           "unit": null
         },
         "light_response_min_pair_change": {
-          "value": 0.009976,
+          "value": 0.009671,
           "unit": null
         }
       },
@@ -5025,11 +4893,11 @@
       "execution_status": "skipped",
       "failure_category": null,
       "passed": false,
-      "duration": 19.86,
+      "duration": 19.247,
       "message": "Cannot establish absence of the requested material surface: asset composition is incomplete",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 1.951,
+          "value": 1.853,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -5037,7 +4905,7 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 650.2,
+          "value": 617.55,
           "unit": null
         },
         "_timing_encode_video_total_s": {
@@ -5057,7 +4925,7 @@
           "unit": null
         },
         "mdl_surface_materials_with_universal": {
-          "value": 21,
+          "value": 22,
           "unit": null
         },
         "mdl_surface_materials_with_mdl": {
@@ -5069,7 +4937,7 @@
           "unit": null
         },
         "mdl_surface_materials_total": {
-          "value": 21,
+          "value": 22,
           "unit": null
         },
         "mdl_surface_asset_root": {
@@ -5169,11 +5037,11 @@
       "execution_status": "skipped",
       "failure_category": null,
       "passed": false,
-      "duration": 19.651,
+      "duration": 20.467,
       "message": "Cannot establish absence of the requested material surface: asset composition is incomplete",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 2.04,
+          "value": 2.211,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -5181,7 +5049,7 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 679.93,
+          "value": 736.93,
           "unit": null
         },
         "_timing_encode_video_total_s": {
@@ -5201,7 +5069,7 @@
           "unit": null
         },
         "mdl_surface_materials_with_universal": {
-          "value": 21,
+          "value": 22,
           "unit": null
         },
         "mdl_surface_materials_with_mdl": {
@@ -5213,7 +5081,7 @@
           "unit": null
         },
         "mdl_surface_materials_total": {
-          "value": 21,
+          "value": 22,
           "unit": null
         },
         "mdl_surface_asset_root": {
@@ -5313,7 +5181,7 @@
       "execution_status": "error",
       "failure_category": "engine_runtime",
       "passed": false,
-      "duration": 1807.545,
+      "duration": 1807.616,
       "message": "Test exceeded its declared max_duration of 600 seconds; the engine session was terminated.",
       "metrics": {},
       "kit_logs": []
@@ -5326,7 +5194,7 @@
       "execution_status": "skipped",
       "failure_category": null,
       "passed": false,
-      "duration": 9.967,
+      "duration": 10.178,
       "message": "MJC: asset has only 1/10 joints with qualified bounded excursions; MJC needs at least 2.\n\nWHAT THE TEST FOUND:\n  - Articulation DOFs reported by the runtime: 10\n  - Eligible DOFs with a safe excursion wider than 1e-6: 1\n  - Required by MJC: >= 2 (each driven independently to a mid-range\n    target chosen by target_factors x [lower+margin, upper-margin]).\n\nWHY IT MATTERS:\n  MJC commands multiple eligible DOFs and checks whether each enters\n  its target tolerance band. Finite native ranges retain their stops.\n  A uniquely identified unbounded revolute joint can use a local +/-pi\n  excursion around its measured start, retaining any finite one-sided\n  stop. Signed infinities and float32-max SDK sentinels identify\n  unbounded limits; no units are guessed for prismatic/unknown DOFs.\n  Unsupported ranges and passive/mimic/loop exclusions do not count.\n\nINSPECT: compare the composed and imported position limits first.\nIf legitimate mechanical limits are missing, author the real values.\nFor PhysicsRevoluteJoint use\nlowerLimit/upperLimit in DEGREES; for PhysicsPrismaticJoint use\nlowerLimit/upperLimit in stage units, not automatically meters.\nAny authored mechanical stops must describe the real increasing range.\n\nILLUSTRATIVE TEMPLATE -- these are not suggested ratings. Pick limits\nthat describe real bounded mechanical travel; continuous revolute joints\ncan retain valid signed infinite endpoints and qualify a local excursion:\n\n    def PhysicsRevoluteJoint \"joint_1\"\n    {\n        uniform token physics:axis = \"Z\"\n        float physics:lowerLimit = -170.0   # degrees\n        float physics:upperLimit =  170.0   # degrees\n        # ... body0 / body1 / localPos0 / localPos1 ...\n    }\n\n    def PhysicsPrismaticJoint \"slider_1\"\n    {\n        uniform token physics:axis = \"X\"\n        float physics:lowerLimit = 0.0      # illustrative stage units\n        float physics:upperLimit = 0.085    # use real mechanical travel\n        # ... body0 / body1 / localPos0 / localPos1 ...\n    }\n\nCHECKLIST per joint you expect MJC to drive:\n  - physics:axis is set (X / Y / Z).\n  - A finite increasing native range, or a uniquely identified\n    unbounded revolute joint with a safe local angular excursion.\n  - Qualified excursion width > 1e-6 (non-degenerate).\n  - Joint is reachable from the articulation root (otherwise the runtime\n    will not expose it as a DOF; inspect the articulation-root and joint\n    topology requirements).\n\nIntentionally free-running or continuous joints may be valid; identified\nrevolute joints can qualify without invented stops. Unbounded prismatic\nor unidentified DOFs remain outside the safe-excursion scope.\nDo not remove them from the articulation\nor invent limits merely to make the test run.\n\nREFERENCE: simready/foundation/tier_newton/runtime_tests/docs/runtime-tests.md; selected plan and Newton importer/actuator configuration.\n",
       "metrics": {
         "mjc_total_joints": {
@@ -5356,11 +5224,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 11.3,
+      "duration": 11.58,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 2.517,
+          "value": 2.429,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -5368,11 +5236,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 251.74,
+          "value": 242.93,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 0.729,
+          "value": 0.682,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -5388,7 +5256,7 @@
           "unit": null
         },
         "visibility_asset_pixels": {
-          "value": 164742,
+          "value": 164752,
           "unit": null
         },
         "normals_xz_qualified_frames": {
@@ -5404,11 +5272,11 @@
           "unit": null
         },
         "normals_xz_avg_dark": {
-          "value": 0.003913,
+          "value": 0.003976,
           "unit": null
         },
         "normals_xz_max_dark": {
-          "value": 0.010229,
+          "value": 0.010443,
           "unit": null
         },
         "normals_xz_problem_frames": {
@@ -5496,11 +5364,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 11.228,
+      "duration": 13.245,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 2.335,
+          "value": 2.582,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -5508,11 +5376,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 233.5,
+          "value": 258.15,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 0.737,
+          "value": 0.774,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -5528,7 +5396,7 @@
           "unit": null
         },
         "visibility_asset_pixels": {
-          "value": 164754,
+          "value": 164778,
           "unit": null
         },
         "normals_xz_qualified_frames": {
@@ -5544,11 +5412,11 @@
           "unit": null
         },
         "normals_xz_avg_dark": {
-          "value": 0.003838,
+          "value": 0.003887,
           "unit": null
         },
         "normals_xz_max_dark": {
-          "value": 0.009585,
+          "value": 0.010421,
           "unit": null
         },
         "normals_xz_problem_frames": {
@@ -5636,11 +5504,11 @@
       "execution_status": "skipped",
       "failure_category": null,
       "passed": false,
-      "duration": 20.432,
+      "duration": 19.973,
       "message": "Cannot establish absence of the requested material surface: asset composition is incomplete",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 1.897,
+          "value": 1.998,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -5648,7 +5516,7 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 632.45,
+          "value": 666.09,
           "unit": null
         },
         "_timing_encode_video_total_s": {
@@ -5668,7 +5536,7 @@
           "unit": null
         },
         "mtlx_surface_materials_with_universal": {
-          "value": 21,
+          "value": 22,
           "unit": null
         },
         "mtlx_surface_materials_with_mdl": {
@@ -5680,7 +5548,7 @@
           "unit": null
         },
         "mtlx_surface_materials_total": {
-          "value": 21,
+          "value": 22,
           "unit": null
         },
         "mtlx_surface_asset_root": {
@@ -5704,73 +5572,7 @@
           "unit": null
         }
       },
-      "kit_logs": [
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]: Traceback (most recent call last):"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/impl/texture.py\", line 429, in on_drawable_changed"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     self.__drawable_changed_fn(texture[\"rp_resource\"], presentation_key)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/widget.py\", line 516, in __set_image_data"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     vp_api._sync_viewport_api(camera, canvas_size, vp_api.time, view, projection, force_update=True)  # noqa PLW0212"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/api.py\", line 546, in _sync_viewport_api"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     self.__projection = self._conform_projection(policy, camera, image_aspect, canvas_aspect, projection)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/api.py\", line 476, in _conform_projection"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     gf_camera = camera.GetCamera(self.__time)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:                 ^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]: AttributeError: 'NoneType' object has no attribute 'GetCamera'"
-        }
-      ]
+      "kit_logs": []
     },
     {
       "test_name": "openpbr_renders",
@@ -5780,11 +5582,11 @@
       "execution_status": "skipped",
       "failure_category": null,
       "passed": false,
-      "duration": 20.822,
+      "duration": 20.919,
       "message": "Cannot establish absence of the requested material surface: asset composition is incomplete",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 1.897,
+          "value": 2.183,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -5792,7 +5594,7 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 632.43,
+          "value": 727.71,
           "unit": null
         },
         "_timing_encode_video_total_s": {
@@ -5812,7 +5614,7 @@
           "unit": null
         },
         "mtlx_surface_materials_with_universal": {
-          "value": 21,
+          "value": 22,
           "unit": null
         },
         "mtlx_surface_materials_with_mdl": {
@@ -5824,7 +5626,7 @@
           "unit": null
         },
         "mtlx_surface_materials_total": {
-          "value": 21,
+          "value": 22,
           "unit": null
         },
         "mtlx_surface_asset_root": {
@@ -5848,73 +5650,7 @@
           "unit": null
         }
       },
-      "kit_logs": [
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]: Traceback (most recent call last):"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/impl/texture.py\", line 429, in on_drawable_changed"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     self.__drawable_changed_fn(texture[\"rp_resource\"], presentation_key)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/widget.py\", line 516, in __set_image_data"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     vp_api._sync_viewport_api(camera, canvas_size, vp_api.time, view, projection, force_update=True)  # noqa PLW0212"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/api.py\", line 546, in _sync_viewport_api"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     self.__projection = self._conform_projection(policy, camera, image_aspect, canvas_aspect, projection)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/api.py\", line 476, in _conform_projection"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     gf_camera = camera.GetCamera(self.__time)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:                 ^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]: AttributeError: 'NoneType' object has no attribute 'GetCamera'"
-        }
-      ]
+      "kit_logs": []
     },
     {
       "test_name": "pivot",
@@ -5924,11 +5660,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 22.446,
+      "duration": 21.249,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 6.922,
+          "value": 6.586,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -5936,11 +5672,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 314.64,
+          "value": 299.36,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 2.063,
+          "value": 1.913,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -5956,7 +5692,7 @@
           "unit": null
         },
         "visibility_asset_pixels": {
-          "value": 163544,
+          "value": 163490,
           "unit": null
         },
         "pivot_score": {
@@ -6064,11 +5800,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 23.32,
+      "duration": 21.984,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 6.884,
+          "value": 6.517,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -6076,11 +5812,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 312.9,
+          "value": 296.22,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 1.979,
+          "value": 2.039,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -6096,7 +5832,7 @@
           "unit": null
         },
         "visibility_asset_pixels": {
-          "value": 163662,
+          "value": 163525,
           "unit": null
         },
         "pivot_score": {
@@ -6204,11 +5940,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 5.611,
+      "duration": 5.208,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 0.548,
+          "value": 0.4,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -6216,7 +5952,7 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 274.15,
+          "value": 199.88,
           "unit": null
         },
         "_timing_encode_video_total_s": {
@@ -6236,7 +5972,7 @@
           "unit": null
         },
         "presence_diff_ratio": {
-          "value": 0.158436,
+          "value": 0.158402,
           "unit": null
         },
         "presence_passed": {
@@ -6320,11 +6056,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 5.971,
+      "duration": 5.837,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 0.466,
+          "value": 0.498,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -6332,7 +6068,7 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 233.12,
+          "value": 249.14,
           "unit": null
         },
         "_timing_encode_video_total_s": {
@@ -6352,7 +6088,7 @@
           "unit": null
         },
         "presence_diff_ratio": {
-          "value": 0.158401,
+          "value": 0.15845,
           "unit": null
         },
         "presence_passed": {
@@ -6436,11 +6172,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 27.23,
+      "duration": 25.526,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 3.548,
+          "value": 3.388,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -6448,7 +6184,7 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 709.7,
+          "value": 677.55,
           "unit": null
         },
         "_timing_encode_video_total_s": {
@@ -6468,7 +6204,7 @@
           "unit": null
         },
         "universal_surface_materials_with_universal": {
-          "value": 21,
+          "value": 22,
           "unit": null
         },
         "universal_surface_materials_with_mdl": {
@@ -6480,7 +6216,7 @@
           "unit": null
         },
         "universal_surface_materials_total": {
-          "value": 21,
+          "value": 22,
           "unit": null
         },
         "universal_surface_asset_root": {
@@ -6512,7 +6248,7 @@
           "unit": null
         },
         "universal_surface_silhouette_pixels": {
-          "value": 646525,
+          "value": 646238,
           "unit": null
         },
         "universal_surface_uncovered_pixels": {
@@ -6600,11 +6336,11 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 27.1,
+      "duration": 26.448,
       "message": "",
       "metrics": {
         "_timing_capture_frame_total_s": {
-          "value": 3.739,
+          "value": 3.574,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -6612,7 +6348,7 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 747.72,
+          "value": 714.77,
           "unit": null
         },
         "_timing_encode_video_total_s": {
@@ -6632,7 +6368,7 @@
           "unit": null
         },
         "universal_surface_materials_with_universal": {
-          "value": 21,
+          "value": 22,
           "unit": null
         },
         "universal_surface_materials_with_mdl": {
@@ -6644,7 +6380,7 @@
           "unit": null
         },
         "universal_surface_materials_total": {
-          "value": 21,
+          "value": 22,
           "unit": null
         },
         "universal_surface_asset_root": {
@@ -6676,7 +6412,7 @@
           "unit": null
         },
         "universal_surface_silhouette_pixels": {
-          "value": 646788,
+          "value": 646143,
           "unit": null
         },
         "universal_surface_uncovered_pixels": {
@@ -6764,7 +6500,7 @@
       "execution_status": "skipped",
       "failure_category": null,
       "passed": false,
-      "duration": 0.438,
+      "duration": 0.442,
       "message": "Asset is world-anchored (FixedJoint to world) -- test not applicable. World-anchored assets cannot fall or slide.",
       "metrics": {
         "slope_drop_skipped": {
@@ -6782,7 +6518,7 @@
       "execution_status": "skipped",
       "failure_category": null,
       "passed": false,
-      "duration": 0.459,
+      "duration": 0.35,
       "message": "Asset is world-anchored (FixedJoint to world) -- test not applicable. World-anchored assets cannot fall or slide.",
       "metrics": {
         "slope_drop_skipped": {
@@ -6800,7 +6536,7 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 118.871,
+      "duration": 121.907,
       "message": "",
       "metrics": {
         "sta_joints_with_limits": {
@@ -6829,7 +6565,7 @@
           "unit": null
         },
         "_timing_capture_frame_total_s": {
-          "value": 14.371,
+          "value": 14.117,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -6837,11 +6573,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 256.62,
+          "value": 252.09,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 2.41,
+          "value": 2.614,
           "unit": null
         },
         "_timing_encode_video_count": {
@@ -6932,73 +6668,7 @@
           "unit": null
         }
       },
-      "kit_logs": [
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]: Traceback (most recent call last):"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/impl/texture.py\", line 429, in on_drawable_changed"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     self.__drawable_changed_fn(texture[\"rp_resource\"], presentation_key)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/widget.py\", line 516, in __set_image_data"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     vp_api._sync_viewport_api(camera, canvas_size, vp_api.time, view, projection, force_update=True)  # noqa PLW0212"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/api.py\", line 546, in _sync_viewport_api"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     self.__projection = self._conform_projection(policy, camera, image_aspect, canvas_aspect, projection)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:   File \"<home>/projects/isaacsim/_build/linux-x86_64/release/extscache/omni.kit.widget.viewport-110.0.1+187cf21b/omni/kit/widget/viewport/api.py\", line 476, in _conform_projection"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:     gf_camera = camera.GetCamera(self.__time)"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]:                 ^^^^^^^^^^^^^^^^"
-        },
-        {
-          "level": "error",
-          "channel": "omni.kit.app._impl",
-          "message": "[py stderr]: AttributeError: 'NoneType' object has no attribute 'GetCamera'"
-        }
-      ]
+      "kit_logs": []
     },
     {
       "test_name": "velocity_limit_newton",
@@ -7008,7 +6678,7 @@
       "execution_status": "pass",
       "failure_category": null,
       "passed": true,
-      "duration": 54.801,
+      "duration": 56.181,
       "message": "",
       "metrics": {
         "vel_joints_skipped_passive": {
@@ -7049,7 +6719,7 @@
           "unit": null
         },
         "_timing_capture_frame_total_s": {
-          "value": 5.749,
+          "value": 5.987,
           "unit": null
         },
         "_timing_capture_frame_count": {
@@ -7057,11 +6727,11 @@
           "unit": null
         },
         "_timing_capture_frame_avg_ms": {
-          "value": 261.31,
+          "value": 272.14,
           "unit": null
         },
         "_timing_encode_video_total_s": {
-          "value": 1.309,
+          "value": 1.294,
           "unit": null
         },
         "_timing_encode_video_count": {

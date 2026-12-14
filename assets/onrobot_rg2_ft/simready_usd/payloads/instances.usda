@@ -35,21 +35,21 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/base_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/base_link/visuals/Materials/aluminum>
             }
 
             over "mesh_003" (
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/base_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/base_link/visuals/Materials/aluminum>
             }
 
             over "mesh_004" (
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/base_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/base_link/visuals/Materials/aluminum>
             }
 
             over "mesh_006" (
@@ -189,7 +189,7 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/body_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/body_link/visuals/Materials/aluminum>
             }
 
             over "mesh_013" (
@@ -231,7 +231,7 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/body_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/body_link/visuals/Materials/aluminum>
             }
 
             over "mesh_019" (
@@ -252,7 +252,7 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/body_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/body_link/visuals/Materials/aluminum>
             }
 
             over "mesh_022" (
@@ -266,7 +266,7 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/body_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/body_link/visuals/Materials/aluminum>
             }
 
             over "mesh_024" (
@@ -335,7 +335,7 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/right_inner_proximal_finger_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/right_inner_proximal_finger_link/visuals/Materials/aluminum>
             }
         }
 
@@ -397,7 +397,7 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/right_outer_proximal_finger_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/right_outer_proximal_finger_link/visuals/Materials/aluminum>
             }
         }
 
@@ -473,7 +473,7 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/aluminum>
             }
 
             over "mesh_007" (
@@ -487,21 +487,21 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/aluminum>
             }
 
             over "mesh_009" (
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/aluminum>
             }
 
             over "mesh_010" (
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/aluminum>
             }
 
             over "mesh_011" (
@@ -557,7 +557,7 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/aluminum>
             }
         }
 
@@ -705,7 +705,7 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/left_inner_proximal_finger_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/left_inner_proximal_finger_link/visuals/Materials/aluminum>
             }
         }
 
@@ -767,7 +767,7 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/left_outer_proximal_finger_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/left_outer_proximal_finger_link/visuals/Materials/aluminum>
             }
         }
 
@@ -843,7 +843,7 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/aluminum>
             }
 
             over "mesh_007" (
@@ -857,21 +857,21 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/aluminum>
             }
 
             over "mesh_009" (
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/aluminum>
             }
 
             over "mesh_010" (
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/aluminum>
             }
 
             over "mesh_011" (
@@ -927,7 +927,7 @@ def Scope "Instances"
                 prepend apiSchemas = ["MaterialBindingAPI"]
             )
             {
-                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_002>
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/aluminum>
             }
         }
 
