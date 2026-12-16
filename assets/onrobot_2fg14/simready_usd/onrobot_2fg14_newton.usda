@@ -1,0 +1,18 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_2fg14"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+    doc = "2FG14 Newton / SolverMuJoCo entry point. Geometry, materials, mass and inertia are shared with the PhysX entry point. Select Newton and its MuJoCo solver in the application."
+)
+
+def Xform "onrobot_2fg14" (
+    prepend references = @./onrobot_2fg14.usda@
+    variants = {
+        string Newton = "Enabled"
+        string Physics = "mujoco"
+    }
+)
+{
+}

@@ -181,6 +181,12 @@ over "onrobot_rg6"
     {
         over "base_link"
         {
+            over "grasp_site" (
+                prepend apiSchemas = ["MjcSiteAPI"]
+            )
+            {
+            }
+
             over "base_link"
             {
                 over "geo_22"
@@ -250,78 +256,80 @@ over "onrobot_rg6"
                 over "geo_1"
                 {
                 }
-
-                over "geo_2"
-                {
-                }
-
-                over "geo_3"
-                {
-                }
-
-                over "geo_4"
-                {
-                }
-
-                over "geo_5"
-                {
-                }
-
-                over "geo_6"
-                {
-                }
-
-                over "geo_7"
-                {
-                }
-
-                over "geo_8"
-                {
-                }
-
-                over "geo_9"
-                {
-                }
-
-                over "geo_10"
-                {
-                }
-
-                over "geo_11"
-                {
-                }
-
-                over "geo_12"
-                {
-                }
-
-                over "geo_13"
-                {
-                }
-
-                over "geo_14"
-                {
-                }
-
-                over "geo_15"
-                {
-                }
-
-                over "geo_16"
-                {
-                }
-
-                over "geo_17"
-                {
-                }
-
-                over "geo_18"
-                {
-                }
             }
 
-            over "base_link_1"
+            over "robot_side_qc"
             {
+                over "Visuals"
+                {
+                    over "geo_2"
+                    {
+                    }
+
+                    over "geo_3"
+                    {
+                    }
+
+                    over "geo_4"
+                    {
+                    }
+
+                    over "geo_5"
+                    {
+                    }
+
+                    over "geo_6"
+                    {
+                    }
+
+                    over "geo_7"
+                    {
+                    }
+
+                    over "geo_8"
+                    {
+                    }
+
+                    over "geo_9"
+                    {
+                    }
+
+                    over "geo_10"
+                    {
+                    }
+
+                    over "geo_11"
+                    {
+                    }
+
+                    over "geo_12"
+                    {
+                    }
+
+                    over "geo_13"
+                    {
+                    }
+
+                    over "geo_14"
+                    {
+                    }
+
+                    over "geo_15"
+                    {
+                    }
+
+                    over "geo_16"
+                    {
+                    }
+
+                    over "geo_17"
+                    {
+                    }
+
+                    over "geo_18"
+                    {
+                    }
+                }
             }
         }
 
@@ -544,4 +552,3 @@ over "onrobot_rg6"
     {
     }
 }
-

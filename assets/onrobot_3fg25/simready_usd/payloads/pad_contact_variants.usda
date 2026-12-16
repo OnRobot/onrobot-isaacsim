@@ -1,0 +1,205 @@
+#usda 1.0
+
+over "onrobot_3fg25" (
+    prepend variantSets = "Fingertips"
+)
+{
+    variantSet "Fingertips" = {
+        "knurled" {
+            over "Geometry"
+            {
+                over "base_link"
+                {
+                    over "left_finger_base_link"
+                    {
+                        over "left_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            over "FingertipContacts" (
+                                instanceable = true
+                                prepend references = @./fingertips/pad_contacts.usd@</Library/Metal>
+                            )
+                            {
+                            }
+                        }
+                    }
+
+                    over "right_finger_base_link"
+                    {
+                        over "right_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            over "FingertipContacts" (
+                                instanceable = true
+                                prepend references = @./fingertips/pad_contacts.usd@</Library/Metal>
+                            )
+                            {
+                            }
+                        }
+                    }
+
+                    over "middle_finger_base_link"
+                    {
+                        over "middle_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            over "FingertipContacts" (
+                                instanceable = true
+                                prepend references = @./fingertips/pad_contacts.usd@</Library/Metal>
+                            )
+                            {
+                            }
+                        }
+                    }
+                }
+            }
+
+        }
+        "silicone" {
+            over "Geometry"
+            {
+                over "base_link"
+                {
+                    over "left_finger_base_link"
+                    {
+                        over "left_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            over "FingertipContacts" (
+                                instanceable = true
+                                prepend references = @./fingertips/pad_contacts.usd@</Library/Silicone>
+                            )
+                            {
+                            }
+                        }
+                    }
+
+                    over "right_finger_base_link"
+                    {
+                        over "right_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            over "FingertipContacts" (
+                                instanceable = true
+                                prepend references = @./fingertips/pad_contacts.usd@</Library/Silicone>
+                            )
+                            {
+                            }
+                        }
+                    }
+
+                    over "middle_finger_base_link"
+                    {
+                        over "middle_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            over "FingertipContacts" (
+                                instanceable = true
+                                prepend references = @./fingertips/pad_contacts.usd@</Library/Silicone>
+                            )
+                            {
+                            }
+                        }
+                    }
+                }
+            }
+
+        }
+        "steel" {
+            over "Geometry"
+            {
+                over "base_link"
+                {
+                    over "left_finger_base_link"
+                    {
+                        over "left_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            over "FingertipContacts" (
+                                instanceable = true
+                                prepend references = @./fingertips/pad_contacts.usd@</Library/Metal>
+                            )
+                            {
+                            }
+                        }
+                    }
+
+                    over "right_finger_base_link"
+                    {
+                        over "right_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            over "FingertipContacts" (
+                                instanceable = true
+                                prepend references = @./fingertips/pad_contacts.usd@</Library/Metal>
+                            )
+                            {
+                            }
+                        }
+                    }
+
+                    over "middle_finger_base_link"
+                    {
+                        over "middle_fingertip_link"
+                        {
+                            over "tn__165_silicone_fingertip_link_1_Wr5" (
+                                active = false
+                            )
+                            {
+                            }
+
+                            over "FingertipContacts" (
+                                instanceable = true
+                                prepend references = @./fingertips/pad_contacts.usd@</Library/Metal>
+                            )
+                            {
+                            }
+                        }
+                    }
+                }
+            }
+
+        }
+    }
+}
+

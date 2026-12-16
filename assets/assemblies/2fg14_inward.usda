@@ -1,0 +1,84 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_2fg14"
+    metersPerUnit = 1
+    kilogramsPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@../onrobot_2fg14/simready_usd/onrobot_2fg14.usda@]
+)
+
+# Standard silicone fingertips rotated inward. The mechanism and native
+# contact material remain inherited from the canonical 2FG14 asset.
+over "onrobot_2fg14"
+{
+    custom string onrobot:assembly = "2fg14_silicone_inward"
+    custom string onrobot:assemblyHash = "31e71d359c5d53c985529fe87450449405085bb9cb9b2ca9187018db8537f080"
+    custom double2 onrobot:externalApertureRange = (0.00498, 0.05498)
+    over "Geometry"
+    {
+        over "base_link"
+        {
+            over "grasp_site" (
+                active = false
+            )
+            {
+            }
+        }
+        over "right_finger_base_link"
+        {
+            matrix4d xformOp:transform = (
+                (-0.0000037089227327147256, -5.571635893877381e-14, 0.9999999999931223, 0),
+                (0.000007346410042627059, -0.9999999999730158, 2.719155084972776e-11, 0),
+                (0.9999999999661374, 0.000007346410042677381, 0.0000037089227319375695, 0),
+                (0.042995, 0, 0.117, 1))
+        }
+        over "left_finger_base_link"
+        {
+            matrix4d xformOp:transform = (
+                (-0.000003743147707790939, 0, 0.9999999999929946, 0),
+                (0, 1, 0, 0),
+                (-0.9999999999929946, 0, -0.000003743147707790939, 0),
+                (-0.042995, 0, 0.117, 1))
+        }
+        over "right_fingertip_link"
+        {
+            matrix4d xformOp:transform = (
+                (-0.0000037089227327147256, -5.571635893877381e-14, 0.9999999999931223, 0),
+                (-0.000007346410042627059, 0.9999999999730158, -2.719155084972776e-11, 0),
+                (-0.9999999999661374, -0.000007346410042677381, -0.0000037089227319375695, 0),
+                (0.042995, 0, 0.117, 1))
+        }
+        over "left_fingertip_link"
+        {
+            matrix4d xformOp:transform = (
+                (-0.000003743147707790939, 0, 0.9999999999929946, 0),
+                (0, -1, 0, 0),
+                (0.9999999999929946, 0, 0.000003743147707790939, 0),
+                (-0.042995, 0, 0.117, 1))
+        }
+    }
+    over "Physics"
+    {
+        over "finger_stroke"
+        {
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 0.025
+            float drive:linear:physics:targetPosition = 0.025
+            float state:linear:physics:position = 0.025
+        }
+        over "left_finger_base_joint"
+        {
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 0.025
+            float state:linear:physics:position = 0.025
+        }
+        over "right_fingertip_joint"
+        {
+            quatf physics:localRot0 = (0, 1, 0, 0)
+        }
+        over "left_fingertip_joint"
+        {
+            quatf physics:localRot0 = (0, 1, 0, 0)
+        }
+    }
+}

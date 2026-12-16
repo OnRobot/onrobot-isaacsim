@@ -1,0 +1,46 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_2fg14"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @../../payloads/Physics/physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "onrobot_2fg14"
+{
+    over "Physics"
+    {
+        over "finger_stroke" (
+            prepend apiSchemas = ["NewtonJointAPI", "PhysicsDriveAPI:linear"]
+        )
+        {
+            # Limit the unloaded response to a full-stroke position step.
+            # Newton's MuJoCo solver does not enforce velocityLimit on this drive.
+            float drive:linear:physics:damping = 2250
+            float drive:linear:physics:maxForce = 560
+            float drive:linear:physics:stiffness = 40000
+            float newton:armature = 5.0625
+            float newton:velocityLimit = 0.45
+        }
+
+        over "left_finger_base_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear"]
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:armature = 0
+            float newton:velocityLimit = 0.45
+        }
+
+        over "root_joint" (
+            prepend apiSchemas = ["NewtonArticulationRootAPI"]
+        )
+        {
+            bool newton:selfCollisionEnabled = 1
+        }
+    }
+}
+

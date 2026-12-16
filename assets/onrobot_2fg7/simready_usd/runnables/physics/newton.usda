@@ -1,0 +1,355 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_2fg7"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @../../payloads/Physics/physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "onrobot_2fg7"
+{
+    over "Physics"
+    {
+        over "root_joint" (
+            prepend apiSchemas = ["NewtonArticulationRootAPI"]
+        )
+        {
+            bool newton:selfCollisionEnabled = 1
+        }
+
+        over "finger_stroke" (
+            prepend apiSchemas = ["NewtonJointAPI", "PhysicsDriveAPI:linear"]
+        )
+        {
+            float drive:linear:physics:damping = 282.8427
+            float drive:linear:physics:maxForce = 280
+            float drive:linear:physics:stiffness = 20000
+            float newton:armature = 1
+            float newton:velocityLimit = 0.45
+        }
+
+        over "left_finger_base_joint" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear"]
+            prepend apiSchemas = ["NewtonJointAPI", "NewtonMimicAPI"]
+        )
+        {
+            float newton:armature = 0
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = 1
+            rel newton:mimicJoint = </onrobot_2fg7/Physics/finger_stroke>
+            float newton:velocityLimit = 0.45
+        }
+    }
+
+    over "Geometry"
+    {
+        over "base_link"
+        {
+            over "base_link"
+            {
+                over "geo_39_1_1" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+            }
+
+            over "robot_side_qc"
+            {
+                over "geo_39_1_1" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+            }
+        }
+
+        over "right_finger_base_link"
+        {
+            over "finger_base_link"
+            {
+                over "finger_base_link" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+            }
+        }
+
+        over "right_fingertip_link"
+        {
+            over "silicone_fingertip_link"
+            {
+                over "geo_1_1_1" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+            }
+
+            over "Collisions"
+            {
+                over "convex_00" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_01" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_02" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_03" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_04" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_05" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_06" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_07" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_08" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_09" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_10" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_11" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_12" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_13" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+            }
+        }
+
+        over "left_finger_base_link"
+        {
+            over "finger_base_link"
+            {
+                over "finger_base_link" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+            }
+        }
+
+        over "left_fingertip_link"
+        {
+            over "silicone_fingertip_link"
+            {
+                over "geo_1_1_1" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+            }
+
+            over "Collisions"
+            {
+                over "convex_00" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_01" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_02" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_03" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_04" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_05" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_06" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_07" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_08" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_09" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_10" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_11" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_12" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+
+                over "convex_13" (
+                    prepend apiSchemas = ["NewtonMeshCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                    float newton:contactMargin = 0
+                }
+            }
+        }
+    }
+}
+

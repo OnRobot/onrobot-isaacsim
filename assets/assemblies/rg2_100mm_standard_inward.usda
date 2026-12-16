@@ -1,0 +1,201 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_rg2"
+    metersPerUnit = 1
+    subLayers = [
+        @../onrobot_rg2/simready_usd/onrobot_rg2.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "onrobot_rg2" (
+    variants = {
+        string Physics = "physx_parallel_grip_tip_contact"
+    }
+)
+{
+    custom string onrobot:assembly = "rg2_100mm_standard_inward"
+    custom string onrobot:assemblyHash = "9e19352194c273837eb127125b7dac128b9ec2135cbdfe1a2e6b1f17df5efadd"
+    custom double2 onrobot:externalApertureRange = (0, 0.0971)
+    custom string onrobot:performanceStatus = "not_established"
+
+    over "Physics"
+    {
+        over "finger_joint"
+        {
+            float physics:lowerLimit = 6.7236757
+            float physics:upperLimit = 75.26381
+        }
+
+        over "left_outer_proximal_finger_joint"
+        {
+            float physics:lowerLimit = 6.7236757
+            float physics:upperLimit = 75.26381
+        }
+    }
+
+    over "Materials"
+    {
+        def Material "AssemblyRubber" (
+            prepend references = @../onrobot_rg2/simready_usd/payloads/materials.usda@</Materials/cover_grey>
+        )
+        {
+        }
+    }
+
+    over "Geometry"
+    {
+        over "base_link"
+        {
+            over "grasp_site" (
+                active = false
+            )
+            {
+            }
+        }
+        over "left_finger_tip_link"
+        {
+            point3f physics:centerOfMass = (0.055588, 3.8168e-8, -0.0010111)
+            float3 physics:diagonalInertia = (6.8072137e-7, 0.000030434, 0.00003081709)
+            float physics:mass = 0.029865
+            quatf physics:principalAxes = (-0.0000056154354, 0.99999964, -0.0000010535507, 0.0008575701)
+
+            over "fingertip_standard_link" (
+                active = false
+            )
+            {
+            }
+
+            def Mesh "assembly_tip" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                prepend references = @./rg2_100mm_standard_inward_tip.usda@
+            )
+            {
+                rel material:binding = </onrobot_rg2/Materials/AssemblyRubber>
+                token visibility = "invisible"
+                matrix4d xformOp:transform = ( (1, 0, -0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "assembly_visual" (
+                prepend references = @./rg2_100mm_standard_inward_tip.usda@</Visuals>
+            )
+            {
+                matrix4d xformOp:transform = ( (1, 0, -0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                over "part_0" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexDecompositionCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding:physics = </onrobot_rg2/Physics/fingertip_physics_material>
+                    uniform token physics:approximation = "convexDecomposition"
+                    float physxCollision:contactOffset = 0.0001
+                    float physxCollision:restOffset = 0
+                    float physxConvexDecompositionCollision:errorPercentage = 0.1
+                    bool physxConvexDecompositionCollision:shrinkWrap = 1
+                    int physxConvexDecompositionCollision:voxelResolution = 1000000
+                }
+
+                over "part_1" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexDecompositionCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding:physics = </onrobot_rg2/Physics/fingertip_physics_material>
+                    uniform token physics:approximation = "convexDecomposition"
+                    float physxCollision:contactOffset = 0.0001
+                    float physxCollision:restOffset = 0
+                    float physxConvexDecompositionCollision:errorPercentage = 0.1
+                    bool physxConvexDecompositionCollision:shrinkWrap = 1
+                    int physxConvexDecompositionCollision:voxelResolution = 1000000
+                }
+
+                over "part_2" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexDecompositionCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding:physics = </onrobot_rg2/Physics/fingertip_physics_material>
+                    uniform token physics:approximation = "convexDecomposition"
+                    float physxCollision:contactOffset = 0.0001
+                    float physxCollision:restOffset = 0
+                    float physxConvexDecompositionCollision:errorPercentage = 0.1
+                    bool physxConvexDecompositionCollision:shrinkWrap = 1
+                    int physxConvexDecompositionCollision:voxelResolution = 1000000
+                }
+            }
+        }
+
+        over "right_finger_tip_link"
+        {
+            point3f physics:centerOfMass = (0.055588, 3.8168e-8, -0.0010111)
+            float3 physics:diagonalInertia = (6.8072137e-7, 0.000030434, 0.00003081709)
+            float physics:mass = 0.029865
+            quatf physics:principalAxes = (-0.0000056154354, 0.99999964, -0.0000010535507, 0.0008575701)
+
+            over "fingertip_standard_link" (
+                active = false
+            )
+            {
+            }
+
+            def Mesh "assembly_tip" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                prepend references = @./rg2_100mm_standard_inward_tip.usda@
+            )
+            {
+                rel material:binding = </onrobot_rg2/Materials/AssemblyRubber>
+                token visibility = "invisible"
+                matrix4d xformOp:transform = ( (1, 0, -0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "assembly_visual" (
+                prepend references = @./rg2_100mm_standard_inward_tip.usda@</Visuals>
+            )
+            {
+                matrix4d xformOp:transform = ( (1, 0, -0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                over "part_0" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexDecompositionCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding:physics = </onrobot_rg2/Physics/fingertip_physics_material>
+                    uniform token physics:approximation = "convexDecomposition"
+                    float physxCollision:contactOffset = 0.0001
+                    float physxCollision:restOffset = 0
+                    float physxConvexDecompositionCollision:errorPercentage = 0.1
+                    bool physxConvexDecompositionCollision:shrinkWrap = 1
+                    int physxConvexDecompositionCollision:voxelResolution = 1000000
+                }
+
+                over "part_1" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexDecompositionCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding:physics = </onrobot_rg2/Physics/fingertip_physics_material>
+                    uniform token physics:approximation = "convexDecomposition"
+                    float physxCollision:contactOffset = 0.0001
+                    float physxCollision:restOffset = 0
+                    float physxConvexDecompositionCollision:errorPercentage = 0.1
+                    bool physxConvexDecompositionCollision:shrinkWrap = 1
+                    int physxConvexDecompositionCollision:voxelResolution = 1000000
+                }
+
+                over "part_2" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexDecompositionCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding:physics = </onrobot_rg2/Physics/fingertip_physics_material>
+                    uniform token physics:approximation = "convexDecomposition"
+                    float physxCollision:contactOffset = 0.0001
+                    float physxCollision:restOffset = 0
+                    float physxConvexDecompositionCollision:errorPercentage = 0.1
+                    bool physxConvexDecompositionCollision:shrinkWrap = 1
+                    int physxConvexDecompositionCollision:voxelResolution = 1000000
+                }
+            }
+        }
+    }
+}
+

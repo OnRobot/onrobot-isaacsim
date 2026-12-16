@@ -1,0 +1,113 @@
+#usda 1.0
+(
+    customLayerData = {
+        dictionary SimReady_Metadata = {
+            dictionary Variants = {
+                dictionary Physics = {
+                    dictionary Newton = {
+                        string activateOption = "Enabled"
+                        string prim = "/onrobot_3fg15"
+                        string variantSetName = "Newton"
+                    }
+                }
+            }
+            float3 asset_extents = (0.13323878, 0.13577636, 0.17288291)
+            string asset_license = "BSD-3-Clause"
+            string asset_name = "onrobot_3fg15"
+            string asset_type = "gripper"
+            string author = "OnRobot A/S"
+            string category = "robot_gripper"
+            double mass = 1.283999990671873
+            string qcode = "Q1340324"
+            int rigid_body_count = 7
+            string source_file = "assets/onrobot_3fg15/simready_usd/onrobot_3fg15.usda"
+            string usd_date_generated = "2026-12-02"
+        }
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "onrobot_3fg15"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @./payloads/fingers.usda@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "onrobot_3fg15" (
+    prepend references = @./payloads/base.usda@
+    variants = {
+        string Newton = "Disabled"
+        string Physics = "physx"
+    }
+    prepend variantSets = ["FingerPosition", "Fingertips", "Newton"]
+    append variantSets = ["Physics", "OnRobotPhysics"]
+)
+{
+    variantSet "Physics" = {
+        "mujoco" (
+            variants = {
+                string OnRobotPhysics = "mujoco"
+            }
+        ) {
+
+        }
+        "none" (
+            variants = {
+                string OnRobotPhysics = "none"
+            }
+        ) {
+
+        }
+        "physics" (
+            variants = {
+                string OnRobotPhysics = "physics"
+            }
+        ) {
+
+        }
+        "physx" (
+            variants = {
+                string OnRobotPhysics = "physx"
+            }
+        ) {
+
+        }
+    }
+    variantSet "OnRobotPhysics" = {
+        "mujoco" (
+            prepend payload = @./payloads/Physics/mujoco.usda@
+        ) {
+
+        }
+        "none" {
+
+        }
+        "physics" (
+            prepend payload = @./payloads/Physics/physics.usda@
+        ) {
+
+        }
+        "physx" (
+            prepend payload = @./payloads/Physics/physx.usda@
+        ) {
+
+        }
+    }
+    variantSet "Newton" = {
+        "Disabled" {
+
+        }
+        "Enabled" (
+            prepend payload = @./runnables/physics/newton.usda@
+            variants = {
+                string OnRobotPhysics = "none"
+            }
+        ) {
+
+        }
+    }
+}
+

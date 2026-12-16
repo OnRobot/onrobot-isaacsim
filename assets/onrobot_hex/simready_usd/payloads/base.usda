@@ -1,0 +1,102 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_hex"
+)
+
+def Xform "onrobot_hex" (
+    prepend variantSets = "Sensor"
+)
+{
+    custom string onrobot:massBasis = "sensor_with_builtin_receiver_and_backplate_a"
+    custom token onrobot:supportStatus = "evaluation"
+
+    def "Geometry"
+    {
+        def Xform "hex_body"
+        {
+            matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "hex_flange"
+            {
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "hex_sensing"
+            {
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0.0215, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Xform "hex_tool"
+            {
+                matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0.05, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def "Parts"
+            {
+                def Xform "housing"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/body.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/body.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "backplate_a"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/backplate_a.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+
+                    def Xform "Collision" (
+                        prepend references = @./components/backplate_a.usd@</Component/Collision>
+                    )
+                    {
+                    }
+                }
+
+                def Xform "markings"
+                {
+                    matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+                    def Xform "Visuals" (
+                        instanceable = true
+                        prepend references = @./components/markings.usd@</Component/Visuals>
+                    )
+                    {
+                    }
+                }
+            }
+        }
+    }
+    variantSet "Sensor" = {
+        "E" {
+
+        }
+        "H" {
+
+        }
+    }
+}
+

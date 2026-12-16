@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.2.0
+
+* License the 2FG7, 2FG14, RG2, RG6 and RG2-FT simulation assets under
+  CC BY 4.0. The software license stays BSD 3-Clause.
+* Add RG2-FT motion and fingertip sensing in Isaac Sim 6.2, including
+  closing force after contact, IMU tilt and a grip-and-lift example. Fingertip
+  forces and torques use the measurement axes of the finger marked L or R.
+* Run conventional 2FG and RG motion with the supplied controllers. Select
+  stock finger configurations, and use the revised mass properties and contact geometry.
+* Keep the normal Quick Changer by default or remove its robot-side half.
+  Try the dual-gripper, HEX and angle-bracket mounting scenes.
+* For evaluation: run unloaded three-finger motion, inspect the vacuum tools
+  or measure a simulated wrench on a fixed-base HEX.
+
 ## v1.1.0
 
 This release updates the existing assets for SimReady and Isaac Sim 6.1.

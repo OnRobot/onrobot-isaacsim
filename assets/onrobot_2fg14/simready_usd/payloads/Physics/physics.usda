@@ -82,22 +82,21 @@ over "onrobot_2fg14"
     over "Physics"
     {
         def Material "fingertip_physics_material" (
-            prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
         )
         {
             float physics:dynamicFriction = 0.5
             float physics:staticFriction = 0.6
             float physics:restitution = 0
-            token physxMaterial:frictionCombineMode = "average"
         }
 
         def PhysicsPrismaticJoint "finger_stroke" (
             prepend apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
         )
         {
-            float drive:linear:physics:damping = 5
+            float drive:linear:physics:damping = 900
             float drive:linear:physics:maxForce = 280
-            float drive:linear:physics:stiffness = 1000
+            float drive:linear:physics:stiffness = 40000
             float drive:linear:physics:targetPosition = 0
             float drive:linear:physics:targetVelocity = 0
             uniform token drive:linear:physics:type = "force"
@@ -124,6 +123,8 @@ over "onrobot_2fg14"
             float drive:linear:physics:maxForce = 280
             float drive:linear:physics:stiffness = 1000
             uniform token drive:linear:physics:type = "force"
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = 1
             rel newton:mimicJoint = </onrobot_2fg14/Physics/finger_stroke>
             uniform token physics:axis = "Z"
             custom rel physics:body0

@@ -1,0 +1,30 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_vgc10"
+    metersPerUnit = 1
+    subLayers = [
+        @./payloads/base.usda@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "onrobot_vgc10" (
+    variants = {
+        string CupLayout = "three_40_adapter"
+        string Physics = "physx"
+    }
+    prepend variantSets = "Physics"
+)
+{
+    variantSet "Physics" = {
+        "none" {
+
+        }
+        "physx" (
+            prepend payload = @./payloads/Physics/physics.usda@</onrobot_vgc10>
+        ) {
+
+        }
+    }
+}
+

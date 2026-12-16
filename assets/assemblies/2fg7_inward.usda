@@ -1,0 +1,68 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_2fg7"
+    metersPerUnit = 1
+    kilogramsPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@../onrobot_2fg7/simready_usd/onrobot_2fg7.usda@]
+)
+
+# Silicone fingers mounted inward. Mounting does not select grip direction.
+# Preserve the mechanism, contact material and drive tuning from the stock asset.
+over "onrobot_2fg7"
+{
+    custom string onrobot:assembly = "2fg7_silicone_inward"
+    custom string onrobot:assemblyHash = "71c1be657067ba8b117c132ff6b558b623115e71dfa7781d99e3e77a9ac3bc0b"
+    custom double2 onrobot:externalApertureRange = (0, 0.037)
+    over "Geometry"
+    {
+        over "base_link"
+        {
+            over "grasp_site" (
+                active = false
+            )
+            {
+            }
+        }
+        over "right_finger_base_link"
+        {
+            double3 xformOp:translate = (0.0305, 0, 0.11299)
+        }
+        over "left_finger_base_link"
+        {
+            double3 xformOp:translate = (-0.0305, 0, 0.11299)
+        }
+        over "right_fingertip_link"
+        {
+            double3 xformOp:translate = (0.0305, 0, 0.11299)
+            quatf xformOp:orient = (-0.70710546, -0.0000025973434, 0.7071081, -0.000002597353)
+        }
+        over "left_fingertip_link"
+        {
+            double3 xformOp:translate = (-0.0305, 0, 0.11299)
+            quatf xformOp:orient = (0, -0.70710546, 0, -0.7071081)
+        }
+    }
+    over "Physics"
+    {
+        over "finger_stroke"
+        {
+            float physics:lowerLimit = 0.0005
+            float drive:linear:physics:targetPosition = 0.019
+            float state:linear:physics:position = 0.019
+        }
+        over "left_finger_base_joint"
+        {
+            float physics:lowerLimit = 0.0005
+            float state:linear:physics:position = 0.019
+        }
+        over "right_fingertip_joint"
+        {
+            quatf physics:localRot0 = (0, 1, 0, 0)
+        }
+        over "left_fingertip_joint"
+        {
+            quatf physics:localRot0 = (0, 1, 0, 0)
+        }
+    }
+}

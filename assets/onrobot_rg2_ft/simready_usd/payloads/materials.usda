@@ -1,0 +1,294 @@
+#usda 1.0
+(
+    customLayerData = {
+        string assetStructureVersion = "3.0"
+    }
+    defaultPrim = "Materials"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Scope "Materials"
+{
+    def Material "cad_000"
+    {
+        token outputs:surface.connect = </Materials/cad_000/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.4452009, 0.4452009, 0.4452009)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_001"
+    {
+        token outputs:surface.connect = </Materials/cad_001/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.066626176, 0.33716333, 0.70110214)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_002"
+    {
+        token outputs:surface.connect = </Materials/cad_002/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (1, 1, 1)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "aluminum"
+    {
+        token outputs:surface.connect = </Materials/aluminum/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.55, 0.57, 0.6)
+            float inputs:metallic = 0.6
+            float inputs:opacity = 1
+            float inputs:roughness = 0.4
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_003"
+    {
+        token outputs:surface.connect = </Materials/cad_003/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.5271149, 0.5271149, 0.5271149)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_004"
+    {
+        token outputs:surface.connect = </Materials/cad_004/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.0512693, 0.0512693, 0.0512693)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_005"
+    {
+        token outputs:surface.connect = </Materials/cad_005/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.15896076, 0.5520107, 1)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_006"
+    {
+        token outputs:surface.connect = </Materials/cad_006/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.21586071, 0.21586071, 0.21586071)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_007"
+    {
+        token outputs:surface.connect = </Materials/cad_007/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.59061915, 0.63759714, 0.85499203)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_008"
+    {
+        token outputs:surface.connect = </Materials/cad_008/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0, 1, 0)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_009"
+    {
+        token outputs:surface.connect = </Materials/cad_009/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.90466117, 0.90466117, 0.90466117)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_010"
+    {
+        token outputs:surface.connect = </Materials/cad_010/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.78353779, 0.82278575, 0.84687323)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_011"
+    {
+        token outputs:surface.connect = </Materials/cad_011/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.20863687, 0.24228112, 0.27049779)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_012"
+    {
+        token outputs:surface.connect = </Materials/cad_012/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.066626176, 0.33716333, 0.70110214)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_013"
+    {
+        token outputs:surface.connect = </Materials/cad_013/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.40197778, 0.44520119, 0.5520114)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_014"
+    {
+        token outputs:surface.connect = </Materials/cad_014/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.34191442, 0.13563333, 0.033104767)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_015"
+    {
+        token outputs:surface.connect = </Materials/cad_015/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.3662526, 0.40197778, 0.41254261)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_016"
+    {
+        token outputs:surface.connect = </Materials/cad_016/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.72305513, 0.80695226, 1)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_017"
+    {
+        token outputs:surface.connect = </Materials/cad_017/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.83879901, 0.8796224, 0.86315721)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+
+    def Material "cad_018"
+    {
+        token outputs:surface.connect = </Materials/cad_018/PreviewSurface.outputs:surface>
+
+        def Shader "PreviewSurface"
+        {
+            uniform token info:id = "UsdPreviewSurface"
+            color3f inputs:diffuseColor = (0.072271851, 0.072271851, 0.072271851)
+            float inputs:opacity = 1
+            float inputs:roughness = 0.5
+            token outputs:surface
+        }
+    }
+}

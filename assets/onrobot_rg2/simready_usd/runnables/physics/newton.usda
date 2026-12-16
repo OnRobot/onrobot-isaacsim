@@ -1,0 +1,122 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_rg2"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @../../payloads/Physics/physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "onrobot_rg2" (
+    prepend apiSchemas = ["NewtonArticulationRootAPI"]
+)
+{
+    bool newton:selfCollisionEnabled = 0
+
+    over "Geometry"
+    {
+        over "body_link"
+        {
+            over "body_link"
+            {
+                over "geo_8_1"
+                {
+                    uniform token physics:approximation = "convexHull"
+                }
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        over "root_joint"
+        {
+            rel physics:body0 = None
+        }
+
+        over "finger_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.0728111928
+            float newton:damping = 0.06681514628
+            float newton:armature = 0.29435
+            float newton:velocityLimit = 67.35
+        }
+
+        over "right_finger_cover_arm_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:armature = 0.0001
+            float newton:velocityLimit = 100.45
+        }
+
+        over "right_finger_cover_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:armature = 0.0001
+            float newton:velocityLimit = 100.45
+        }
+
+        over "right_finger_base_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:armature = 0.0001
+            float newton:velocityLimit = 100.45
+        }
+
+        over "left_outer_proximal_finger_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:armature = 0.0001
+            float newton:velocityLimit = 100.45
+        }
+
+        over "left_finger_cover_arm_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:armature = 0.0001
+            float newton:velocityLimit = 100.45
+        }
+
+        over "left_finger_cover_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:armature = 0.0001
+            float newton:velocityLimit = 100.45
+        }
+
+        over "left_finger_base_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:armature = 0.0001
+            float newton:velocityLimit = 100.45
+        }
+
+        over "right_inner_proximal_finger_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:armature = 0.0001
+            float newton:velocityLimit = 100.45
+        }
+
+        over "left_inner_proximal_finger_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            float newton:armature = 0.0001
+            float newton:velocityLimit = 100.45
+        }
+    }
+}
+

@@ -2,23 +2,31 @@
 (
     customLayerData = {
         dictionary SimReady_Metadata = {
+            dictionary Variants = {
+                dictionary Physics = {
+                    dictionary Newton = {
+                        string activateOption = "Enabled"
+                        string prim = "/onrobot_rg2"
+                        string variantSetName = "Newton"
+                    }
+                }
+            }
             float3 asset_extents = (0.15261936, 0.07487707, 0.20835948)
-            string asset_license = "BSD-3-Clause"
+            string asset_license = "CC-BY-4.0"
             string asset_name = "onrobot_rg2"
             string asset_type = "gripper"
             string author = "OnRobot A/S"
             string category = "robot_gripper"
-            double mass = 0.7168110955390148
+            double mass = 0.875575483602006
             string qcode = "Q1340324"
             int rigid_body_count = 14
             string source_file = "assets/onrobot_rg2/simready_usd/onrobot_rg2.usda"
-            string source_manifest_sha256 = "62cbb6ff62d264ce967bf35b8b16c1ba504d1a8ed4b0d4af2fa48f4dc0494812"
-            string usd_date_generated = "2026-10-07"
+            string usd_date_generated = "2026-12-01"
         }
         string asset_name = "onrobot_rg2"
         string asset_type = "gripper"
         string source_file = "assets/onrobot_rg2/simready_usd/onrobot_rg2.usda"
-        string usd_date_generated = "2026-10-07"
+        string usd_date_generated = "2026-12-01"
     }
     defaultPrim = "onrobot_rg2"
     kilogramsPerUnit = 1
@@ -33,14 +41,105 @@ def Xform "onrobot_rg2" (
     variants = {
         string Newton = "Disabled"
         string Physics = "physx_parallel_grip"
+        string RobotSideQC = "normal"
     }
-    prepend variantSets = "Newton"
-    append variantSets = "Physics"
+    prepend variantSets = ["RobotSideQC", "Newton"]
+    append variantSets = ["Physics", "OnRobotPhysics"]
 )
 {
     token[] semantics:labels:class = ["robotic_gripper"]
     token[] semantics:labels:wikidata_qcode = ["Q1340324"]
     variantSet "Physics" = {
+        "none" (
+            variants = {
+                string OnRobotPhysics = "none"
+            }
+        ) {
+
+        }
+        "physics" (
+            variants = {
+                string OnRobotPhysics = "physics"
+            }
+        ) {
+
+        }
+        "physx" (
+            variants = {
+                string OnRobotPhysics = "physx"
+            }
+        ) {
+
+        }
+        "physx_parallel_grip" (
+            variants = {
+                string OnRobotPhysics = "physx_parallel_grip"
+            }
+        ) {
+
+        }
+        "physx_parallel_grip_tip_contact" (
+            variants = {
+                string OnRobotPhysics = "physx_parallel_grip_tip_contact"
+            }
+        ) {
+
+        }
+    }
+    variantSet "Newton" = {
+        "Disabled" {
+
+        }
+        "Enabled" (
+            payload = @./runnables/physics/newton.usda@
+            variants = {
+                string OnRobotPhysics = "none"
+            }
+        ) {
+
+        }
+    }
+    variantSet "RobotSideQC" = {
+        "normal" {
+            over "Geometry"
+            {
+                over "base_link"
+                {
+                    point3f physics:centerOfMass = (-0.0013119841, -0.00055673195, 0.017632127)
+                    float3 physics:diagonalInertia = (0.000056654524, 0.000059077367, 0.00009975932)
+                    float physics:mass = 0.263
+                    quatf physics:principalAxes = (0.0047023413, 0.7093511, 0.7048381, -0.0014770064)
+
+                    over "robot_side_qc" (
+                        active = true
+                    )
+                    {
+                    }
+                }
+            }
+
+        }
+        "tool_only" {
+            over "Geometry"
+            {
+                over "base_link"
+                {
+                    point3f physics:centerOfMass = (-0.0017533122, -0.0007440066, 0.02053582)
+                    float3 physics:diagonalInertia = (0.000028702429, 0.000031196432, 0.00005791406)
+                    float physics:mass = 0.19680001
+                    quatf physics:principalAxes = (0.70046514, -0.015259648, -0.016184065, 0.7133399)
+
+                    over "robot_side_qc" (
+                        active = false
+                    )
+                    {
+                    }
+                }
+            }
+
+        }
+    }
+    variantSet "OnRobotPhysics" = {
         "none" {
 
         }
@@ -62,46 +161,6 @@ def Xform "onrobot_rg2" (
         "physx_parallel_grip_tip_contact" (
             prepend payload = @./payloads/Physics/physx_parallel_grip_tip_contact.usda@
         ) {
-
-        }
-    }
-    variantSet "Newton" = {
-        "Disabled" {
-
-        }
-        "Enabled" {
-            over "Geometry"
-            {
-                over "base_link"
-                {
-                    over "base_link"
-                    {
-                        over "geo_10_1"
-                        {
-                            uniform token physics:approximation = "convexHull"
-                        }
-                    }
-                }
-
-                over "body_link"
-                {
-                    over "body_link"
-                    {
-                        over "geo_8_1"
-                        {
-                            uniform token physics:approximation = "convexHull"
-                        }
-                    }
-                }
-            }
-
-            over "Physics"
-            {
-                over "root_joint"
-                {
-                    rel physics:body0 = None
-                }
-            }
 
         }
     }

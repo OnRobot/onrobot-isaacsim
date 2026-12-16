@@ -38,6 +38,44 @@ def Xform "onrobot_rg2" (
                 double3 xformOp:translate = (0, 0, 0.01384)
                 uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
             }
+
+            def Xform "robot_side_qc"
+            {
+                def Xform "Visuals" (
+                    instanceable = false
+                    references = @./instances.usda@</Instances/robot_side_qc>
+                )
+                {
+                    quatd xformOp:orient = (6.123233995736766e-17, 0, 1, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0.01384)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "Collisions" (
+                    prepend references = @./geometries.usd@</Geometries/receiver_collisions>
+                )
+                {
+                }
+            }
+
+            def Xform "tool_side_qc_parts" (
+                prepend references = @./instances.usda@</Instances/tool_side_qc_parts>
+            )
+            {
+            }
+
+            def Xform "BaseCollisions" (
+                prepend references = @./geometries.usd@</Geometries/retained_base_collisions>
+            )
+            {
+            }
+
+            def Xform "tool_side_qc_mount"
+            {
+                double3 xformOp:translate = (0, 0, 0.01364)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
         }
 
         def Xform "body_link"
@@ -280,4 +318,3 @@ def Xform "onrobot_rg2" (
     {
     }
 }
-

@@ -1,0 +1,104 @@
+#usda 1.0
+(
+    customLayerData = {
+        string assetStructureVersion = "3.0"
+    }
+    defaultPrim = "onrobot_rg2_ft"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "onrobot_rg2_ft"
+{
+    def "Geometry"
+    {
+        def "right_finger_tip_link"
+        {
+            def "frames"
+            {
+                def "right_finger_tip_center_link"
+                {
+                    def Xform "contact_wrench" (
+                        customData = {
+                            dictionary sensor = {
+                                string runtime = "tools.rg2_ft.fingertip_sensors:FingertipSensors"
+                            }
+                        }
+                        doc = "Contact-only wrench ON the fingertip, at the source URDF band-centre frame. Includes tangential contact force; excludes gravity/inertial loads internal to the fingertip. Raw values and overload flags are retained."
+                    )
+                    {
+                        custom rel sensor:body = </onrobot_rg2_ft/Geometry/right_finger_tip_link>
+                        custom double[] sensor:capacity = [20, 20, 40, 0.7, 0.7, 0.5]
+                        custom rel sensor:collider = </onrobot_rg2_ft/Geometry/right_finger_tip_link/collisions/collision_0>
+                        custom double sensor:frequencyHz = 150
+                        custom token sensor:kind = "pad_contact_wrench"
+                        custom double[] sensor:resolution = [0.1, 0.1, 0.4, 0.008, 0.008, 0.005]
+                    }
+
+                    def Xform "proximity" (
+                        customData = {
+                            dictionary sensor = {
+                                string runtime = "tools.rg2_ft.fingertip_sensors:FingertipSensors"
+                            }
+                        }
+                        doc = "Ideal centre ray in the closing direction, from the pad face. The URDF does not locate the optical die: 8.5 mm face offset is a collision-geometry assumption. No reflectance, sunlight, cone response or hardware noise model."
+                    )
+                    {
+                        custom rel sensor:body = </onrobot_rg2_ft/Geometry/right_finger_tip_link>
+                        custom double3 sensor:direction = (0, 0, 1)
+                        custom double sensor:frequencyHz = 150
+                        custom token sensor:kind = "proximity_ray"
+                        custom double sensor:maxRange = 0.1
+                        custom double3 sensor:origin = (0, 0, 0.0085)
+                        custom double sensor:typicalPrecision = 0.002
+                    }
+                }
+            }
+        }
+
+        def "left_finger_tip_link"
+        {
+            def "frames"
+            {
+                def "left_finger_tip_center_link"
+                {
+                    def Xform "contact_wrench" (
+                        customData = {
+                            dictionary sensor = {
+                                string runtime = "tools.rg2_ft.fingertip_sensors:FingertipSensors"
+                            }
+                        }
+                        doc = "Contact-only wrench ON the fingertip, at the source URDF band-centre frame. Includes tangential contact force; excludes gravity/inertial loads internal to the fingertip. Raw values and overload flags are retained."
+                    )
+                    {
+                        custom rel sensor:body = </onrobot_rg2_ft/Geometry/left_finger_tip_link>
+                        custom double[] sensor:capacity = [20, 20, 40, 0.7, 0.7, 0.5]
+                        custom rel sensor:collider = </onrobot_rg2_ft/Geometry/left_finger_tip_link/collisions/collision_0>
+                        custom double sensor:frequencyHz = 150
+                        custom token sensor:kind = "pad_contact_wrench"
+                        custom double[] sensor:resolution = [0.1, 0.1, 0.4, 0.008, 0.008, 0.005]
+                    }
+
+                    def Xform "proximity" (
+                        customData = {
+                            dictionary sensor = {
+                                string runtime = "tools.rg2_ft.fingertip_sensors:FingertipSensors"
+                            }
+                        }
+                        doc = "Ideal centre ray in the closing direction, from the pad face. The URDF does not locate the optical die: 8.5 mm face offset is a collision-geometry assumption. No reflectance, sunlight, cone response or hardware noise model."
+                    )
+                    {
+                        custom rel sensor:body = </onrobot_rg2_ft/Geometry/left_finger_tip_link>
+                        custom double3 sensor:direction = (0, 0, 1)
+                        custom double sensor:frequencyHz = 150
+                        custom token sensor:kind = "proximity_ray"
+                        custom double sensor:maxRange = 0.1
+                        custom double3 sensor:origin = (0, 0, 0.0085)
+                        custom double sensor:typicalPrecision = 0.002
+                    }
+                }
+            }
+        }
+    }
+}

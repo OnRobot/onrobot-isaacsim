@@ -34,8 +34,8 @@ over "onrobot_2fg7"
         }
 
         over "left_finger_base_joint" (
-            prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotX"]
             delete apiSchemas = ["PhysicsDriveAPI:linear"]
+            prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotX"]
         )
         {
             float physxJoint:maxJointVelocity = 0.45
@@ -45,5 +45,252 @@ over "onrobot_2fg7"
             float physxMimicJoint:rotX:offset = 0
             rel physxMimicJoint:rotX:referenceJoint = </onrobot_2fg7/Physics/finger_stroke>
         }
+
+        over "fingertip_physics_material" (
+            prepend apiSchemas = ["PhysxMaterialAPI"]
+        )
+        {
+            token physxMaterial:frictionCombineMode = "average"
+        }
+    }
+
+    over "Geometry"
+    {
+        over "left_fingertip_link"
+        {
+            over "Collisions"
+            {
+                over "convex_00" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_01" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_02" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_03" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_04" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_05" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_06" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_07" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_08" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_09" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_10" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_11" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_12" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_13" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
+
+        over "right_fingertip_link"
+        {
+            over "Collisions"
+            {
+                over "convex_00" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_01" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_02" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_03" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_04" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_05" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_06" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_07" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_08" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_09" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_10" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_11" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_12" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+
+                over "convex_13" (
+                    prepend apiSchemas = ["PhysxCollisionAPI"]
+                )
+                {
+                    float physxCollision:contactOffset = 0.0005
+                    float physxCollision:restOffset = 0
+                }
+            }
+        }
     }
 }
+

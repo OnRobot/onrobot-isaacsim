@@ -11,83 +11,99 @@
     },
     {
       "relative_path": "simready_usd/LICENSE.txt",
-      "size": 1519,
+      "size": 19029,
       "hash": {
-        "sha256-flat-1mb": "3d14dea7ab7c09adbf366558d33aaabb7dbfae65df4831034758e45318e00546",
-        "sha256": "0b7413ea1cc62c0e65ef63213eceeb629630d53b749773e72a1cc9cefbd11b67"
+        "sha256-flat-1mb": "2dc9f0f43f6014cd269f9d5c2f26ccd6247fe9b8fc1f7958f8cc2e71f53c4b65",
+        "sha256": "eaaa5d05d9f716b5fce5dd04c9691536c42a33145b95022406de2bb23b71e57f"
       }
     },
     {
       "relative_path": "simready_usd/onrobot_2fg14.usda",
-      "size": 3183,
+      "size": 4853,
       "hash": {
-        "sha256-flat-1mb": "72fb02f439b7540ac2a73b239cc774d414e4bc3008feb4b3412b28677f5982e7",
-        "sha256": "e0b40fea7bcd562fe0ce89f01fbcf19cefa803d2e26c3368f0e94ff07c60e77d"
+        "sha256-flat-1mb": "633c4ce414717c03196e1b9677ea2e2cb5a7de558a9789ba48d47bf3f17e7a11",
+        "sha256": "b25ffef9a8543412a2a41dbb320770913e1c2a7e9eb404af6e4a0d8a8ea8bed8"
       }
     },
     {
       "relative_path": "simready_usd/payloads/Physics/mujoco.usda",
-      "size": 6765,
+      "size": 7163,
       "hash": {
-        "sha256-flat-1mb": "99959407db45a53ab119b7e2a2c9463d52bf600bb22221df9657cac1f0b74b9c",
-        "sha256": "727d0266380b6c33c09454c33b71caf8bd1e28aa7ed471e3ea66e8d26dae169a"
+        "sha256-flat-1mb": "0ab5d4ba46fd351215d171f159d6823a42d71f1e611e91f0dace6182b9113b30",
+        "sha256": "f1b74b30ad07d397ea0301f8ea6f413789dbe5fa2078dac449fe6d184ce9155d"
       }
     },
     {
       "relative_path": "simready_usd/payloads/Physics/physics.usda",
-      "size": 7863,
+      "size": 7862,
       "hash": {
-        "sha256-flat-1mb": "de78dccae15a8b5607bdc61d040f5b175fd851e9ae21fb21d90726285738607e",
-        "sha256": "2d9bea1f36b62c92b3bb67f429b292815e2428073957b7d4651db842b62a0636"
+        "sha256-flat-1mb": "6cc8cfba6251cadbd1c33a13f7a7dbf9b47dedf001c03ad219b9fa11f27f8ac9",
+        "sha256": "4c56a20e7a881ffdd6f9715edcef6ac6d0a50637e5988b7e9e7bb3abe43e327f"
       }
     },
     {
       "relative_path": "simready_usd/payloads/Physics/physx.usda",
-      "size": 1452,
+      "size": 1663,
       "hash": {
-        "sha256-flat-1mb": "e6a211bad167e691a98ebf6428129380015e7e6d39eba98e21e3539a9c49068c",
-        "sha256": "405a53d87fbb7c9ead3abdda6bf27866ba8b61a516cedb00b46c87d4a3d0edea"
+        "sha256-flat-1mb": "9c253ac6399e4170a73d2cc3f8b1c324860816608bad51a42a2e541d1486713c",
+        "sha256": "1584f8105f56e56f094dc442155ffb83814916eb7c4d5ef98b2e4d3dd6c6beda"
       }
     },
     {
       "relative_path": "simready_usd/payloads/base.usda",
-      "size": 39455,
+      "size": 40809,
       "hash": {
-        "sha256-flat-1mb": "b59d274601eea505f16fd223a493297483b9cba2eb9edff27a894fd8137124fe",
-        "sha256": "035a3bb249f073d9a17a2c1c2d4723bf204879e92f79d6bc6e86b959221ac929"
+        "sha256-flat-1mb": "f0f8e11e46c6f437cdd69d567fdd5f8401d4281ad8d775dbb008c9998e072d54",
+        "sha256": "1a4a8de662526edf46fd4b1970f33285cc782b723e1213b69dfc22b4389b41e9"
+      }
+    },
+    {
+      "relative_path": "simready_usd/payloads/display_colors.usd",
+      "size": 2772,
+      "hash": {
+        "sha256-flat-1mb": "3a817d2511d0b4f3bedbe6f2f1b5d67bfbac1e15622c91e34d7566f8a772a8d2",
+        "sha256": "1bf62328e17231ca9c6fcf4730195ae025e5f47093a2961cae2a2c27e2641810"
       }
     },
     {
       "relative_path": "simready_usd/payloads/geometries.usd",
-      "size": 5836904,
+      "size": 6846633,
       "hash": {
-        "sha256-flat-1mb": "98d9c0cac1f5b76356ec27a8e0f29d7cc0751e348b1f18dfabae74b6fe886a96",
-        "sha256": "0dc8c9a6eaa495d766387ab695a38a59efd3b1e04aaa6d913742bd67bfb6f357",
-        "sha256-first1m": "4d35b3bbdf5ed4715421eb987e8c24c4998ffb44198d729289baba5575ac3874"
+        "sha256-flat-1mb": "1ea61a432c41d173969a5a08104cec008c5eafb444126d87eb55c496da13b369",
+        "sha256": "6fc2ab217e794a24b663f03ccae6677870ed0a347ef45bc97628fc2298b89068",
+        "sha256-first1m": "7cecfe5cf901b4895ec87a56c63f2be6731adc510d79bd586d09f50261a7f2de"
       }
     },
     {
       "relative_path": "simready_usd/payloads/instances.usda",
-      "size": 21964,
+      "size": 23456,
       "hash": {
-        "sha256-flat-1mb": "8d8d3f7944b4b6afdd987483be869cc1f1e0f1bde454a4a92d8b6e80a0580b57",
-        "sha256": "03eb72672e0c615dfead2dcd1c71ee7f72f913ade15287a10b46cf44bf136863"
+        "sha256-flat-1mb": "3f181706cfa76e54f210c0ffd9b11e41530b948637347f066eaceca5443a7e0d",
+        "sha256": "a70996640f72e713928a8a002c924c8ed5f648a9052bc7306fdcd6bc4b2a2fc2"
       }
     },
     {
       "relative_path": "simready_usd/payloads/materials.usda",
-      "size": 25398,
+      "size": 25395,
       "hash": {
-        "sha256-flat-1mb": "81c4c952a3d3b0fcb055d5847ebc529209ca5bead515df793ee5c8fdc06b364a",
-        "sha256": "1b42727fb22549a0ac0786fbfbeec50c4e848513e284e9c7a815fded82cf53d3"
+        "sha256-flat-1mb": "0d3257f004d4830c871d4cd675e36a9eb5ff3d71cb489708afbbecaa77313d60",
+        "sha256": "df9693b2a39568a262f403d178e82579c9acd2c5464e479f3ff0aa6da530b5fa"
       }
     },
     {
       "relative_path": "simready_usd/payloads/robot.usda",
-      "size": 2181,
+      "size": 3739,
       "hash": {
-        "sha256-flat-1mb": "1237407db0004430aab2a779f58a1f19d1fc85e96d4f6d41487ffe9493169830",
-        "sha256": "a320d51710048b31c052394e6bda9594dfb22ffa42f271dceaa4a9b975fdce9f"
+        "sha256-flat-1mb": "6f09fb4664f0d2f6a9be5f2217cbfcf33bf0901c3fdb2b0b27bba3b9946727c6",
+        "sha256": "6369474cbb3771cccba7fef69c46df76d57eac832995fd00f8a48538072ab53e"
+      }
+    },
+    {
+      "relative_path": "simready_usd/runnables/physics/newton.usda",
+      "size": 1227,
+      "hash": {
+        "sha256-flat-1mb": "ec89356ee62f18724862fa00543acd7379b417543964b78b50bd04f02f16cc63",
+        "sha256": "f8d11b1ee85da8c85c50b1cfd80467a2bb370a84ffd0cc6894047d9858df6310"
       }
     }
   ]

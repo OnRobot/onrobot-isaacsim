@@ -1,0 +1,1167 @@
+#usda 1.0
+(
+    customLayerData = {
+        string assetStructureVersion = "3.0"
+    }
+    defaultPrim = "Instances"
+    subLayers = [@./display_colors.usd@]
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Scope "Instances"
+{
+    def Xform "base_link"
+    {
+        def Xform "visuals" (
+            prepend references = @./geometries.usd@</Geometries/base_link>
+        )
+        {
+            def Scope "Materials" (
+                prepend references = @./materials.usda@</Materials>
+            )
+            {
+            }
+
+            over "mesh_001" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/base_link/visuals/Materials/cad_001>
+            }
+
+            over "mesh_002" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/base_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_003" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/base_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_004" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/base_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_006" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/base_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_007" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/base_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_008" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/base_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_009" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/base_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_016" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/base_link/visuals/Materials/cad_001>
+            }
+        }
+    }
+
+    def Xform "body_link"
+    {
+        def Xform "visuals" (
+            prepend references = @./geometries.usd@</Geometries/body_link>
+        )
+        {
+            def Scope "Materials" (
+                prepend references = @./materials.usda@</Materials>
+            )
+            {
+            }
+
+            over "mesh_000" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_008>
+            }
+
+            over "mesh_001" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_002" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_003" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_004" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_005" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_002>
+            }
+
+            over "mesh_006" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_004>
+            }
+
+            over "mesh_007" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_009>
+            }
+
+            over "mesh_008" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_009" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_010" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_004>
+            }
+
+            over "mesh_011" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_004>
+            }
+
+            over "mesh_012" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_013" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_004>
+            }
+
+            over "mesh_014" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_004>
+            }
+
+            over "mesh_015" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_010>
+            }
+
+            over "mesh_016" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_017" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_018" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_019" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_011>
+            }
+
+            over "mesh_020" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_012>
+            }
+
+            over "mesh_021" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_022" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_013>
+            }
+
+            over "mesh_023" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_024" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/body_link/visuals/Materials/cad_011>
+            }
+        }
+
+        def Xform "collisions"
+        {
+            def Cube "collision_0"
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                quatd xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.1188, 0.0506, 0.0662)
+                double3 xformOp:translate = (0.0389, 0.0048, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Xform "right_inner_proximal_finger_link"
+    {
+        def Xform "visuals" (
+            prepend references = @./geometries.usd@</Geometries/right_inner_proximal_finger_link>
+        )
+        {
+            def Scope "Materials" (
+                prepend references = @./materials.usda@</Materials>
+            )
+            {
+            }
+
+            over "mesh_000" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_inner_proximal_finger_link/visuals/Materials/cad_014>
+            }
+
+            over "mesh_001" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_inner_proximal_finger_link/visuals/Materials/cad_014>
+            }
+
+            over "mesh_002" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_inner_proximal_finger_link/visuals/Materials/cad_015>
+            }
+
+            over "mesh_003" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_inner_proximal_finger_link/visuals/Materials/cad_004>
+            }
+
+            over "mesh_004" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_inner_proximal_finger_link/visuals/Materials/aluminum>
+            }
+        }
+
+        def Xform "collisions"
+        {
+            def Cube "collision_0"
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                quatd xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.0648, 0.0109, 0.02)
+                double3 xformOp:translate = (0.0274, -0.00045, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Xform "right_outer_proximal_finger_link"
+    {
+        def Xform "visuals" (
+            prepend references = @./geometries.usd@</Geometries/right_outer_proximal_finger_link>
+        )
+        {
+            def Scope "Materials" (
+                prepend references = @./materials.usda@</Materials>
+            )
+            {
+            }
+
+            over "mesh_000" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_outer_proximal_finger_link/visuals/Materials/cad_014>
+            }
+
+            over "mesh_001" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_outer_proximal_finger_link/visuals/Materials/cad_014>
+            }
+
+            over "mesh_002" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_outer_proximal_finger_link/visuals/Materials/cad_015>
+            }
+
+            over "mesh_003" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_outer_proximal_finger_link/visuals/Materials/cad_006>
+            }
+
+            over "mesh_004" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_outer_proximal_finger_link/visuals/Materials/aluminum>
+            }
+        }
+
+        def Xform "collisions"
+        {
+            def Cube "collision_0"
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                quatd xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.0709, 0.0276, 0.02)
+                double3 xformOp:translate = (0.02445, 0.001, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Xform "right_finger_tip_link"
+    {
+        def Xform "visuals" (
+            prepend references = @./geometries.usd@</Geometries/right_finger_tip_link>
+        )
+        {
+            def Scope "Materials" (
+                prepend references = @./materials.usda@</Materials>
+            )
+            {
+            }
+
+            over "mesh_000" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_001" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_002" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_003" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_004" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_007>
+            }
+
+            over "mesh_005" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_016>
+            }
+
+            over "mesh_006" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_007" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_008" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_009" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_010" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_011" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_017>
+            }
+
+            over "mesh_012" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_013" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_014" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_015" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_018>
+            }
+
+            over "mesh_016" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_017" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_018" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_tip_link/visuals/Materials/aluminum>
+            }
+        }
+
+        def Xform "collisions"
+        {
+            def Cylinder "collision_0"
+            {
+                uniform token axis = "Z"
+                double height = 0.0188
+                uniform token purpose = "guide"
+                double radius = 0.0155
+                quatd xformOp:orient = (0.7071067811865474, 0.7071067811865477, 0, 0)
+                double3 xformOp:translate = (0.04, -0.0096, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+
+            def Cube "collision_1"
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                quatd xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.0305, 0.0191, 0.0132)
+                double3 xformOp:translate = (0.01025, -0.00465, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Xform "right_finger_cover_arm_link"
+    {
+        def Xform "visuals" (
+            prepend references = @./geometries.usd@</Geometries/right_finger_cover_arm_link>
+        )
+        {
+            def Scope "Materials" (
+                prepend references = @./materials.usda@</Materials>
+            )
+            {
+            }
+
+            over "mesh_000" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_cover_arm_link/visuals/Materials/cad_006>
+            }
+        }
+
+        def Xform "collisions"
+        {
+            def Cube "collision_0"
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                quatd xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.0129, 0.0094, 0.0105)
+                double3 xformOp:translate = (0.00415, -0.0024, 0.00005)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Xform "right_finger_cover_link"
+    {
+        def Xform "visuals" (
+            prepend references = @./geometries.usd@</Geometries/right_finger_cover_link>
+        )
+        {
+            def Scope "Materials" (
+                prepend references = @./materials.usda@</Materials>
+            )
+            {
+            }
+
+            over "mesh_000" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_cover_link/visuals/Materials/cad_004>
+            }
+
+            over "mesh_001" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/right_finger_cover_link/visuals/Materials/cad_004>
+            }
+        }
+
+        def Xform "collisions"
+        {
+            def Cube "collision_0"
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                quatd xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.0446, 0.0189, 0.0236)
+                double3 xformOp:translate = (0.0162, -0.00025, 0.0003)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Xform "left_inner_proximal_finger_link"
+    {
+        def Xform "visuals" (
+            prepend references = @./geometries.usd@</Geometries/left_inner_proximal_finger_link>
+        )
+        {
+            def Scope "Materials" (
+                prepend references = @./materials.usda@</Materials>
+            )
+            {
+            }
+
+            over "mesh_000" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_inner_proximal_finger_link/visuals/Materials/cad_014>
+            }
+
+            over "mesh_001" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_inner_proximal_finger_link/visuals/Materials/cad_014>
+            }
+
+            over "mesh_002" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_inner_proximal_finger_link/visuals/Materials/cad_015>
+            }
+
+            over "mesh_003" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_inner_proximal_finger_link/visuals/Materials/cad_004>
+            }
+
+            over "mesh_004" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_inner_proximal_finger_link/visuals/Materials/aluminum>
+            }
+        }
+
+        def Xform "collisions"
+        {
+            def Cube "collision_0"
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                quatd xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.0648, 0.0109, 0.02)
+                double3 xformOp:translate = (0.0274, -0.00045, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Xform "left_outer_proximal_finger_link"
+    {
+        def Xform "visuals" (
+            prepend references = @./geometries.usd@</Geometries/left_outer_proximal_finger_link>
+        )
+        {
+            def Scope "Materials" (
+                prepend references = @./materials.usda@</Materials>
+            )
+            {
+            }
+
+            over "mesh_000" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_outer_proximal_finger_link/visuals/Materials/cad_014>
+            }
+
+            over "mesh_001" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_outer_proximal_finger_link/visuals/Materials/cad_014>
+            }
+
+            over "mesh_002" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_outer_proximal_finger_link/visuals/Materials/cad_015>
+            }
+
+            over "mesh_003" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_outer_proximal_finger_link/visuals/Materials/cad_006>
+            }
+
+            over "mesh_004" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_outer_proximal_finger_link/visuals/Materials/aluminum>
+            }
+        }
+
+        def Xform "collisions"
+        {
+            def Cube "collision_0"
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                quatd xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.0709, 0.0276, 0.02)
+                double3 xformOp:translate = (0.02445, 0.001, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Xform "left_finger_tip_link"
+    {
+        def Xform "visuals" (
+            prepend references = @./geometries.usd@</Geometries/left_finger_tip_link>
+        )
+        {
+            def Scope "Materials" (
+                prepend references = @./materials.usda@</Materials>
+            )
+            {
+            }
+
+            over "mesh_000" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_001" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_002" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_003" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_004" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_007>
+            }
+
+            over "mesh_005" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_016>
+            }
+
+            over "mesh_006" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_007" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_008" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_009" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_010" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/aluminum>
+            }
+
+            over "mesh_011" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_017>
+            }
+
+            over "mesh_012" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_013" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_014" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_015" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_018>
+            }
+
+            over "mesh_016" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_017" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/cad_003>
+            }
+
+            over "mesh_018" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_tip_link/visuals/Materials/aluminum>
+            }
+        }
+
+        def Xform "collisions"
+        {
+            def Cylinder "collision_0"
+            {
+                uniform token axis = "Z"
+                double height = 0.0188
+                uniform token purpose = "guide"
+                double radius = 0.0155
+                quatd xformOp:orient = (0.7071067811865474, 0.7071067811865477, 0, 0)
+                double3 xformOp:translate = (0.04, -0.0096, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            }
+
+            def Cube "collision_1"
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                quatd xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.0305, 0.0191, 0.0132)
+                double3 xformOp:translate = (0.01025, -0.00465, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Xform "left_finger_cover_arm_link"
+    {
+        def Xform "visuals" (
+            prepend references = @./geometries.usd@</Geometries/left_finger_cover_arm_link>
+        )
+        {
+            def Scope "Materials" (
+                prepend references = @./materials.usda@</Materials>
+            )
+            {
+            }
+
+            over "mesh_000" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_cover_arm_link/visuals/Materials/cad_006>
+            }
+        }
+
+        def Xform "collisions"
+        {
+            def Cube "collision_0"
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                quatd xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.0129, 0.0094, 0.0105)
+                double3 xformOp:translate = (0.00415, -0.0024, -0.00055)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Xform "left_finger_cover_link"
+    {
+        def Xform "visuals" (
+            prepend references = @./geometries.usd@</Geometries/left_finger_cover_link>
+        )
+        {
+            def Scope "Materials" (
+                prepend references = @./materials.usda@</Materials>
+            )
+            {
+            }
+
+            over "mesh_000" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_cover_link/visuals/Materials/cad_004>
+            }
+
+            over "mesh_001" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/left_finger_cover_link/visuals/Materials/cad_004>
+            }
+        }
+
+        def Xform "collisions"
+        {
+            def Cube "collision_0"
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                quatd xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.0446, 0.0189, 0.0236)
+                double3 xformOp:translate = (0.0162, -0.00025, -0.0003)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Xform "receiver_visuals" (
+        references = @./geometries.usd@</Geometries/receiver_visuals>
+    )
+    {
+        def Scope "Materials" (
+            prepend references = @./materials.usda@</Materials>
+        )
+        {
+        }
+
+        over "mesh_000" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Instances/receiver_visuals/Materials/cad_000>
+        }
+
+        over "mesh_005" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Instances/receiver_visuals/Materials/cad_003>
+        }
+
+        over "mesh_010" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Instances/receiver_visuals/Materials/cad_004>
+        }
+
+        over "mesh_011" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Instances/receiver_visuals/Materials/cad_005>
+        }
+
+        over "mesh_012" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Instances/receiver_visuals/Materials/cad_006>
+        }
+
+        over "mesh_013" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Instances/receiver_visuals/Materials/cad_007>
+        }
+
+        over "mesh_014" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Instances/receiver_visuals/Materials/cad_002>
+        }
+
+        over "mesh_015" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Instances/receiver_visuals/Materials/cad_001>
+        }
+
+        over "mesh_017" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Instances/receiver_visuals/Materials/cad_004>
+        }
+
+        over "mesh_018" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </Instances/receiver_visuals/Materials/cad_004>
+        }
+    }
+
+    def Xform "tool_side_qc_parts" (
+        prepend references = @./geometries.usd@</Geometries/tool_side_qc_parts>
+    )
+    {
+        def "VisualMaterials"
+        {
+            def Material "Material0"
+            {
+                token outputs:surface.connect = </Instances/tool_side_qc_parts/VisualMaterials/Material0/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.06649739, 0.33754227, 0.7012832)
+                    float inputs:metallic = 0
+                    float inputs:roughness = 0.5
+                    token outputs:surface
+                }
+            }
+
+            def Material "Material1"
+            {
+                token outputs:surface.connect = </Instances/tool_side_qc_parts/VisualMaterials/Material1/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.019606648, 0.019606648, 0.019606648)
+                    float inputs:metallic = 0.65
+                    float inputs:roughness = 0.3
+                    token outputs:surface
+                }
+            }
+        }
+
+        over "Visual"
+        {
+            over "mat0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/tool_side_qc_parts/VisualMaterials/Material0>
+            }
+
+            over "mat1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/tool_side_qc_parts/VisualMaterials/Material1>
+            }
+        }
+    }
+}

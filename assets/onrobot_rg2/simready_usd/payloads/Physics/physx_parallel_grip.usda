@@ -20,6 +20,11 @@ over "onrobot_rg2" (
 
     over "Physics"
     {
+        over "fingertip_physics_material" (prepend apiSchemas = ["PhysxMaterialAPI"])
+        {
+            token physxMaterial:frictionCombineMode = "average"
+        }
+
         over "finger_joint" (
             prepend apiSchemas = ["PhysxJointAPI"]
         )
@@ -29,6 +34,7 @@ over "onrobot_rg2" (
         }
 
         over "right_finger_cover_arm_joint" (
+            delete apiSchemas = ["NewtonMimicAPI"]
             prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotZ"]
         )
         {
@@ -43,6 +49,7 @@ over "onrobot_rg2" (
         }
 
         over "right_finger_cover_joint" (
+            delete apiSchemas = ["NewtonMimicAPI"]
             prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotZ"]
         )
         {
@@ -57,6 +64,7 @@ over "onrobot_rg2" (
         }
 
         over "right_finger_base_joint" (
+            delete apiSchemas = ["NewtonMimicAPI"]
             prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotZ"]
         )
         {
@@ -71,6 +79,7 @@ over "onrobot_rg2" (
         }
 
         over "left_outer_proximal_finger_joint" (
+            delete apiSchemas = ["NewtonMimicAPI"]
             prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotZ"]
         )
         {
@@ -85,6 +94,7 @@ over "onrobot_rg2" (
         }
 
         over "left_finger_cover_arm_joint" (
+            delete apiSchemas = ["NewtonMimicAPI"]
             prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotZ"]
         )
         {
@@ -99,6 +109,7 @@ over "onrobot_rg2" (
         }
 
         over "left_finger_cover_joint" (
+            delete apiSchemas = ["NewtonMimicAPI"]
             prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotZ"]
         )
         {
@@ -113,6 +124,7 @@ over "onrobot_rg2" (
         }
 
         over "left_finger_base_joint" (
+            delete apiSchemas = ["NewtonMimicAPI"]
             prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotZ"]
         )
         {
@@ -127,6 +139,7 @@ over "onrobot_rg2" (
         }
 
         over "right_inner_proximal_finger_joint" (
+            delete apiSchemas = ["NewtonMimicAPI"]
             prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotX"]
         )
         {
@@ -141,6 +154,7 @@ over "onrobot_rg2" (
         }
 
         over "left_inner_proximal_finger_joint" (
+            delete apiSchemas = ["NewtonMimicAPI"]
             prepend apiSchemas = ["PhysxJointAPI", "PhysxMimicJointAPI:rotX"]
         )
         {

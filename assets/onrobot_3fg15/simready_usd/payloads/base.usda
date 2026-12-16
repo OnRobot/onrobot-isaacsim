@@ -1,0 +1,975 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "onrobot_3fg15"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @./robot.usda@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "onrobot_3fg15" (
+    prepend apiSchemas = ["GeomModelAPI"]
+    assetInfo = {
+        string name = "onrobot_3fg15"
+    }
+    kind = "component"
+)
+{
+    float3[] extentsHint = [(-0.073114574, -0.071638174, -0.0025828434), (0.0601242, 0.064138174, 0.17030007), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (-0.05599995, -0.046080757, -0.0025828434), (0.057062596, 0.05745379, 0.17030005)]
+
+    def Scope "Materials"
+    {
+    }
+
+    def Scope "Geometry"
+    {
+        def Xform "base_link"
+        {
+            def Xform "base_link"
+            {
+                quatf xformOp:orient = (6.123234e-17, 0.70710677, -0.70710677, -6.7817633e-19)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0.0138)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                def Xform "geo_16" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_16>
+                )
+                {
+                    quatd xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, -0.04699999839)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_17" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_17>
+                )
+                {
+                    quatd xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, -0.04699999839)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_18" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_18>
+                )
+                {
+                    quatd xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, -0.04699999839)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_19" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_19>
+                )
+                {
+                    quatd xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, -0.04699999839)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_20" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_20>
+                )
+                {
+                    quatd xformOp:orient = (0.5, -0.5, 0.5, -0.5)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_21" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_21>
+                )
+                {
+                    quatd xformOp:orient = (0, 0, 0.7071067691, -0.7071067691)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.03879319876, 0, 0.005150000099)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_22" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_22>
+                )
+                {
+                    quatd xformOp:orient = (0.1830127686, -0.1830127686, -0.6830126643, 0.6830126643)
+                    double3 xformOp:scale = (0.9999996424, 1, 0.9999996424)
+                    double3 xformOp:translate = (0, 0, -0.09200000018)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_0" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_0>
+                )
+                {
+                    quatd xformOp:orient = (0.7071067691, 0.7071067691, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0.01379999984)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_1" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_1>
+                )
+                {
+                    quatd xformOp:orient = (0.5828282237, 0.5828282237, -0.4003888965, 0.4003888965)
+                    double3 xformOp:scale = (1.000000238, 1.000000238, 1)
+                    double3 xformOp:translate = (-0.02669999935, 0, 0.005299999844)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_2" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_2>
+                )
+                {
+                    quatd xformOp:orient = (0.4999987483, 0.5000012517, 0.5000012517, 0.4999987483)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0.01850000024, 0.007563400082)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_3" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_3>
+                )
+                {
+                    quatd xformOp:orient = (0, 0.7071067691, 0.7071067691, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0.01370000001)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_4" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_4>
+                )
+                {
+                    quatd xformOp:orient = (0, 0.7071067691, 0.7071067691, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0.01370000001)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_5" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_5>
+                )
+                {
+                    quatd xformOp:orient = (0, 0.7071067691, 0.7071067691, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0.01370000001)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_6" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_6>
+                )
+                {
+                    quatd xformOp:orient = (0, 0.7071067691, 0.7071067691, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0.01370000001)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_7" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_7>
+                )
+                {
+                    quatd xformOp:orient = (0.500346005, 0.500346005, 0.4996537864, 0.4996537864)
+                    double3 xformOp:scale = (0.9999999404, 1, 0.9999999404)
+                    double3 xformOp:translate = (0, 0, 0.0002828429861)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_8" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_8>
+                )
+                {
+                    quatd xformOp:orient = (0, 0.7049548626, 0.7092521787, 0)
+                    double3 xformOp:scale = (1.000000477, 1.000000477, 1)
+                    double3 xformOp:translate = (0.0002613260003, -0.04299920052, 0.007934840396)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_9" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_9>
+                )
+                {
+                    quatd xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.00005887329826, 0, -0.04699999839)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_10" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_10>
+                )
+                {
+                    quatd xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.00005887329826, 0, -0.04699999839)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_11" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_11>
+                )
+                {
+                    quatd xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.00005887329826, 0, -0.04699999839)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_12" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_12>
+                )
+                {
+                    quatd xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.00005887329826, 0, -0.04699999839)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_13" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_13>
+                )
+                {
+                    quatd xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.00005887329826, 0, -0.04699999839)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_14" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_14>
+                )
+                {
+                    quatd xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.00005887329826, 0, -0.04699999839)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "geo_15" (
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/geo_15>
+                )
+                {
+                    quatd xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0.00005887329826, 0, -0.04699999839)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+            }
+
+            def Xform "left_finger_base_link"
+            {
+                quatf xformOp:orient = (-0.0000036495937, 0.993572, 0.11320182, -4.158135e-7)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.025981, -0.015, 0.1143)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                def Xform "finger_base_link"
+                {
+                    quatf xformOp:orient = (6.123234e-17, 0, 0, 1)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0.008)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "geo_0" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_0_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0, 0, 0.7071067691, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_1" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_1_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_2" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_2_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_3" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_3_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_4" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_4_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_5" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_5_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_6" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_6_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, -0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0.0003999999899, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_7" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_7_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, -0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0.0003999999899, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Xform "left_fingertip_link"
+                {
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "tn__13_silicone_fingertip_link_ZW5" (
+                        displayName = "Ø13_silicone_fingertip_link"
+                        uiHints = {
+                            string displayName = "Ø13_silicone_fingertip_link"
+                        }
+                    )
+                    {
+                        quatf xformOp:orient = (1, 0, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Xform "geo_0" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_0_2>
+                        )
+                        {
+                            quatd xformOp:orient = (0.7071067691, 0.7071067691, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (-0.01150000002, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "geo_2" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_2_2>
+                        )
+                        {
+                            quatd xformOp:orient = (0, 0, 0.7071067691, -0.7071067691)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0.004499999806, 0, 0.004999999888)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "geo_2_1" (
+                            displayName = "geo_2"
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_2_2>
+                            uiHints = {
+                                string displayName = "geo_2"
+                            }
+                        )
+                        {
+                            quatd xformOp:orient = (0.4219677448, -0.4219677448, 0.5674003959, -0.5674003959)
+                            double3 xformOp:scale = (1.000000358, 1, 1.000000358)
+                            double3 xformOp:translate = (-0.004499999806, 0, 0.004999999888)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "geo_2_2" (
+                            displayName = "geo_2"
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_2_2>
+                            uiHints = {
+                                string displayName = "geo_2"
+                            }
+                        )
+                        {
+                            quatd xformOp:orient = (0.6998488307, 0.6998488307, 0.1010525897, 0.1010525897)
+                            double3 xformOp:scale = (0.9999994636, 1, 0.9999994636)
+                            double3 xformOp:translate = (0.04450000077, 0, -0.03150000051)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "geo_1" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_1_2>
+                        )
+                        {
+                            quatd xformOp:orient = (0.8464761972, 0, 0, -0.5324265957)
+                            double3 xformOp:scale = (1.000000238, 1.000000238, 1)
+                            double3 xformOp:translate = (0.04450000077, 0, -0.0540000014)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    def Xform "tn__13_silicone_fingertip_link_1_Xk5" (
+                        displayName = "Ø13_silicone_fingertip_link"
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/tn__13_silicone_fingertip_link_1_Xk5>
+                        uiHints = {
+                            string displayName = "Ø13_silicone_fingertip_link"
+                        }
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Xform "finger_base_link_1" (
+                    displayName = "finger_base_link"
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/finger_base_link_1>
+                    uiHints = {
+                        string displayName = "finger_base_link"
+                    }
+                )
+                {
+                    quatd xformOp:orient = (1, 0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+            }
+
+            def Xform "right_finger_base_link"
+            {
+                quatf xformOp:orient = (-0.0000014646668, 0.3987435, 0.91706246, -0.0000033685585)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.025981, -0.015, 0.1143)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                def Xform "finger_base_link"
+                {
+                    quatf xformOp:orient = (6.123234e-17, 0, 0, 1)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0.008)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "geo_0" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_0_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0, 0, 0.7071067691, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_1" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_1_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_2" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_2_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_3" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_3_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_4" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_4_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_5" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_5_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_6" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_6_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, -0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0.0003999999899, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_7" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_7_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, -0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0.0003999999899, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Xform "right_fingertip_link"
+                {
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "tn__13_silicone_fingertip_link_ZW5" (
+                        displayName = "Ø13_silicone_fingertip_link"
+                        uiHints = {
+                            string displayName = "Ø13_silicone_fingertip_link"
+                        }
+                    )
+                    {
+                        quatf xformOp:orient = (1, 0, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Xform "geo_0" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_0_2>
+                        )
+                        {
+                            quatd xformOp:orient = (0.7071067691, 0.7071067691, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (-0.01150000002, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "geo_2" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_2_2>
+                        )
+                        {
+                            quatd xformOp:orient = (0, 0, 0.7071067691, -0.7071067691)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0.004499999806, 0, 0.004999999888)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "geo_2_1" (
+                            displayName = "geo_2"
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_2_2>
+                            uiHints = {
+                                string displayName = "geo_2"
+                            }
+                        )
+                        {
+                            quatd xformOp:orient = (0.4219677448, -0.4219677448, 0.5674003959, -0.5674003959)
+                            double3 xformOp:scale = (1.000000358, 1, 1.000000358)
+                            double3 xformOp:translate = (-0.004499999806, 0, 0.004999999888)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "geo_2_2" (
+                            displayName = "geo_2"
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_2_2>
+                            uiHints = {
+                                string displayName = "geo_2"
+                            }
+                        )
+                        {
+                            quatd xformOp:orient = (0.6998488307, 0.6998488307, 0.1010525897, 0.1010525897)
+                            double3 xformOp:scale = (0.9999994636, 1, 0.9999994636)
+                            double3 xformOp:translate = (0.04450000077, 0, -0.03150000051)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "geo_1" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_1_2>
+                        )
+                        {
+                            quatd xformOp:orient = (0.8464761972, 0, 0, -0.5324265957)
+                            double3 xformOp:scale = (1.000000238, 1.000000238, 1)
+                            double3 xformOp:translate = (0.04450000077, 0, -0.0540000014)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    def Xform "tn__13_silicone_fingertip_link_1_Xk5" (
+                        displayName = "Ø13_silicone_fingertip_link"
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/tn__13_silicone_fingertip_link_1_Xk5>
+                        uiHints = {
+                            string displayName = "Ø13_silicone_fingertip_link"
+                        }
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Xform "finger_base_link_1" (
+                    displayName = "finger_base_link"
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/finger_base_link_1>
+                    uiHints = {
+                        string displayName = "finger_base_link"
+                    }
+                )
+                {
+                    quatd xformOp:orient = (1, 0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+            }
+
+            def Xform "middle_finger_base_link"
+            {
+                quatf xformOp:orient = (0.0000021849096, -0.5948237, 0.8038562, -0.0000029527287)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0.03, 0.1143)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                def Xform "finger_base_link"
+                {
+                    quatf xformOp:orient = (6.123234e-17, 0, 0, 1)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0.008)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "geo_0" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_0_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0, 0, 0.7071067691, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_1" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_1_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_2" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_2_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_3" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_3_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_4" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_4_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_5" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_5_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, 0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_6" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_6_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, -0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0.0003999999899, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "geo_7" (
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/geo_7_1>
+                    )
+                    {
+                        quatd xformOp:orient = (0.7071067691, 0, 0, -0.7071067691)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0.0003999999899, -0.008700000122)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Xform "middle_fingertip_link"
+                {
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "tn__13_silicone_fingertip_link_ZW5" (
+                        displayName = "Ø13_silicone_fingertip_link"
+                        uiHints = {
+                            string displayName = "Ø13_silicone_fingertip_link"
+                        }
+                    )
+                    {
+                        quatf xformOp:orient = (1, 0, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Xform "geo_0" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_0_2>
+                        )
+                        {
+                            quatd xformOp:orient = (0.7071067691, 0.7071067691, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (-0.01150000002, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "geo_2" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_2_2>
+                        )
+                        {
+                            quatd xformOp:orient = (0, 0, 0.7071067691, -0.7071067691)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0.004499999806, 0, 0.004999999888)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "geo_2_1" (
+                            displayName = "geo_2"
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_2_2>
+                            uiHints = {
+                                string displayName = "geo_2"
+                            }
+                        )
+                        {
+                            quatd xformOp:orient = (0.4219677448, -0.4219677448, 0.5674003959, -0.5674003959)
+                            double3 xformOp:scale = (1.000000358, 1, 1.000000358)
+                            double3 xformOp:translate = (-0.004499999806, 0, 0.004999999888)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "geo_2_2" (
+                            displayName = "geo_2"
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_2_2>
+                            uiHints = {
+                                string displayName = "geo_2"
+                            }
+                        )
+                        {
+                            quatd xformOp:orient = (0.6998488307, 0.6998488307, 0.1010525897, 0.1010525897)
+                            double3 xformOp:scale = (0.9999994636, 1, 0.9999994636)
+                            double3 xformOp:translate = (0.04450000077, 0, -0.03150000051)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "geo_1" (
+                            instanceable = true
+                            prepend references = @./instances.usda@</Instances/geo_1_2>
+                        )
+                        {
+                            quatd xformOp:orient = (0.8464761972, 0, 0, -0.5324265957)
+                            double3 xformOp:scale = (1.000000238, 1.000000238, 1)
+                            double3 xformOp:translate = (0.04450000077, 0, -0.0540000014)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    def Xform "tn__13_silicone_fingertip_link_1_Xk5" (
+                        displayName = "Ø13_silicone_fingertip_link"
+                        instanceable = true
+                        prepend references = @./instances.usda@</Instances/tn__13_silicone_fingertip_link_1_Xk5>
+                        uiHints = {
+                            string displayName = "Ø13_silicone_fingertip_link"
+                        }
+                    )
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+
+                def Xform "finger_base_link_1" (
+                    displayName = "finger_base_link"
+                    instanceable = true
+                    prepend references = @./instances.usda@</Instances/finger_base_link_1>
+                    uiHints = {
+                        string displayName = "finger_base_link"
+                    }
+                )
+                {
+                    quatd xformOp:orient = (1, 0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+            }
+
+            def Xform "base_link_1" (
+                displayName = "base_link"
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/base_link_1>
+                uiHints = {
+                    string displayName = "base_link"
+                }
+            )
+            {
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Scope "Physics"
+    {
+    }
+
+    def Scope "VisualMaterials"
+    {
+    }
+}
+

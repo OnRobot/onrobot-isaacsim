@@ -3,6 +3,7 @@
     customLayerData = {
         string creator = "URDF USD Converter v0.1.3"
     }
+    subLayers = [@./display_colors.usd@]
     kilogramsPerUnit = 1
     metersPerUnit = 1
     upAxis = "Z"
@@ -52,6 +53,7 @@ def Scope "Instances"
                 prepend references = @./materials.usda@</Materials/Mtl2>
             )
             {
+                color3f inputs:diffuseColor = (0.02, 0.02, 0.02)
             }
         }
     }
@@ -700,19 +702,6 @@ def Scope "Instances"
         }
     }
 
-    def Xform "base_link_1" (
-        prepend references = @./geometries.usd@</Geometries/base_link_1>
-    )
-    {
-        over "base_link_1" (
-            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
-        )
-        {
-            token physics:approximation = "convexDecomposition"
-            token purpose = "guide"
-        }
-    }
-
     def Xform "geo_0_1" (
         prepend references = @./geometries.usd@</Geometries/geo_0_1>
     )
@@ -827,7 +816,7 @@ def Scope "Instances"
             apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
         )
         {
-            token physics:approximation = "convexDecomposition"
+            token physics:approximation = "convexHull"
             token purpose = "guide"
         }
     }
@@ -851,6 +840,59 @@ def Scope "Instances"
                 references = @./materials.usda@</Materials/OnRobotAluminumHousing>
             )
             {
+            }
+        }
+    }
+
+    def Xform "tool_side_qc_parts" (
+        prepend references = @./geometries.usd@</Geometries/tool_side_qc_parts>
+    )
+    {
+        def "VisualMaterials"
+        {
+            def Material "Material0"
+            {
+                token outputs:surface.connect = </Instances/tool_side_qc_parts/VisualMaterials/Material0/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.06649739, 0.33754227, 0.7012832)
+                    float inputs:metallic = 0
+                    float inputs:roughness = 0.5
+                    token outputs:surface
+                }
+            }
+
+            def Material "Material1"
+            {
+                token outputs:surface.connect = </Instances/tool_side_qc_parts/VisualMaterials/Material1/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.019606648, 0.019606648, 0.019606648)
+                    float inputs:metallic = 0.65
+                    float inputs:roughness = 0.3
+                    token outputs:surface
+                }
+            }
+        }
+
+        over "Visual"
+        {
+            over "mat0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/tool_side_qc_parts/VisualMaterials/Material0>
+            }
+
+            over "mat1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </Instances/tool_side_qc_parts/VisualMaterials/Material1>
             }
         }
     }

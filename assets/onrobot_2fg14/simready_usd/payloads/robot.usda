@@ -35,6 +35,37 @@ over "onrobot_2fg14" (
             prepend apiSchemas = ["IsaacLinkAPI"]
         )
         {
+            def Xform "grasp_site" (
+                prepend apiSchemas = ["IsaacSiteAPI"]
+            )
+            {
+                custom token simready:attactment:socketType = "Gripper"
+                string isaac:Description = "Reference center between the stock contact pads in the authored pose."
+                custom float gripper_maxOpening = 0.105
+                double3 xformOp:translate = (0, 0, 0.14645)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+
+                def BasisCurves "gripper_forward_axis"
+                {
+                    int[] curveVertexCounts = [2]
+                    float3[] extent = [(-0.000199999995, -0.000199999995, -0.0101999994), (0.000199999995, 0.000199999995, 0.000199999995)]
+                    point3f[] points = [(0, 0, -0.01), (0, 0, 0)]
+                    uniform token purpose = "guide"
+                    uniform token type = "linear"
+                    float[] widths = [0.0004] (interpolation = "constant")
+                }
+
+                def BasisCurves "gripper_grip_line"
+                {
+                    int[] curveVertexCounts = [2]
+                    float3[] extent = [(-0.000199999995, -0.0227000006, -0.000199999995), (0.000199999995, 0.0227000006, 0.000199999995)]
+                    point3f[] points = [(0, -0.0225, 0), (0, 0.0225, 0)]
+                    uniform token purpose = "guide"
+                    uniform token type = "linear"
+                    float[] widths = [0.0004] (interpolation = "constant")
+                }
+            }
+
         }
 
         over "right_fingertip_link" (

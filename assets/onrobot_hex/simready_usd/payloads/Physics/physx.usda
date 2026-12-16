@@ -1,0 +1,92 @@
+#usda 1.0
+
+over "onrobot_hex" (
+    prepend variantSets = "Sensor"
+)
+{
+    over "Geometry"
+    {
+        over "hex_body" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+        )
+        {
+            over "Parts"
+            {
+                over "housing"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "backplate_a"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+            }
+        }
+    }
+    variantSet "Sensor" = {
+        "E" {
+            over "Geometry"
+            {
+                over "hex_body" (
+                    prepend apiSchemas = ["PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (-0.00018357427, -0.0049639842, 0.019857874)
+                    float3 physics:diagonalInertia = (0.00015926028, 0.00022430402, 0.00027794932)
+                    float physics:mass = 0.347
+                    quatf physics:principalAxes = (-0.04162537, 0.6920244, 0.72055966, 0.012779198)
+                }
+            }
+
+        }
+        "H" {
+            over "Geometry"
+            {
+                over "hex_body" (
+                    prepend apiSchemas = ["PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (-0.00018357427, -0.0049639842, 0.019857874)
+                    float3 physics:diagonalInertia = (0.00016063717, 0.00022624325, 0.00028035237)
+                    float physics:mass = 0.35
+                    quatf physics:principalAxes = (-0.04162537, 0.6920244, 0.72055966, 0.012779198)
+                }
+            }
+
+        }
+    }
+}
+

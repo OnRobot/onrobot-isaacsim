@@ -39,6 +39,38 @@ def Xform "onrobot_2fg7" (
                 double3 xformOp:translate = (0, 0, 0.01394)
                 uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
             }
+
+            def Xform "robot_side_qc" (
+                references = @./instances.usda@</Instances/robot_side_qc>
+            )
+            {
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0.01394)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Xform "tool_side_qc_housing" (
+                prepend references = @./instances.usda@</Instances/tool_side_qc_housing>
+            )
+            {
+                double3 xformOp:translate = (0, 0, 0.0001)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Xform "tool_side_qc_mount"
+            {
+                double3 xformOp:translate = (0, 0, 0.0137)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Xform "BaseCollisions" (
+                references = @./geometries.usd@</Geometries/retained_base_collisions>
+            )
+            {
+                double3 xformOp:translate = (0, 0, 0.0001)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
         }
 
         def Xform "right_finger_base_link"
@@ -74,6 +106,12 @@ def Xform "onrobot_2fg7" (
                 double3 xformOp:scale = (1, 1, 1)
                 double3 xformOp:translate = (0, 0, 0)
                 uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Xform "Collisions" (
+                references = @./instances.usda@</Instances/right_fingertip_collisions>
+            )
+            {
             }
         }
 
@@ -111,6 +149,12 @@ def Xform "onrobot_2fg7" (
                 double3 xformOp:translate = (0, 0, 0)
                 uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
             }
+
+            def Xform "Collisions" (
+                references = @./instances.usda@</Instances/left_fingertip_collisions>
+            )
+            {
+            }
         }
     }
 
@@ -122,3 +166,4 @@ def Xform "onrobot_2fg7" (
     {
     }
 }
+

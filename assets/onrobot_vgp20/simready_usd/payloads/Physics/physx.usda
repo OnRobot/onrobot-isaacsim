@@ -1,0 +1,689 @@
+#usda 1.0
+
+over "onrobot_vgp20" (
+    prepend variantSets = "Changer"
+)
+{
+    over "Geometry"
+    {
+        over "vgp20_body" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+        )
+        {
+            over "Parts"
+            {
+                over "body"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "quick_changer"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "quick_changer_robot"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_a1_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_a1"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_a2_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_a2"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_a3_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_a3"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_a4_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_a4"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_b1_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_b1"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_b2_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_b2"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_b3_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_b3"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_b4_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_b4"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_c1_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_c1"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_c2_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_c2"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_c3_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_c3"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_c4_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_c4"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_d1_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_d1"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_d2_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_d2"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_d3_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_d3"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+
+                over "cup_d4_fitting"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexHull"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                        }
+                    }
+                }
+
+                over "cup_d4"
+                {
+                    over "Collision"
+                    {
+                        over "mesh_0" (
+                            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysxConvexDecompositionCollisionAPI"]
+                        )
+                        {
+                            uniform token physics:approximation = "convexDecomposition"
+                            float physxCollision:contactOffset = 0.0002
+                            float physxCollision:restOffset = 0
+                            float physxConvexDecompositionCollision:errorPercentage = 0.1
+                            int physxConvexDecompositionCollision:hullVertexLimit = 64
+                            int physxConvexDecompositionCollision:maxConvexHulls = 64
+                            float physxConvexDecompositionCollision:minThickness = 0.0001
+                            bool physxConvexDecompositionCollision:shrinkWrap = 1
+                            int physxConvexDecompositionCollision:voxelResolution = 1000000
+                        }
+                    }
+                }
+            }
+        }
+    }
+    variantSet "Changer" = {
+        "complete" {
+            over "Geometry"
+            {
+                over "vgp20_body" (
+                    prepend apiSchemas = ["PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (0.00013176735, -0.032427292, 0.052775025)
+                    float3 physics:diagonalInertia = (0.010751036, 0.019369649, 0.024499452)
+                    float physics:mass = 2.55
+                    quatf physics:principalAxes = (0.7073856, -0.008145216, 0.010198618, 0.7067073)
+                }
+            }
+
+        }
+        "tool_only" {
+            over "Geometry"
+            {
+                over "vgp20_body" (
+                    prepend apiSchemas = ["PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (0.00014655282, -0.03399817, 0.056467082)
+                    float3 physics:diagonalInertia = (0.011043246, 0.020112965, 0.026070056)
+                    float physics:mass = 2.55
+                    quatf physics:principalAxes = (0.7076038, -0.0030393887, 0.005120362, 0.70658433)
+                }
+            }
+
+        }
+    }
+}
+

@@ -1,0 +1,1688 @@
+#usda 1.0
+(
+    defaultPrim = "onrobot_rg2_ft"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @../../payloads/Physics/physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "onrobot_rg2_ft"
+{
+    over "Geometry"
+    {
+        over "base_link" (
+            prepend apiSchemas = ["NewtonArticulationRootAPI"]
+        )
+        {
+            bool newton:selfCollisionEnabled = 1
+
+            over "QuickChangerCollider" (
+                prepend apiSchemas = ["NewtonCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                float newton:contactGap = 0.0005
+            }
+
+            class "NewtonQuickChangerCollider" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI", "PhysicsMeshCollisionAPI", "NewtonCollisionAPI", "NewtonMeshCollisionAPI"]
+            )
+            {
+                rel material:binding:physics = </onrobot_rg2_ft/Physics/BodyMaterial>
+                float newton:contactGap = 0.0005
+                uniform token physics:approximation = "convexHull"
+                bool physics:collisionEnabled = 1
+            }
+
+            over "BaseCollisions"
+            {
+                over "component_001_00_00" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_01" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_02" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_03" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_04" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_05" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_06" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_07" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_08" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_09" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_10" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_11" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_12" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_13" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_14" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_15" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_16" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_17" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_18" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_19" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_20" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_21" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_22" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_23" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_24" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_25" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_26" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_27" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_28" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_29" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_30" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_31" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_32" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_001_00_33" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_002_00_00" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_002_00_01" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_003_00_00" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_003_00_01" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_006_00_00" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_006_01_00" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_006_01_01" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_009_00_00" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_009_01_00" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_009_02_00" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_010_00_00" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_010_00_01" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_011_00_00" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "component_011_00_01" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_000" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_001" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_002" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_003" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_004" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_005" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_006" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_007" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_008" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_009" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_010" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_011" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_012" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_013" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_014" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_015" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_016" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_017" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_018" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_019" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_020" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_021" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_022" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_023" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_024" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_025" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_026" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_027" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_028" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_029" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_030" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_031" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_032" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_033" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_034" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_035" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_036" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_037" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_038" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_039" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_040" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_041" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_042" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_043" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_044" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_045" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_046" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_047" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_048" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_049" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_050" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_051" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_052" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_053" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_054" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_055" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_056" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_057" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_058" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_059" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_060" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_061" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_062" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_063" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_064" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_065" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_066" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_067" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_068" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_069" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_070" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_071" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_072" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_073" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_074" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_075" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_076" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_077" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_078" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_079" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_080" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_081" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_082" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_083" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_084" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_085" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_086" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_087" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_088" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_089" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_090" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_091" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_092" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_093" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_094" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_095" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_096" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_097" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_098" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_099" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_100" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_101" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_102" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_103" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_104" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_105" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_106" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_107" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_108" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_109" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_110" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_111" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_112" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_113" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_114" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_115" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_116" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_117" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_118" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_119" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_120" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_121" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_122" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_123" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_124" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_125" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_126" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_127" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_128" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_129" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_130" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_131" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_132" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_133" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_134" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_135" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_136" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_137" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_138" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_139" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_140" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_141" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_142" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_143" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_144" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_145" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_146" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_147" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_148" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "housing_149" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "screw_101014_0" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "screw_101014_1" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "screw_102791_0" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "screw_102791_1" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "screw_102792_0" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "screw_102792_1" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "screw_102793_0" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+
+                over "screw_102793_1" (
+                    inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                )
+                {
+                }
+            }
+
+            over "robot_side_qc"
+            {
+                over "Collisions"
+                {
+                    over "component_000_00_00" (
+                        inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                    )
+                    {
+                    }
+
+                    over "component_000_00_01" (
+                        inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                    )
+                    {
+                    }
+
+                    over "component_004_00_00" (
+                        inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                    )
+                    {
+                    }
+
+                    over "component_004_00_01" (
+                        inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                    )
+                    {
+                    }
+
+                    over "component_005_00_00" (
+                        inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                    )
+                    {
+                    }
+
+                    over "component_005_00_01" (
+                        inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                    )
+                    {
+                    }
+
+                    over "component_005_00_02" (
+                        inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                    )
+                    {
+                    }
+
+                    over "component_005_00_03" (
+                        inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                    )
+                    {
+                    }
+
+                    over "component_005_00_04" (
+                        inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                    )
+                    {
+                    }
+
+                    over "component_007_00_00" (
+                        inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                    )
+                    {
+                    }
+
+                    over "component_008_00_00" (
+                        inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                    )
+                    {
+                    }
+
+                    over "component_012_00_00" (
+                        inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                    )
+                    {
+                    }
+
+                    over "component_012_00_01" (
+                        inherits = </onrobot_rg2_ft/Geometry/base_link/NewtonQuickChangerCollider>
+                    )
+                    {
+                    }
+                }
+            }
+        }
+
+        over "body_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "right_inner_proximal_finger_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "right_outer_proximal_finger_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "right_finger_tip_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                }
+
+                over "collision_1" (
+                    prepend apiSchemas = ["NewtonCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "right_finger_cover_arm_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "right_finger_cover_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "left_inner_proximal_finger_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "left_outer_proximal_finger_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "left_finger_tip_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                }
+
+                over "collision_1" (
+                    prepend apiSchemas = ["NewtonCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "left_finger_cover_arm_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+
+        over "left_finger_cover_link"
+        {
+            over "collisions"
+            {
+                over "collision_0" (
+                    prepend apiSchemas = ["NewtonCollisionAPI"]
+                )
+                {
+                    float newton:contactGap = 0.0005
+                }
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        over "right_finger_cover_arm_joint" (
+            prepend apiSchemas = ["NewtonMimicAPI", "NewtonJointAPI"]
+        )
+        {
+            float newton:angular:position = -72.50686
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = -72.50686
+            float newton:mimicCoef1 = 1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = -72.50686
+            float physics:upperLimit = -4.433741
+        }
+
+        over "right_finger_cover_joint" (
+            prepend apiSchemas = ["NewtonMimicAPI", "NewtonJointAPI"]
+        )
+        {
+            float newton:angular:position = 72.50686
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = 72.50686
+            float newton:mimicCoef1 = -1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = 4.433741
+            float physics:upperLimit = 72.50686
+        }
+
+        over "left_outer_proximal_finger_joint" (
+            prepend apiSchemas = ["NewtonMimicAPI", "NewtonJointAPI"]
+        )
+        {
+            float newton:angular:position = 0
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = -1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = -68.07311
+            float physics:upperLimit = 0
+        }
+
+        over "left_finger_cover_arm_joint" (
+            prepend apiSchemas = ["NewtonMimicAPI", "NewtonJointAPI"]
+        )
+        {
+            float newton:angular:position = -72.810524
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = -72.810524
+            float newton:mimicCoef1 = 1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = -72.810524
+            float physics:upperLimit = -4.7374086
+        }
+
+        over "left_finger_cover_joint" (
+            prepend apiSchemas = ["NewtonMimicAPI", "NewtonJointAPI"]
+        )
+        {
+            float newton:angular:position = 72.810524
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = 72.810524
+            float newton:mimicCoef1 = -1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = 4.7374086
+            float physics:upperLimit = 72.810524
+        }
+
+        over "right_inner_proximal_finger_joint" (
+            prepend apiSchemas = ["NewtonJointAPI", "NewtonMimicAPI"]
+        )
+        {
+            float newton:angular:position = 0
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = 1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 68.07311
+        }
+
+        over "right_outer_proximal_finger_joint" (
+            prepend apiSchemas = ["NewtonJointAPI"]
+        )
+        {
+            # The bare Newton drive has no hard speed clamp. Size passive drag
+            # for 10 N m at about 1 rad/s and damp the first step with armature.
+            float drive:angular:physics:stiffness = 1.7453293
+            float newton:angular:position = 0
+            float newton:armature = 0.04
+            float newton:damping = 0.17627825
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 68.07311
+        }
+
+        over "right_finger_tip_joint" (
+            prepend apiSchemas = ["NewtonJointAPI", "NewtonMimicAPI"]
+        )
+        {
+            float newton:angular:position = 0
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = -1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = -68.07311
+            float physics:upperLimit = 0
+        }
+
+        over "left_inner_proximal_finger_joint" (
+            prepend apiSchemas = ["NewtonJointAPI", "NewtonMimicAPI"]
+        )
+        {
+            float newton:angular:position = 0
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = -1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = -68.07311
+            float physics:upperLimit = 0
+        }
+
+        over "left_finger_tip_joint" (
+            prepend apiSchemas = ["NewtonJointAPI", "NewtonMimicAPI"]
+        )
+        {
+            float newton:angular:position = 0
+            float newton:armature = 0.0001
+            float newton:damping = 0.00034906584
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = -1
+            rel newton:mimicJoint = </onrobot_rg2_ft/Physics/right_outer_proximal_finger_joint>
+            float newton:velocityLimit = 57.29578
+            float physics:lowerLimit = -68.07311
+            float physics:upperLimit = 0
+        }
+
+        over "right_inner_finger_tip_joint"
+        {
+            uniform token physics:axis = "Z"
+            uniform bool physics:excludeFromArticulation = 1
+            bool physics:jointEnabled = 0
+        }
+
+        over "left_inner_finger_tip_joint"
+        {
+            uniform token physics:axis = "Z"
+            uniform bool physics:excludeFromArticulation = 1
+            bool physics:jointEnabled = 0
+        }
+    }
+}
+

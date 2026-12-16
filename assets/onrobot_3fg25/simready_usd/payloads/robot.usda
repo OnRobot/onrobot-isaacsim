@@ -1,0 +1,155 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "onrobot_3fg25"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+over "onrobot_3fg25" (
+    prepend apiSchemas = ["IsaacRobotAPI"]
+)
+{
+    prepend rel isaac:physics:robotJoints = [
+        </onrobot_3fg25/Physics/root_joint>,
+        </onrobot_3fg25/Physics/finger_angle>,
+        </onrobot_3fg25/Physics/right_finger_base_joint>,
+        </onrobot_3fg25/Physics/middle_finger_base_joint>,
+        </onrobot_3fg25/Physics/left_fingertip_joint>,
+        </onrobot_3fg25/Physics/right_fingertip_joint>,
+        </onrobot_3fg25/Physics/middle_fingertip_joint>,
+    ]
+    prepend rel isaac:physics:robotLinks = [
+        </onrobot_3fg25/Geometry/base_link>,
+        </onrobot_3fg25/Geometry/base_link/left_finger_base_link>,
+        </onrobot_3fg25/Geometry/base_link/left_finger_base_link/left_fingertip_link>,
+        </onrobot_3fg25/Geometry/base_link/right_finger_base_link>,
+        </onrobot_3fg25/Geometry/base_link/right_finger_base_link/right_fingertip_link>,
+        </onrobot_3fg25/Geometry/base_link/middle_finger_base_link>,
+        </onrobot_3fg25/Geometry/base_link/middle_finger_base_link/middle_fingertip_link>,
+    ]
+    token isaac:robotType = "End Effector"
+
+    over "Geometry"
+    {
+        over "base_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+            def Xform "grasp_site" (
+                prepend apiSchemas = ["IsaacSiteAPI"]
+            )
+            {
+                custom token simready:attactment:socketType = "Gripper"
+                string isaac:Description = "Reference center for a transverse centric grasp."
+                custom float gripper_maxOpening = 0.1305599
+                double3 xformOp:translate = (0, 0, 0.1573)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+
+                def BasisCurves "gripper_forward_axis"
+                {
+                    int[] curveVertexCounts = [2]
+                    float3[] extent = [(-0.000199999995, -0.000199999995, -0.0101999994), (0.000199999995, 0.000199999995, 0.000199999995)]
+                    point3f[] points = [(0, 0, -0.01), (0, 0, 0)]
+                    uniform token purpose = "guide"
+                    uniform token type = "linear"
+                    float[] widths = [0.0004] (interpolation = "constant")
+                }
+
+                def BasisCurves "gripper_grip_line"
+                {
+                    int[] curveVertexCounts = [2]
+                    float3[] extent = [(-0.000199999995, -0.00670000026, -0.000199999995), (0.000199999995, 0.00670000026, 0.000199999995)]
+                    point3f[] points = [(0, -0.0065, 0), (0, 0.0065, 0)]
+                    uniform token purpose = "guide"
+                    uniform token type = "linear"
+                    float[] widths = [0.0004] (interpolation = "constant")
+                }
+            }
+
+            over "left_finger_base_link" (
+                prepend apiSchemas = ["IsaacLinkAPI"]
+            )
+            {
+                over "left_fingertip_link" (
+                    prepend apiSchemas = ["IsaacLinkAPI"]
+                )
+                {
+                }
+            }
+
+            over "right_finger_base_link" (
+                prepend apiSchemas = ["IsaacLinkAPI"]
+            )
+            {
+                over "right_fingertip_link" (
+                    prepend apiSchemas = ["IsaacLinkAPI"]
+                )
+                {
+                }
+            }
+
+            over "middle_finger_base_link" (
+                prepend apiSchemas = ["IsaacLinkAPI"]
+            )
+            {
+                over "middle_fingertip_link" (
+                    prepend apiSchemas = ["IsaacLinkAPI"]
+                )
+                {
+                }
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        over "root_joint" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "finger_angle" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "left_fingertip_joint" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "right_finger_base_joint" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "right_fingertip_joint" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "middle_finger_base_joint" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "middle_fingertip_joint" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+    }
+}
+

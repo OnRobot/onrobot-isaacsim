@@ -1,0 +1,970 @@
+#usda 1.0
+
+over "onrobot_vgc10" (
+    prepend variantSets = "CupLayout"
+)
+{
+    variantSet "CupLayout" = {
+        "four_30_body" {
+            over "Geometry"
+            {
+                over "vgc10_body" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (0.00013267333, -0.0010404381, 0.04481902)
+                    float3 physics:diagonalInertia = (0.0010441961, 0.0011103044, 0.0011167212)
+                    float physics:mass = 0.8031427
+                    quatf physics:principalAxes = (0.1783151, 0.7011887, -0.42399716, -0.544761)
+
+                    over "Parts"
+                    {
+                        over "body"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "quick_changer"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "quick_changer_robot"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "insert_a_left"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "insert_a_right"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "insert_b_left"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "insert_b_right"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_1_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_1"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_2_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_2"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_3_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_3"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_4_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_4"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            def "Physics"
+            {
+                def Material "Contact" (
+                    prepend apiSchemas = ["PhysicsMaterialAPI"]
+                )
+                {
+                    float physics:dynamicFriction = 0.4
+                    float physics:restitution = 0
+                    float physics:staticFriction = 0.5
+                }
+            }
+
+        }
+        "seven_15_adapter" {
+            over "Geometry"
+            {
+                over "vgc10_body" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (0.00011581093, -0.00092887017, 0.050857462)
+                    float3 physics:diagonalInertia = (0.0012164367, 0.0013972683, 0.0014231683)
+                    float physics:mass = 0.91276497
+                    quatf physics:principalAxes = (0.07075949, 0.69536084, 0.078221455, 0.7108782)
+
+                    over "Parts"
+                    {
+                        over "body"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "quick_changer"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "quick_changer_robot"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "adapter"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_1_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_1"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_2_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_2"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_3_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_3"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_4_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_4"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_5_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_5"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_6_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_6"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_7_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_7"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            def "Physics"
+            {
+                def Material "Contact" (
+                    prepend apiSchemas = ["PhysicsMaterialAPI"]
+                )
+                {
+                    float physics:dynamicFriction = 0.4
+                    float physics:restitution = 0
+                    float physics:staticFriction = 0.5
+                }
+            }
+
+        }
+        "single_40_extension" {
+            over "Geometry"
+            {
+                over "vgc10_body" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (0.00012450326, -0.000876808, 0.053845014)
+                    float3 physics:diagonalInertia = (0.0012427998, 0.0016150646, 0.0016738425)
+                    float physics:mass = 0.9539906
+                    quatf physics:principalAxes = (0.03365856, 0.7025526, 0.042819776, 0.7095445)
+
+                    over "Parts"
+                    {
+                        over "body"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "quick_changer"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "quick_changer_robot"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "adapter"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "plug_a_end"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "plug_a_left"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "plug_a_right"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "plug_b_end"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "plug_b_left"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "plug_b_right"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_1_extension"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_1_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_1"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            def "Physics"
+            {
+                def Material "Contact" (
+                    prepend apiSchemas = ["PhysicsMaterialAPI"]
+                )
+                {
+                    float physics:dynamicFriction = 0.4
+                    float physics:restitution = 0
+                    float physics:staticFriction = 0.5
+                }
+            }
+
+        }
+        "three_40_adapter" {
+            over "Geometry"
+            {
+                over "vgc10_body" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (0.00011150688, -0.0009294494, 0.052927062)
+                    float3 physics:diagonalInertia = (0.0012590159, 0.0015276269, 0.0015489205)
+                    float physics:mass = 0.948
+                    quatf physics:principalAxes = (0.038892724, 0.6999909, 0.057502326, 0.71076965)
+
+                    over "Parts"
+                    {
+                        over "body"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "quick_changer"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "quick_changer_robot"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "adapter"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "plug_a_center"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "plug_a_left"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "plug_a_right"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "plug_b_end"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_1_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_1"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_2_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_2"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_3_fitting"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+
+                        over "cup_3"
+                        {
+                            over "Collision"
+                            {
+                                over "mesh_0" (
+                                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding:physics = </onrobot_vgc10/Physics/Contact>
+                                    uniform token physics:approximation = "convexHull"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            def "Physics"
+            {
+                def Material "Contact" (
+                    prepend apiSchemas = ["PhysicsMaterialAPI"]
+                )
+                {
+                    float physics:dynamicFriction = 0.4
+                    float physics:restitution = 0
+                    float physics:staticFriction = 0.5
+                }
+            }
+
+        }
+    }
+}
+

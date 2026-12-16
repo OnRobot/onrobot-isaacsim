@@ -17,7 +17,6 @@ def "onrobot_rg6" (
         delete apiSchemas = ["NewtonArticulationRootAPI", "PhysicsArticulationRootAPI"]
     )
     {
-        bool newton:selfCollisionEnabled = 1
 
         over "base_link" (
             prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "PhysicsFilteredPairsAPI"]
@@ -38,7 +37,7 @@ def "onrobot_rg6" (
                 </onrobot_rg6/Geometry/right_finger_tip_link>,
                 </onrobot_rg6/Geometry/right_inner_proximal_finger_link>,
             ]
-            float physics:mass = 0.2047587
+            float physics:mass = 0.494164991448393
             quatf physics:principalAxes = (0.004860891, 0.7081161, 0.7060773, -0.0016637407)
         }
 
@@ -368,6 +367,7 @@ def "onrobot_rg6" (
             float drive:angular:physics:stiffness = 0.87266463
             uniform token drive:angular:physics:type = "force"
             float newton:mimicCoef1 = -1
+            float newton:mimicCoef0 = 0
             rel newton:mimicJoint = </onrobot_rg6/Physics/finger_joint>
             uniform token physics:axis = "Z"
             custom rel physics:body0
@@ -390,6 +390,8 @@ def "onrobot_rg6" (
             float drive:angular:physics:damping = 0.05235988
             float drive:angular:physics:stiffness = 0.87266463
             uniform token drive:angular:physics:type = "force"
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = 1
             rel newton:mimicJoint = </onrobot_rg6/Physics/finger_joint>
             uniform token physics:axis = "Z"
             custom rel physics:body0
@@ -412,6 +414,8 @@ def "onrobot_rg6" (
             float drive:angular:physics:damping = 0.05235988
             float drive:angular:physics:stiffness = 0.87266463
             uniform token drive:angular:physics:type = "force"
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = 1
             rel newton:mimicJoint = </onrobot_rg6/Physics/finger_joint>
             uniform token physics:axis = "Z"
             custom rel physics:body0
@@ -434,6 +438,8 @@ def "onrobot_rg6" (
             float drive:angular:physics:damping = 0.05235988
             float drive:angular:physics:stiffness = 0.87266463
             uniform token drive:angular:physics:type = "force"
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = 1
             rel newton:mimicJoint = </onrobot_rg6/Physics/finger_joint>
             uniform token physics:axis = "Z"
             custom rel physics:body0
@@ -459,6 +465,7 @@ def "onrobot_rg6" (
             float drive:angular:physics:stiffness = 0.87266463
             uniform token drive:angular:physics:type = "force"
             float newton:mimicCoef1 = -1
+            float newton:mimicCoef0 = 0
             rel newton:mimicJoint = </onrobot_rg6/Physics/finger_joint>
             uniform token physics:axis = "Z"
             custom rel physics:body0
@@ -481,6 +488,8 @@ def "onrobot_rg6" (
             float drive:angular:physics:damping = 0.05235988
             float drive:angular:physics:stiffness = 0.87266463
             uniform token drive:angular:physics:type = "force"
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = 1
             rel newton:mimicJoint = </onrobot_rg6/Physics/finger_joint>
             uniform token physics:axis = "Z"
             custom rel physics:body0
@@ -503,6 +512,8 @@ def "onrobot_rg6" (
             float drive:angular:physics:damping = 0.05235988
             float drive:angular:physics:stiffness = 0.87266463
             uniform token drive:angular:physics:type = "force"
+            float newton:mimicCoef0 = 0
+            float newton:mimicCoef1 = 1
             rel newton:mimicJoint = </onrobot_rg6/Physics/finger_joint>
             uniform token physics:axis = "Z"
             custom rel physics:body0
@@ -566,13 +577,12 @@ def "onrobot_rg6" (
         }
 
         def Material "fingertip_physics_material" (
-            prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
         )
         {
             float physics:dynamicFriction = 0.5
             float physics:restitution = 0
             float physics:staticFriction = 0.6
-            token physxMaterial:frictionCombineMode = "average"
         }
     }
 }
